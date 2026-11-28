@@ -1,6 +1,6 @@
 # Reporte de contratacion - urgencia manifiesta sismo 10 ago 2026
 
-**Corte:** 2026-11-27 22:12  |  **Ventana:** 2026-08-10 en adelante
+**Corte:** 2026-11-28 11:08  |  **Ventana:** 2026-08-10 en adelante
 
 ## Resumen · Cali, Valle del Cauca y UNGRD
 
@@ -9,9 +9,9 @@
 | Contratos relacionados (alta + media) | 1143 |
 | Valor de esos contratos | $ 214.604.810.411 |
 | Procesos relacionados (alta + media) | 2012 |
-| Contratos nuevos en esta ejecucion | 601 |
-| Procesos nuevos en esta ejecucion | 653 |
-| Modificaciones detectadas | 2758 |
+| Contratos nuevos en esta ejecucion | 0 |
+| Procesos nuevos en esta ejecucion | 0 |
+| Modificaciones detectadas | 0 |
 | Registros revisados en total | 89515 |
 
 ### Desglose por nivel de gobierno
@@ -106,161 +106,6 @@ _Se revisaron 365 registros de contratacion de estas dos entidades en la ventana
 | MUNICIPIO DE CALIMA EL DARIEN VALLE | 12 | $ 3.068.941.547 |
 | INSTITUTO TECNICO NACIONAL DE COMERCIO SIMON RODRIGUEZ | 3 | $ 2.988.923.153 |
 | SANTIAGO DE CALI DISTRITO ESPECIAL - SECRETARIA DE INFRAESTRUCTURA | 2 | $ 2.849.451.216 |
-
-## Contratos nuevos (40 relacionados de 601 publicados)
-
-| Fecha de firma | Entidad | Objeto | Valor | Proveedor | Relacion |
-|---|---|---|---:|---|---|
-| 2026-11-25 | MUNICIPIO DE PACORA | CONTRATAR LA EJECUCION DE OBRAS DE REPACION; ADECUACION Y MEJORAMIENTO DE VIVIENDAS AFECTADAS POR EL SISMO OCU | $ 281.245.944 | Eco Edifica SAS | Alta |
-| 2026-11-25 | MUNICIPIO DE EL DOVIO | PRESTACION DE SERVICIOS DE APOYO LOGISTICO; TECNICO Y OPERATIVO PARA LA ORGANIZACIÓN; COORDINACIÓN Y EJECUCIÓN | $ 165.124.000 | FONDO MIXTO CARTAGO | Media |
-| 2026-11-25 | DEPARTAMENTO DE ANTIOQUIA// | CONVENIO INTERADMINISTRATIVO PARA AUNAR ESFUERZOS ENTRE EL DEPARTAMENTO DE ANTIOQUIA Y EL MUNICIPIO DE ANGOSTU | $ 93.218.741 | MUNICIPIO DE ANGOSTURA | Alta |
-| 2026-11-25 | MUNICIPIO DE RISARALDA | REALIZAR ACCIONES DE PRIMEROS AUXILIOS PARA EL MEJORAMIENTO DE LA INFRAESTRUCTURA DEL CENTRO CULTURAL ANGASKA; | $ 80.000.000 | MAXIMA CONSTRUCCIONES SAS | Alta |
-| 2026-11-25 | ALCALDIA MUNICIPIO DE CALARCA | ELABORACIÓN DE INFORMES TÉCNICOS ESPECIALIZADOS O PERICIALES PARA LA JUSTIFICACIÓN DE DEMOLICIÓN DE INMUEBLES  | $ 42.250.950 | GRUPO EMPRESARIAL ACQUA S.A.S. | Alta |
-| 2026-11-25 | SANTIAGO DE CALI DISTRITO ESPECIAL - SECRETARÍA DE GESTIÓN DEL RIESGO DE EMERGENCIAS Y DESASTRE | Prestar servicios profesionales a la Secretaría de Gestión del Riesgo de Emergencias y Desastres del Distrito  | $ 14.072.000 | Ingrith Parra Jimenez | Alta |
-| 2026-11-25 | MUNICIPIO DE EL CERRITO. | PRESTAR SERVICIOS PROFESIONALES PARA EL DESARROLLO DEL COMPONENTE TÉCNICO TOPOGRÁFICO; MEDIANTE LA REALIZACIÓN | $ 12.000.000 | DAVD FELIPE VALDES RODRIGUEZ | Alta |
-| 2026-11-25 | SANTIAGO DE CALI DISTRITO ESPECIAL - SECRETARIA DE GOBIERNO | Prestar servicios profesionales en la difusión del lenguaje claro a la comunidad a través de diferentes canale | $ 11.326.000 | Danny Bermùdez Espinosa | Alta |
-| 2026-11-25 | SANTIAGO DE CALI DISTRITO ESPECIAL - SECRETARÍA DE GESTIÓN DEL RIESGO DE EMERGENCIAS Y DESASTRE | Prestar servicios profesionales a la Secretaría de Gestión del Riesgo de Emergencias y Desastres del Distrito  | $ 11.326.000 | YESID RINCON ISANOA | Alta |
-| 2026-11-25 | SANTIAGO DE CALI DISTRITO ESPECIAL - SECRETARÍA DE GESTIÓN DEL RIESGO DE EMERGENCIAS Y DESASTRE | Prestar servicios profesionales especializados a la Secretaría de Gestión del Riesgo de Emergencias y Desastre | $ 11.326.000 | LAURA RESTREPO DONNEYS | Alta |
-| 2026-11-25 | SANTIAGO DE CALI DISTRITO ESPECIAL - SECRETARIA DE PAZ Y CULTURA CIUDADANA | Prestar los servicios profesionales a la Secretaría de Paz y Cultura Ciudadana; en cumplimiento del Plan de Ac | $ 9.610.000 | ANA MILENA PORTOCARRERO SINISTERRA | Alta |
-| 2026-11-25 | ALCALDIA MUNICIPAL DE SAN PEDRO VALLE DEL CAUCA | PRESTACION DE SERVICIOS PROFESIONALES EN LA SECRETARIA DE SALUD MUNICIPAL PARA  BRINDAR APOYO AL DESARROLLO DE | $ 9.337.042 | LUIS MIGUEL CANIZALES LEYTON | Alta |
-| 2026-11-25 | SANTIAGO DE CALI DISTRITO ESPECIAL - SECRETARIA DE GOBIERNO | Prestar servicios profesionales al seguimiento de proyectos estratégicos en la Secretaría de Gobierno | $ 7.894.000 | MARTHA ELENA GRISALES TABORDA | Alta |
-| 2026-11-25 | SANTIAGO DE CALI DISTRITO ESPECIAL - SECRETARÍA DE GESTIÓN DEL RIESGO DE EMERGENCIAS Y DESASTRE | Prestar servicios de apoyo a la gestión a la Secretaría de Gestión del Riesgo de Emergencias y Desastres del D | $ 5.584.000 | CESSAR AUGUSTO MILLAN JARAMILLO | Alta |
-| 2026-11-25 | INSTITUTO DE FINANCIAMIENTO PROMOCIÓN Y DESARROLLO DE MANIZALES - INFI-MANIZALES | PRESTAR SERVICIOS DE APOYO A LA GESTIÓN A INFIMANIZALES COMO ASESOR TÉCNICO DEL EQUIPO DE APOYO DEL PLAN DE RE | $ 4.200.000 | SANTIAGO GIRALDO CARDONA | Alta |
-| 2026-11-25 | UNIDAD EJECUTORA DE SANEAMIENTO DEL VALLE DEL CAUCA | Prestar servicios de apoyo a la gestión llevando a cabo actividades de la caracterización de las condiciones s | $ 3.000.000 | PAOLA ANDREA MOLINA PEÑARANDA | Alta |
-| 2026-11-25 | UNIDAD EJECUTORA DE SANEAMIENTO DEL VALLE DEL CAUCA | Prestar servicios de apoyo a la gestión llevando a cabo actividades de la caracterización de las condiciones s | $ 3.000.000 | GIOVANA CATALINA RODRIGUEZ LEON | Alta |
-| 2026-11-25 | UNIDAD EJECUTORA DE SANEAMIENTO DEL VALLE DEL CAUCA | Prestar servicios de apoyo a la gestión llevando cabo las actividades de inspección; diagnóstico sanitario e i | $ 3.000.000 | DAHIANA ANDREA HERNADEZ BERNAZA | Alta |
-| 2026-11-25 | UNIDAD EJECUTORA DE SANEAMIENTO DEL VALLE DEL CAUCA | Prestar servicios de apoyo a la gestión llevando a cabo actividades de la caracterización de las condiciones s | $ 3.000.000 | JOHANA LASSO LASSO | Alta |
-| 2026-11-25 | UNIDAD EJECUTORA DE SANEAMIENTO DEL VALLE DEL CAUCA | Prestar servicios de apoyo a la gestión llevando a cabo actividades de la caracterización de las condiciones s | $ 3.000.000 | DIVER ALFONSO VIRGEN OCAMPO | Alta |
-| 2026-11-25 | UNIDAD EJECUTORA DE SANEAMIENTO DEL VALLE DEL CAUCA | Prestar servicios de apoyo a la gestión llevando a cabo actividades de la caracterización de las condiciones s | $ 3.000.000 | NOHEMY RESTREPO ARANGO | Alta |
-| 2026-11-25 | UNIDAD EJECUTORA DE SANEAMIENTO DEL VALLE DEL CAUCA | Prestar servicios de apoyo a la gestión llevando cabo las actividades de inspección; diagnóstico sanitario e i | $ 3.000.000 | Anyi Yuliec Plaza Dominguez | Alta |
-| 2026-11-25 | UNIDAD EJECUTORA DE SANEAMIENTO DEL VALLE DEL CAUCA | Prestar servicios de apoyo a la gestión llevando cabo las actividades de inspección; diagnóstico sanitario e i | $ 3.000.000 | JHOAN NICOLAS MENA PASTES | Alta |
-| 2026-11-25 | UNIDAD EJECUTORA DE SANEAMIENTO DEL VALLE DEL CAUCA | Prestar servicios de apoyo a la gestión llevando a cabo actividades de la caracterización de las condiciones s | $ 3.000.000 | Erminsul Cuchala Chilito | Alta |
-| 2026-11-25 | UNIDAD EJECUTORA DE SANEAMIENTO DEL VALLE DEL CAUCA | Prestar servicios de apoyo a la gestión llevando cabo las actividades de inspección; diagnóstico sanitario e i | $ 3.000.000 | JOYCE KAROLA ARIAS JIMENEZ | Alta |
-| 2026-11-25 | UNIDAD EJECUTORA DE SANEAMIENTO DEL VALLE DEL CAUCA | Prestar Servicios De Apoyo A La Gestión Llevando Cabo Las Actividades De Inspección; Diagnóstico Sanitario E I | $ 3.000.000 | YENSY JULIETH BRAVO LUNA | Alta |
-| 2026-11-25 | UNIDAD EJECUTORA DE SANEAMIENTO DEL VALLE DEL CAUCA | Prestar servicios de apoyo a la gestión llevando a cabo actividades de la caracterización de las condiciones s | $ 3.000.000 | JAQUELINE PELAEZ RINCON | Alta |
-| 2026-11-25 | UNIDAD EJECUTORA DE SANEAMIENTO DEL VALLE DEL CAUCA | Prestar servicios de apoyo a la gestión llevando cabo las actividades de inspección; diagnóstico sanitario e i | $ 3.000.000 | LAURA VANESA VALENCIA CARDONA | Alta |
-| 2026-11-25 | UNIDAD EJECUTORA DE SANEAMIENTO DEL VALLE DEL CAUCA | Prestar servicios de apoyo a la gestión llevando a cabo actividades de la caracterización de las condiciones s | $ 3.000.000 | JUAN CAMILO LONDOÑO VELEZ | Alta |
-| 2026-11-25 | UNIDAD EJECUTORA DE SANEAMIENTO DEL VALLE DEL CAUCA | Prestar servicios de apoyo a la gestión llevando cabo las actividades de inspección; diagnóstico sanitario e i | $ 3.000.000 | JORGE ANDRES OSPINA VALENCIA | Alta |
-| 2026-11-25 | UNIDAD EJECUTORA DE SANEAMIENTO DEL VALLE DEL CAUCA | Prestar Servicios De Apoyo A La Gestión Llevando Cabo Las Actividades De Inspección; Diagnóstico Sanitario E I | $ 3.000.000 | Daniéla vasquez marinez | Alta |
-| 2026-11-25 | UNIDAD EJECUTORA DE SANEAMIENTO DEL VALLE DEL CAUCA | Prestar servicios de apoyo a la gestión llevando cabo las actividades de inspección; diagnóstico sanitario e i | $ 3.000.000 | ADRIANA VILLADA | Alta |
-| 2026-11-25 | UNIDAD EJECUTORA DE SANEAMIENTO DEL VALLE DEL CAUCA | Prestar servicios de apoyo a la gestión llevando cabo las actividades de inspección; diagnóstico sanitario e i | $ 3.000.000 | Samuel David Obando Rios | Alta |
-| 2026-11-25 | UNIDAD EJECUTORA DE SANEAMIENTO DEL VALLE DEL CAUCA | Prestar servicios de apoyo a la gestión llevando a cabo actividades de la caracterización de las condiciones s | $ 3.000.000 | Mónica viviana | Alta |
-| 2026-11-25 | UNIDAD EJECUTORA DE SANEAMIENTO DEL VALLE DEL CAUCA | Prestar Servicios De Apoyo A La Gestión Llevando A Cabo Actividades De La Caracterización De Las Condiciones S | $ 3.000.000 | ELIANE LOZANO HERNANDEZ | Alta |
-| 2026-11-25 | UNIDAD EJECUTORA DE SANEAMIENTO DEL VALLE DEL CAUCA | Prestar servicios de apoyo a la gestión llevando cabo las actividades de inspección; diagnóstico sanitario e i | $ 3.000.000 | Maria Elena Patino OSpina | Alta |
-| 2026-11-25 | MUNICIPIO DE PEREIRA- OFICIAL | PRESTACIÓN DE SERVICIOS DE APOYO A LA GESTIÓN PARA LA AUDITORÍA; VERIFICACIÓN Y DEPURACIÓN DE LA INFORMACIÓN T | $ 3.000.000 | JUANA MARÍA VELASQUEZ | Alta |
-| 2026-11-25 | UNIDAD EJECUTORA DE SANEAMIENTO DEL VALLE DEL CAUCA | Prestar servicios de apoyo a la gestión llevando cabo las actividades de inspección; diagnóstico sanitario e i | $ 3.000.000 | LAURA VANESA RINCON VALENCIA | Alta |
-| 2026-11-25 | MUNICIPIO DE SEVILLA | PRESTAR SERVICIOS DE APOYO A LAS ACTIVIDADES DE RECOPILACIÓN; REGISTRO; ORGANIZACIÓN Y CONSOLIDACIÓN DE INFORM | $ 2.000.000 | MARISOL OLAYA OSORIO | Alta |
-| 2026-11-25 | PATRIMONIO AUTONOMO FONDO MILAGRO | Aunar esfuerzos técnicos; administrativos y financieros entre el FONDO NACIONAL DE VIVIENDA - FONVIVIENDA y EL | $ 0 | FONDO NACIONAL DE VIVIENDA | Alta |
-
-## Procesos nuevos (40 relacionados de 653 publicados)
-
-| Fecha de publicacion | Entidad | Objeto | Precio base | Modalidad | Relacion |
-|---|---|---|---:|---|---|
-| 2026-11-25 | HUV - HOSPITAL UNIVERSITARIO DEL VALLE EVARISTO GARCIA E.S.E. | CONSULTORIA PARA REALIZAR EL ESTUDIO DE PATOLOGIA Y VULNERABILIDAD ESTRUCTURAL DEL HOSPITAL UNIVERSITARIO DEL  | $ 2.943.497.819 | Contratación régimen especial | Alta |
-| 2026-11-25 | MUNICIPIO DE ARMENIA QUINDIO | AUNAR ESFUERZOS TÉCNICOS, ADMINISTRATIVOS Y FINANCIEROS PARA LA IMPLEMENTACIÓN DE UN DE APOYO ECONÓMICO DESTIN | $ 1.428.571.428 | Contratación régimen especial (con ofertas) | Alta |
-| 2026-11-25 | COMPRADOR - EMPRESA CARTAGUEÑA DE DESARROLLO - EMCADE | EJECUCIÓN DE LAS OBRAS NECESARIAS PARA LA CONSTRUCCIÓN DE CUBIERTA EN ESTRUCTURA METÁLICA Y TEJA UPVC PARA EL  | $ 708.751.552 | Contratación régimen especial | Media |
-| 2026-11-25 | SANTIAGO DE CALI DISTRITO ESPECIAL - SECRETARÍA DE GESTIÓN DEL RIESGO DE EMERGENCIAS Y DESASTRE | ADQUIRIR LA SUSCRIPCIÓN, CONFIGURACIÓN Y PUESTA EN FUNCIONAMIENTO DE UNA PLATAFORMA TECNOLÓGICA DE CONTACT CEN | $ 200.000.000 | Contratación directa | Alta |
-| 2026-11-25 | ALCALDIA MUNICIPAL DE YOTOCO | AUNAR ESFUERZOS TÉCNICOS, ADMINISTRATIVOS, OPERATIVOS Y FINANCIEROS PARA EL DESARROLLO DE LA ESTRATEGIA DE DES | $ 100.000.000 | Contratación régimen especial (con ofertas) | Alta |
-| 2026-11-25 | MUNICIPIO DE RISARALDA | REALIZAR ACCIONES DE PRIMEROS AUXILIOS PARA EL MEJORAMIENTO DE LA INFRAESTRUCTURA DEL CENTRO CULTURAL ANGASKA, | $ 80.000.000 | Contratación directa | Alta |
-| 2026-11-25 | DEPARTAMENTO DE ANTIOQUIA// | CONVENIO INTERADMINISTRATIVO PARA AUNAR ESFUERZOS ENTRE EL DEPARTAMENTO DE ANTIOQUIA Y EL MUNICIPIO DE AMAGÁ P | $ 76.988.098 | Contratación régimen especial | Alta |
-| 2026-11-25 | ALCALDIA MUNICIPAL DE YOTOCO | Ejecutar las actividades de movimiento de tierra, remoción, cargue, transporte y disposición final de Residuos | $ 50.659.000 | Contratación directa | Alta |
-| 2026-11-25 | ALCALDIA MUNICIPAL DE ANDALUCIA VALLE DEL CAUCA | ADQUISICION DE MOBILIARIO DESTINADOS AL FORTALECIMIENTO DEL DESARROLLO ECONÓMICO LOCAL MERCADO CAMPESINO, LOS  | $ 47.953.700 | Mínima cuantía | Media |
-| 2026-11-25 | ALCALDIA MUNICIPIO DE CIRCASIA QUINDIO | PRESTACIÓN DE SERVICIO DE ALOJAMIENTO TEMPORAL O DE EMERGENCIA PARA PERSONAS DAMNIFICADAS POR EL SISMO DEL 10  | $ 36.900.000 | Contratación directa | Alta |
-| 2026-11-25 | INSTITUCION EDUCATIVA ALFONSO LOPEZ PUMAREJO2 | ADQUISICIÓN DE DOTACIÓN INSTITUCIONAL COMPUESTA POR MOBILIARIO ESCOLAR, MUEBLES Y ENSERES, EQUIPOS TECNOLÓGICO | $ 34.179.850 | Contratación régimen especial | Media |
-| 2026-11-25 | INSTITUCION EDUCATIVA SANTO TOMAS | SERVICIO DE ADECUACIONES A TODO COSTO DE LOS ESPACIOS AFECTADOS POR EL SISMO EN LA SEDE MANUELA BELTRAN | $ 31.400.000 | Contratación régimen especial | Alta |
-| 2026-11-25 | SANTIAGO DE CALI DISTRITO ESPECIAL - SECRETARIA DE GOBIERNO | Prestar sus servicios profesionales en el desarrollo de espacios territoriales de articulación interinstitucio | $ 12.494.000 | Contratación directa | Alta |
-| 2026-11-25 | MUNICIPIO DE EL CERRITO. | PRESTAR SERVICIOS PROFESIONALES PARA EL DESARROLLO DEL COMPONENTE TÉCNICO TOPOGRÁFICO, MEDIANTE LA REALIZACIÓN | $ 12.000.000 | Contratación directa | Alta |
-| 2026-11-25 | UAEPA2 | PRESTAR SERVICIOS DE APOYO GESTIÓN TECNICA EN EL ÁREA DE ALBERGUE Y CLINICA ACOMPAÑANDO LOS PROCESOS DE ADOPCI | $ 10.653.000 | Contratación directa | Media |
-| 2026-11-25 | UAEPA2 | PRESTAR SERVICIOS DE APOYO GESTIÓN TECNICA EN EL ÁREA DE ALBERGUE Y CLINICA ACOMPAÑANDO LOS PROCESOS DE ADOPCI | $ 8.715.000 | Contratación directa | Media |
-| 2026-11-25 | SANTIAGO DE CALI DISTRITO ESPECIAL - SECRETARIA DE GOBIERNO | Prestar servicios profesionales al seguimiento de proyectos estratégicos en la Secretaría de Gobierno | $ 7.894.000 | Contratación directa | Alta |
-| 2026-11-25 | UAEPA2 | PRESTAR SERVICIOS DE APOYO GESTIÓN TECNICA EN EL ÁREA DE ALBERGUE Y CLINICA ACOMPAÑANDO LOS PROCESOS DE ADOPCI | $ 7.102.000 | Contratación directa | Media |
-| 2026-11-25 | MUNICIPIO DE PEREIRA- OFICIAL | PRESTACIÓN DE SERVICIOS PROFESIONALES PARA ATENDER SITUACIONES TÉCNICAS EN EL CAMPO DE LA INGENIERÍA CIVIL, RE | $ 6.333.333 | Contratación directa | Alta |
-| 2026-11-25 | MUNICIPIO DE PEREIRA- OFICIAL | PRESTACIÓN DE SERVICIOS PROFESIONALES PARA ATENDER SITUACIONES TÉCNICAS EN EL CAMPO DE LA INGENIERÍA CIVIL, RE | $ 6.333.333 | Contratación directa | Alta |
-| 2026-11-25 | UAEPA2 | Prestar servicios de apoyo gestión asistencial en el área de albergue y clinica acompañando los procesos de ad | $ 5.584.000 | Contratación directa | Media |
-| 2026-11-25 | UAEPA2 | Prestar servicios de apoyo gestión asistencial en el área de albergue y clinica acompañando los procesos de ad | $ 5.584.000 | Contratación directa | Media |
-| 2026-11-25 | INSTITUTO DE FINANCIAMIENTO PROMOCIÓN Y DESARROLLO DE MANIZALES - INFI-MANIZALES | PRESTAR SERVICIOS DE APOYO A LA GESTIÓN A INFIMANIZALES COMO ASESOR TÉCNICO DEL EQUIPO DE APOYO DEL PLAN DE RE | $ 4.200.000 | Contratación directa | Alta |
-| 2026-11-25 | UNIDAD EJECUTORA DE SANEAMIENTO DEL VALLE DEL CAUCA | Prestar servicios de apoyo a la gestión llevando a cabo actividades de la caracterización de las condiciones s | $ 3.000.000 | Contratación directa | Alta |
-| 2026-11-25 | UNIDAD EJECUTORA DE SANEAMIENTO DEL VALLE DEL CAUCA | Prestar servicios de apoyo a la gestión llevando a cabo actividades de la caracterización de las condiciones s | $ 3.000.000 | Contratación directa | Alta |
-| 2026-11-25 | UNIDAD EJECUTORA DE SANEAMIENTO DEL VALLE DEL CAUCA | Prestar servicios de apoyo a la gestión llevando cabo las actividades de inspección, diagnóstico sanitario e i | $ 3.000.000 | Contratación directa | Alta |
-| 2026-11-25 | UNIDAD EJECUTORA DE SANEAMIENTO DEL VALLE DEL CAUCA | Prestar servicios de apoyo a la gestión llevando cabo las actividades de inspección, diagnóstico sanitario e i | $ 3.000.000 | Contratación directa | Alta |
-| 2026-11-25 | UNIDAD EJECUTORA DE SANEAMIENTO DEL VALLE DEL CAUCA | Prestar servicios de apoyo a la gestión llevando a cabo actividades de la caracterización de las condiciones s | $ 3.000.000 | Contratación directa | Alta |
-| 2026-11-25 | UNIDAD EJECUTORA DE SANEAMIENTO DEL VALLE DEL CAUCA | Prestar servicios de apoyo a la gestión llevando a cabo actividades de la caracterización de las condiciones s | $ 3.000.000 | Contratación directa | Alta |
-| 2026-11-25 | UNIDAD EJECUTORA DE SANEAMIENTO DEL VALLE DEL CAUCA | Prestar servicios de apoyo a la gestión llevando a cabo actividades de la caracterización de las condiciones s | $ 3.000.000 | Contratación directa | Alta |
-| 2026-11-25 | UNIDAD EJECUTORA DE SANEAMIENTO DEL VALLE DEL CAUCA | Prestar servicios de apoyo a la gestión llevando a cabo actividades de la caracterización de las condiciones s | $ 3.000.000 | Contratación directa | Alta |
-| 2026-11-25 | UNIDAD EJECUTORA DE SANEAMIENTO DEL VALLE DEL CAUCA | Prestar servicios de apoyo a la gestión llevando cabo las actividades de inspección, diagnóstico sanitario e i | $ 3.000.000 | Contratación directa | Alta |
-| 2026-11-25 | UNIDAD EJECUTORA DE SANEAMIENTO DEL VALLE DEL CAUCA | Prestar servicios de apoyo a la gestión llevando cabo las actividades de inspección, diagnóstico sanitario e i | $ 3.000.000 | Contratación directa | Alta |
-| 2026-11-25 | UNIDAD EJECUTORA DE SANEAMIENTO DEL VALLE DEL CAUCA | Prestar Servicios De Apoyo A La Gestión Llevando Cabo Las Actividades De Inspección, Diagnóstico Sanitario E I | $ 3.000.000 | Contratación directa | Alta |
-| 2026-11-25 | MUNICIPIO DE PEREIRA- OFICIAL | PRESTACIÓN DE SERVICIOS DE APOYO A LA GESTIÓN PARA LA AUDITORÍA, VERIFICACIÓN Y DEPURACIÓN DE LA INFORMACIÓN T | $ 2.600.000 | Contratación directa | Alta |
-| 2026-11-25 | UNIVERSIDAD TECNOLÓGICA DE PEREIRA | PRESTAR SERVICIOS PROFESIONALES PARA ACOMPAñAR A EMPRESAS VINCULADAS AL ECOSISTEMA BARRANQUEROS UTP AFECTADAS  | $ 1.950.000 | Contratación régimen especial | Alta |
-| 2026-11-25 | UNIVERSIDAD TECNOLÓGICA DE PEREIRA | PRESTAR SERVICIOS PROFESIONALES PARA LA ORIENTACIóN DE LOS EMPRENDIMIENTOS VINCULADOS AL ECOSISTEMA BARRANQUER | $ 1.950.000 | Contratación régimen especial | Alta |
-| 2026-11-25 | UNIVERSIDAD TECNOLÓGICA DE PEREIRA | PRESTAR SERVICIOS PROFESIONALES PARA LA ORIENTACIóN DE LOS EMPRENDIMIENTOS VINCULADOS AL ECOSISTEMA BARRANQUER | $ 1.950.000 | Contratación régimen especial | Alta |
-| 2026-11-25 | PATRIMONIO AUTONOMO FONDO MILAGRO | Aunar esfuerzos técnicos, administrativos y financieros entre el FONDO NACIONAL DE VIVIENDA - FONVIVIENDA y EL | $ 0 | Contratación régimen especial | Alta |
-| 2026-11-25 | INSTITUTO NACIONAL DE MEDICINA LEGAL Y CIENCIAS FORENSES | REALIZAR EL ESTUDIO DE PATOLOGÍA ESTRUCTURAL Y VULNERABILIDAD SÍSMICA DE LA EDIFICACIÓN DE LA SEDE REGIONAL SU | $ 0 | Contratación directa | Alta |
-
-## Modificaciones sobre registros ya conocidos
-
-| Fuente | Identificador | Campo | Antes | Ahora |
-|---|---|---|---|---|
-| contratos | CO1.PCCNTR.10214366 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10206196 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10206196 | nombre_supervisor | No definido | RUBEN ALONSO ARTEAGA ORTEGON |
-| contratos | CO1.PCCNTR.10208406 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10208406 | nombre_supervisor | No definido | NEY HERNANDO MUÑOZ SANCHEZ |
-| contratos | CO1.PCCNTR.10209950 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10209950 | nombre_supervisor | No definido | WALTER CAMILO MURCIA LOZANO |
-| contratos | CO1.PCCNTR.10196287 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10209627 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10198428 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10198428 | valor_pendiente_de_pago | 0 | 4542000 |
-| contratos | CO1.PCCNTR.10205825 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10218149 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10218375 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10200184 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10210295 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10199333 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.9782108 | valor_del_contrato | 64000000 | 80000000 |
-| contratos | CO1.PCCNTR.9782108 | estado_contrato | En ejecución | Modificado |
-| contratos | CO1.PCCNTR.9782108 | fecha_de_fin_del_contrato | 2026-11-30T23:59:00.000 | 2026-12-31T23:59:00.000 |
-| contratos | CO1.PCCNTR.9782108 | dias_adicionados | 0 | 31 |
-| contratos | CO1.PCCNTR.9782108 | valor_pendiente_de_pago | 64000000 | 80000000 |
-| contratos | CO1.PCCNTR.10202221 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10073152 | valor_del_contrato | 8000000 | 12000000 |
-| contratos | CO1.PCCNTR.10073152 | estado_contrato | En ejecución | Modificado |
-| contratos | CO1.PCCNTR.10073152 | fecha_de_fin_del_contrato | 2026-11-30T23:59:00.000 | 2026-12-31T23:59:00.000 |
-| contratos | CO1.PCCNTR.10073152 | dias_adicionados | 0 | 31 |
-| contratos | CO1.PCCNTR.10073152 | valor_pendiente_de_pago | 8000000 | 12000000 |
-| contratos | CO1.PCCNTR.10219955 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10191437 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10210285 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10210452 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10204055 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10218930 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10218930 | nombre_supervisor | No definido | diego fernando ospina toro |
-| contratos | CO1.PCCNTR.10201012 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10186165 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10186165 | valor_pendiente_de_pago | 0 | 1985922470 |
-| contratos | CO1.PCCNTR.10216725 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10205741 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10072474 | valor_del_contrato | 6000000 | 9000000 |
-| contratos | CO1.PCCNTR.10072474 | estado_contrato | En ejecución | Modificado |
-| contratos | CO1.PCCNTR.10072474 | fecha_de_fin_del_contrato | 2026-11-30T23:59:00.000 | 2026-12-31T23:59:00.000 |
-| contratos | CO1.PCCNTR.10072474 | dias_adicionados | 0 | 31 |
-| contratos | CO1.PCCNTR.10072474 | valor_pendiente_de_pago | 6000000 | 9000000 |
-| contratos | CO1.PCCNTR.10206897 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10206897 | nombre_supervisor | No definido | DORA MARIA RUIZ JIMENEZ |
-| contratos | CO1.PCCNTR.10206897 | valor_pendiente_de_pago | 0 | 10000000 |
-| contratos | CO1.PCCNTR.10203884 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10038688 | valor_del_contrato | 9610000 | 14415000 |
-| contratos | CO1.PCCNTR.10038688 | estado_contrato | En ejecución | Modificado |
-| contratos | CO1.PCCNTR.10038688 | fecha_de_fin_del_contrato | 2026-11-30T23:59:00.000 | 2026-12-31T23:59:00.000 |
-| contratos | CO1.PCCNTR.10038688 | dias_adicionados | 0 | 31 |
-| contratos | CO1.PCCNTR.10038688 | valor_pendiente_de_pago | 9610000 | 14415000 |
-| contratos | CO1.PCCNTR.10203519 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10218721 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10218721 | nombre_supervisor | No definido | RUBEN ALONSO ARTEAGA ORTEGON |
-| contratos | CO1.PCCNTR.10185351 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10219830 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10210625 | estado_contrato | Aprobado | En ejecución |
 
 ## Alertas
 
