@@ -1,6 +1,6 @@
 # Reporte de contratacion - urgencia manifiesta sismo 10 ago 2026
 
-**Corte:** 2026-11-28 11:08  |  **Ventana:** 2026-08-10 en adelante
+**Corte:** 2026-11-28 16:41  |  **Ventana:** 2026-08-10 en adelante
 
 ## Resumen · Cali, Valle del Cauca y UNGRD
 
@@ -11,7 +11,7 @@
 | Procesos relacionados (alta + media) | 2012 |
 | Contratos nuevos en esta ejecucion | 0 |
 | Procesos nuevos en esta ejecucion | 0 |
-| Modificaciones detectadas | 0 |
+| Modificaciones detectadas | 13 |
 | Registros revisados en total | 89515 |
 
 ### Desglose por nivel de gobierno
@@ -44,7 +44,7 @@ Nada de lo anterior cuenta en los indicadores de Cali y el Valle.
 
 ## SECOP I
 
-- **Relacionados con el sismo: 314** (178 que suman en los indicadores, por $ 23.966.666.235).
+- **Relacionados con el sismo: 315** (179 que suman en los indicadores, por $ 24.230.054.761).
 
 | Fecha | Entidad | Objeto | Valor | Modalidad / causal | Relacion |
 |---|---|---|---:|---|---|
@@ -72,12 +72,12 @@ Nada de lo anterior cuenta en los indicadores de Cali y el Valle.
 | 2026-10-09 | ANTIOQUIA - ALCALDÍA MUNICIPIO DE VIGÍA DEL FUERTE | SUMINISTRO DE MATERIALES DE CONSTRUCCIoN DESTINADOS AL APOYO Y ATENCIoN DE LAS VIVIENDAS QUE PRESENTARON PeRDI | $ 289.095.625 | Contratación Directa (Ley 1150 de 2007) · Urgencia Manifiesta (Literal A) | Alta |
 | 2026-10-09 | VALLE DEL CAUCA - ALCALDÍA MUNICIPIO DE ARGELIA | SUMINISTRO DE MATERIALES DE CONSTRUCCIoN PARA APOYAR EL MEJORAMIENTO DE LAS VIVIENDAS URBANAS Y RURALES DEL MU | $ 270.600.000 | Contratación Directa (Ley 1150 de 2007) · Urgencia Manifiesta (Literal A) | Alta |
 | 2026-10-27 | NARIÑO - ALCALDÍA MUNICIPIO DE OLAYA HERRERA | CONSTRUCCION DE TRES AULAS EN LA INSTITUCION EDUCATIVA CALABAZAL;  PARA SUSTITUIR LAS AULAS AFECTADAS POR EL T | $ 269.983.604 | Selección Abreviada de Menor Cuantía (Ley 1150 de 2007) · La contratación de menor cuantía (Literal B) | Alta |
+| 2026-11-24 | VALLE DEL CAUCA - ALCALDÍA MUNICIPIO DE TRUJILLO | GERENCIA DE RECURSOS; POR PARTE DE LA EMPRESA CARTAGÜEÑA DE DESARROLLO  EMCADE; PARA EL ANaLISIS INTEGRAL DE C | $ 263.388.526 | Contratación Directa (Ley 1150 de 2007) · Contratos Interadministrativos (Literal C) | Alta |
 | 2026-08-11 | CHOCÓ - ALCALDÍA MUNICIPIO DE UNION PANAMERICANA | SUMINISTRO DE MERCADOS; KITS DE ASEO; COLCHONES; COLCHONETAS; ZINC Y OTROS MATERIALES Y ELEMENTOS; NECESARIOS  | $ 261.697.250 | Contratación Directa (Ley 1150 de 2007) · Urgencia Manifiesta (Literal A) | Alta |
 | 2026-08-20 | TOLIMA - ALCALDÍA MUNICIPIO DE ROVIRA | CONTRATAR EL SUMINISTRO A MONTO AGOTABLE DE MATERIALES DE CONSTRUCCIoN PARA LA REHABILITACIoN; REPARACIoN Y RE | $ 250.000.000 | Contratación Directa (Ley 1150 de 2007) · Urgencia Manifiesta (Literal A) | Alta |
 | 2026-11-19 | RISARALDA - CÁMARA DE COMERCIO DE PEREIRA | AUNAR ESFUERZOS TeCNICOS; ADMINISTRATIVOS; LOGiSTICOS Y FINANCIEROS ENTRE LA CaMARA DE COMERCIO DE PEREIRA Y L | $ 240.000.000 | Régimen Especial · No Definido | Alta |
 | 2026-11-05 | VALLE DEL CAUCA - ALCALDÍA MUNICIPIO DE ARGELIA | ADQUISICIoN; A TiTULO DE COMPRAVENTA; DEL BIEN INMUEBLE UBICADO EN LA CALLE 2 # 8  58; aREA URBANA DEL MUNICIP | $ 227.000.000 | Contratación Directa (Ley 1150 de 2007) · Urgencia Manifiesta (Literal A) | Alta |
 | 2026-10-16 | CHOCÓ - ALCALDÍA MUNICIPIO DE MEDIO ATRATO | SUMINISTRO; TRANSPORTE Y ENTREGA DE MATERIALES DE FERRETERiA PARA EL MEJORAMIENTO DE LAS VIVIENDAS AFECTADAS E | $ 199.275.189 | Contratación Directa (Ley 1150 de 2007) · Urgencia Manifiesta (Literal A) | Alta |
-| 2026-09-08 | RISARALDA - ALCALDÍA MUNICIPIO DE MISTRATÓ | SUMINISTRO DE MATERIALES DE CONSTRUCCIoN PARA LA ATENCIoN DE LA EMERGENCIA Y APOYO A LAS FAMILIAS DAMNIFICADAS | $ 193.765.800 | Contratación Directa (Ley 1150 de 2007) · Urgencia Manifiesta (Literal A) | Alta |
 
 _No se listan 216 registros de SECOP I con urgencia manifiesta por otras causas o por calamidades anteriores al sismo. Quedan en `datos/secop1.csv`._
 
@@ -106,6 +106,24 @@ _Se revisaron 365 registros de contratacion de estas dos entidades en la ventana
 | MUNICIPIO DE CALIMA EL DARIEN VALLE | 12 | $ 3.068.941.547 |
 | INSTITUTO TECNICO NACIONAL DE COMERCIO SIMON RODRIGUEZ | 3 | $ 2.988.923.153 |
 | SANTIAGO DE CALI DISTRITO ESPECIAL - SECRETARIA DE INFRAESTRUCTURA | 2 | $ 2.849.451.216 |
+
+## Modificaciones sobre registros ya conocidos
+
+| Fuente | Identificador | Campo | Antes | Ahora |
+|---|---|---|---|---|
+| secop1 | 26-13-14848326 | estado_del_proceso | Convocado | Terminado Anormalmente después de Convoc |
+| secop1 | 26-12-14810915-13735577 | valor_total_de_adiciones | 0 | 6000000 |
+| secop1 | 26-12-14810915-13735577 | valor_contrato_con_adiciones | 12000000 | 18000000 |
+| secop1 | 26-12-14810915-13735577 | fecha_fin_ejec_contrato | 2026-11-29T00:00:00.000 | 2026-12-29T00:00:00.000 |
+| secop1 | 26-12-14810915-13735577 | tiempo_adiciones_en_meses | 0 | 1 |
+| secop1 | 26-9-512136 | estado_del_proceso | Convocado | Adjudicado |
+| secop1 | 26-4-14835332-13760981 | estado_del_proceso | Celebrado | Terminado sin Liquidar |
+| secop1 | 26-13-14787617-13718188 | valor_total_de_adiciones | 0 | 6000000 |
+| secop1 | 26-13-14787617-13718188 | valor_contrato_con_adiciones | 22500000 | 28500000 |
+| secop1 | 26-13-14787617-13718188 | fecha_fin_ejec_contrato | 2026-12-06T00:00:00.000 | 2026-12-30T00:00:00.000 |
+| secop1 | 26-13-14787617-13718188 | tiempo_adiciones_en_dias | 0 | 24 |
+| secop1 | 26-13-14841915-13775863 | fecha_fin_ejec_contrato | 2026-12-23T00:00:00.000 | 2026-12-24T00:00:00.000 |
+| secop1 | 26-11-14831339 | estado_del_proceso | Convocado | Terminado Anormalmente después de Convoc |
 
 ## Alertas
 
