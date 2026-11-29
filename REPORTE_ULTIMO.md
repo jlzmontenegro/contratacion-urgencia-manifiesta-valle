@@ -1,6 +1,6 @@
 # Reporte de contratacion - urgencia manifiesta sismo 10 ago 2026
 
-**Corte:** 2026-11-28 20:57  |  **Ventana:** 2026-08-10 en adelante
+**Corte:** 2026-11-29 11:12  |  **Ventana:** 2026-08-10 en adelante
 
 ## Resumen · Cali, Valle del Cauca y UNGRD
 
@@ -9,9 +9,9 @@
 | Contratos relacionados (alta + media) | 1158 |
 | Valor de esos contratos | $ 216.484.769.813 |
 | Procesos relacionados (alta + media) | 2030 |
-| Contratos nuevos en esta ejecucion | 497 |
-| Procesos nuevos en esta ejecucion | 699 |
-| Modificaciones detectadas | 2923 |
+| Contratos nuevos en esta ejecucion | 0 |
+| Procesos nuevos en esta ejecucion | 0 |
+| Modificaciones detectadas | 0 |
 | Registros revisados en total | 90711 |
 
 ### Desglose por nivel de gobierno
@@ -106,132 +106,6 @@ _Se revisaron 365 registros de contratacion de estas dos entidades en la ventana
 | MUNICIPIO DE CALIMA EL DARIEN VALLE | 12 | $ 3.068.941.547 |
 | INSTITUTO TECNICO NACIONAL DE COMERCIO SIMON RODRIGUEZ | 3 | $ 2.988.923.153 |
 | SANTIAGO DE CALI DISTRITO ESPECIAL - SECRETARIA DE INFRAESTRUCTURA | 2 | $ 2.849.451.216 |
-
-## Contratos nuevos (25 relacionados de 497 publicados)
-
-| Fecha de firma | Entidad | Objeto | Valor | Proveedor | Relacion |
-|---|---|---|---:|---|---|
-| 2026-11-26 | MUNICIPIO DE PRADERA | ADQUISICIÓN DE PREDIO PARA LA IMPLEMENTACIÓN DEL PUNTO LIMPIO MUNICIPAL DE RESIDUOS DE CONSTRUCCIÓN Y DEMOLICI | $ 720.071.100 | EFRAIN BOLAÑOS VALENCIA | Media |
-| 2026-11-26 | MUNICIPIO DE FLORIDA | AUNAR ESFUERZOS TÉCNICOS; ADMINISTRATIVOS; OPERATIVOS Y FINANCIEROS PARA LA EJECUCIÓN DE ACCIONES INTEGRALES D | $ 533.890.303 | CORPORACION VALLECAUCANA DE LAS CUENCAS HIDROGRAFICAS Y EL MEDIO AMBIENTE | Media |
-| 2026-11-26 | INSTITUTO NACIONAL DE MEDICINA LEGAL Y CIENCIAS FORENSES | REALIZAR EL ESTUDIO DE PATOLOGÍA ESTRUCTURAL Y VULNERABILIDAD SÍSMICA DE LA EDIFICACIÓN DE LA SEDE REGIONAL SU | $ 321.300.000 | ATEAM GROUP S.A.S | Alta |
-| 2026-11-26 | SANTIAGO DE CALI DISTRITO ESPECIAL - SECRETARÍA DE GESTIÓN DEL RIESGO DE EMERGENCIAS Y DESASTRE | ADQUIRIR LA SUSCRIPCIÓN; CONFIGURACIÓN Y PUESTA EN FUNCIONAMIENTO DE UNA PLATAFORMA TECNOLÓGICA DE CONTACT CEN | $ 200.000.000 | WEKALL SAS BIC | Alta |
-| 2026-11-26 | ALCALDIA MUNICIPAL DE CHINCHINA | CONTRATAR LAS OBRAS DE MITIGACIÓN DE RIESGO ESTRUCTURAL; ADECUACIÓN PREVENTIVA; ACONDICIONAMIENTO ESPACIAL E I | $ 93.764.682 | DAFEZA CONSTRUCCION E INGENIERIA SAS | Alta |
-| 2026-11-26 | DEPARTAMENTO DE ANTIOQUIA// | CONVENIO INTERADMINISTRATIVO PARA AUNAR ESFUERZOS ENTRE EL DEPARTAMENTO DE ANTIOQUIA Y EL MUNICIPIO DE BETANIA | $ 75.214.303 | ALCALDIA MUNICIPIO DE BETANIA | Alta |
-| 2026-11-26 | SANTIAGO DE CALI DISTRITO ESPECIAL - SECRETARÍA DE GESTIÓN DEL RIESGO DE EMERGENCIAS Y DESASTRE | Prestar servicios profesionales especializados a la Secretaría de Gestión del Riesgo de Emergencias y Desastre | $ 24.736.000 | MARIA CLAUDIA ALVAREZ HURTADO | Alta |
-| 2026-11-26 | ALCALDIA MUNICIPIO DE RIOSUCIO CALDAS | EL CONTRATISTA SE OBLIGA PARA CON EL MUNICIPIO A REALIZAR ESTUDIOS Y DISEÑOS DE VULNERABILIDAD SISMICA Y REFOR | $ 23.800.000 | ANDRES MARIN MARMOLEJO-INGENIERIA S.A.S | Alta |
-| 2026-11-26 | ALCALDIA MUNICIPIO DE VIJES | SERVICIO DE ALBERGUE A LOS ADULTOS MAYORES QUE LO REQUIERAN; (LUNES-DOMINGO) Y QUE SE ENCUENTREN EN SITUACION  | $ 18.000.000 | MARIELA CORDOBA RIVAS | Media |
-| 2026-11-26 | SANTIAGO DE CALI DISTRITO ESPECIAL - SECRETARÍA DE GESTIÓN DEL RIESGO DE EMERGENCIAS Y DESASTRE | Prestar servicios profesionales a la Secretaría de Gestión del Riesgo de Emergencias y Desastres del Distrito  | $ 14.072.000 | KATERIN TRUJILLO MOSQUERA | Alta |
-| 2026-11-26 | SANTIAGO DE CALI DISTRITO ESPECIAL - SECRETARIA DE GOBIERNO | Prestar sus servicios profesionales en el desarrollo de espacios territoriales de articulación interinstitucio | $ 12.494.000 | JOSE PAREDES | Alta |
-| 2026-11-26 | PERSONERIA MUNICIPALCAICEDONIA. | Prestación de servicios profesionales como geógrafo para apoyar a la Personería Municipal de Caicedonia en la  | $ 8.400.000 | JUAN MANUEL AGUIRRE FRANCO | Alta |
-| 2026-11-26 | SANTIAGO DE CALI DISTRITO ESPECIAL - SECRETARÍA DE GESTIÓN DEL RIESGO DE EMERGENCIAS Y DESASTRE | Prestar servicios profesionales a la Secretaría de Gestión del Riesgo de Emergencias y Desastres del Distrito  | $ 7.894.000 | Juana Valentina Arias Florez | Alta |
-| 2026-11-26 | SANTIAGO DE CALI DISTRITO ESPECIAL - SECRETARIA DE GOBIERNO | Prestar sus servicios de apoyo a la gestión en el desarrollo de actividades requeridas en la Secretaria de Gob | $ 7.102.000 | Darlyn Xiomara Amezquita Tafur | Alta |
-| 2026-11-26 | MUNICIPIO DE PEREIRA- OFICIAL | PRESTACIÓN DE SERVICIOS PROFESIONALES PARA ATENDER SITUACIONES TÉCNICAS EN EL CAMPO DE LA INGENIERÍA CIVIL; RE | $ 6.333.333 | ALVARO WALDOMIRO GUERRERO GARCIA | Alta |
-| 2026-11-26 | MUNICIPIO DE PEREIRA- OFICIAL | PRESTACIÓN DE SERVICIOS PROFESIONALES PARA ATENDER SITUACIONES TÉCNICAS EN EL CAMPO DE LA INGENIERÍA CIVIL; RE | $ 6.333.333 | Julian Felipe Gallo Pelaez | Alta |
-| 2026-11-26 | MUNICIPIO DE SANTA ROSA DE CABAL | PRESTACION DE SERVICIOS PROFESIONALES ESPECIALIZADOS PARA APOYAR LA REALIZACION DE LOS ANALISIS ESPACIALES CAR | $ 5.000.000 | Ennuer Alexander Giraldo Valdes | Alta |
-| 2026-11-26 | MUNICIPIO DE PEREIRA- OFICIAL | PRESTACIÓN DE SERVICIOS PROFESIONALES PARA ATENDER SITUACIONES TÉCNICAS EN EL CAMPO DE LA INGENIERÍA CIVIL; RE | $ 5.000.000 | JUAN FELIPE GALLEGO LOPEZ | Alta |
-| 2026-11-26 | MUNICIPIO DE SANTA ROSA DE CABAL | PRESTACION DE SERVICIOS PROFESIONALES ESPECIALIZADOS COMO ARQUITECTO PARA APOYAR LA REALIZACION DE LOS ANÁLISI | $ 5.000.000 | VICTOR JULIAN JIMENEZ VARGAS | Alta |
-| 2026-11-26 | INSTITUTO DE FINANCIAMIENTO PROMOCIÓN Y DESARROLLO DE MANIZALES - INFI-MANIZALES | PRESTAR SERVICIOS DE APOYO A LA GESTIÓN A INFIMANIZALES COMO ASESOR TÉCNICO DEL EQUIPO DE APOYO DEL PLAN DE RE | $ 4.200.000 | NICOL DAHIANA ALZATE PATIÑO | Alta |
-| 2026-11-26 | UNIDAD EJECUTORA DE SANEAMIENTO DEL VALLE DEL CAUCA | Prestar servicios de apoyo a la gestión llevando cabo las actividades de inspección; diagnóstico sanitario e i | $ 3.000.000 | NATALIA AGUIRRE MILLAN | Alta |
-| 2026-11-26 | UNIDAD EJECUTORA DE SANEAMIENTO DEL VALLE DEL CAUCA | Prestar servicios de apoyo a la gestión llevando a cabo actividades de la caracterización de las condiciones s | $ 3.000.000 | CARLOS ARMANDO RIVERA PEÑARANDA | Alta |
-| 2026-11-26 | UNIDAD EJECUTORA DE SANEAMIENTO DEL VALLE DEL CAUCA | Prestar servicios de apoyo a la gestión llevando a cabo actividades de la caracterización de las condiciones s | $ 3.000.000 | SANTIAGO ALVAREZ VELASCO | Alta |
-| 2026-11-26 | UNIDAD EJECUTORA DE SANEAMIENTO DEL VALLE DEL CAUCA | Prestar servicios de apoyo a la gestión llevando cabo las actividades de inspección; diagnóstico sanitario e i | $ 3.000.000 | Daniela Diaz Moreno | Alta |
-| 2026-11-26 | MUNICIPIO DE PEREIRA- OFICIAL | PRESTACIÓN DE SERVICIOS DE APOYO A LA GESTIÓN PARA LA AUDITORÍA; VERIFICACIÓN Y DEPURACIÓN DE LA INFORMACIÓN T | $ 2.600.000 | Maria Jose Rios Arenas | Alta |
-
-## Procesos nuevos (26 relacionados de 699 publicados)
-
-| Fecha de publicacion | Entidad | Objeto | Precio base | Modalidad | Relacion |
-|---|---|---|---:|---|---|
-| 2026-11-26 | GOBERNACION DEL CHOCÓ. | REHABILITACIÓN DE PUNTOS CRÍTICOS EN LA VÍA DEPARTAMENTAL 1307 NÓVITA-LAS ÁNIMAS-QUIBDÓ, AFECTADOS POR EL EVEN | $ 1.829.190.555 | Contratación directa | Alta |
-| 2026-11-26 | SANTIAGO DE CALI DISTRITO ESPECIAL - SECRETARÍA DE GESTIÓN DEL RIESGO DE EMERGENCIAS Y DESASTRE | EJECUTAR LAS ACTIVIDADES DE DEMOLICIÓN, RETIRO, TRANSPORTE Y GESTIÓN INTEGRAL DE LOS RESIDUOS DE CONSTRUCCIÓN  | $ 1.653.630.851 | Contratación directa | Alta |
-| 2026-11-26 | MUNICIPIO DE PRADERA | ADQUISICIÓN DE PREDIO PARA LA IMPLEMENTACIÓN DEL PUNTO LIMPIO MUNICIPAL DE RESIDUOS DE CONSTRUCCIÓN Y DEMOLICI | $ 720.071.100 | Contratación directa | Media |
-| 2026-11-26 | UNIVERSIDAD DEL VALLE | EJECUTAR OBRAS DE MANTENIMIENTO PARA LA IMPERMEABILIZACIÓN EN CUBIERTAS DE LOS EDIFICIOS UBICADOS EN LAS SEDES | $ 696.534.904 | Contratación régimen especial | Media |
-| 2026-11-26 | MUNICIPIO DE FLORIDA | AUNAR ESFUERZOS TÉCNICOS, ADMINISTRATIVOS,OPERATIVOS Y FINANCIEROS PARA LA EJECUCIÓN DE ACCIONES INTEGRALES DE | $ 533.890.302 | Contratación directa | Media |
-| 2026-11-26 | HOSPITAL DEPARTAMENTAL SAN ANTONIO DE ROLDANILLO | DEMOLICIÓN PARCIAL Y OBRAS COMPLEMENTARIAS DE LAS ZONAS DE LA SEDE DEL HOSPITAL DEPARTAMENTAL SAN ANTONIO E.S. | $ 522.094.773 | Contratación régimen especial | Alta |
-| 2026-11-26 | ALCALDÍA MUNICIPAL DE EL ESPINAL | CONTRATAR EL MEJORAMIENTO Y ADECUACIONES LOCATIVAS DE LAS AREAS DESTINADAS A LA PREPARACION Y MANIPULACION DE  | $ 360.282.384 | Selección Abreviada de Menor Cuantía | Alta |
-| 2026-11-26 | UNIVERSIDAD TECNOLÓGICA DE PEREIRA | SISMO 2026: Obras eléctricas y de adecuaciones menores para adaptación de espacios para contingencias y trasla | $ 348.979.629 | Contratación régimen especial | Alta |
-| 2026-11-26 | MUNICIPIO DE YUMBO VALLE | PRESTAR SUMINISTRO DE AYUDAS HUMANITARIAS DE EMERGENCIA PARA ATENDER LAS AFECTACIONES, COMO CONSECUENCIA DE EM | $ 149.998.000 | Contratación directa | Alta |
-| 2026-11-26 | GOBERNACION DEL CHOCÓ. | INTERVENTORIA TECNICA, ADMINISTRATIVA Y FINANCIERA PARA EL CONTRATO CUYO OBJETO ES  REHABILITACIÓN DE PUNTOS C | $ 144.390.444 | Contratación directa | Alta |
-| 2026-11-26 | MUNICIPIO DE SEVILLA | PRESTACIÓN DE SERVICIOS DE EDUCACIÓN, FORTALECIENDO LOS VALORES EN LA CONVIVENCIA SOCIAL, UN COMPONENTE ESENCI | $ 59.209.806 | Contratación directa | Alta |
-| 2026-11-26 | IE JESUS VILLAFAÑE FRANCO | PRESTACION DE SERVICIOS DE MANO DE OBRA REFUERZO DE PAREDES SALONES DE LAS AFECTACIONES CAUSADAS POR EL TERREM | $ 26.888.343 | Contratación régimen especial | Alta |
-| 2026-11-26 | SANTIAGO DE CALI DISTRITO ESPECIAL - SECRETARÍA DE GESTIÓN DEL RIESGO DE EMERGENCIAS Y DESASTRE | Prestar servicios profesionales especializados a la Secretaría de Gestión del Riesgo de Emergencias y Desastre | $ 24.736.000 | Contratación directa | Alta |
-| 2026-11-26 | ALCALDIA MUNICIPIO DE VIJES | SERVICIO DE ALBERGUE A LOS ADULTOS MAYORES QUE LO REQUIERAN, (LUNES-DOMINGO) Y QUE SE ENCUENTREN EN SITUACION  | $ 18.000.000 | Contratación directa | Media |
-| 2026-11-27 | INSTITUCION EDUCATIVA JULIO CAICEDO Y TELLEZ | Contratar el suministro de los materiales e insumos de ferretería requeridos para la reparación y adecuación d | $ 15.221.404 | Contratación régimen especial | Alta |
-| 2026-11-26 | SANTIAGO DE CALI DISTRITO ESPECIAL - SECRETARÍA DE GESTIÓN DEL RIESGO DE EMERGENCIAS Y DESASTRE | Prestar servicios profesionales a la Secretaría de Gestión del Riesgo de Emergencias y Desastres del Distrito  | $ 14.072.000 | Contratación directa | Alta |
-| 2026-11-26 | MUNICIPIO DE YUMBO VALLE | REALIZAR LA INTERVENTORÍA TÉCNICA, ADMINISTRATIVA, FINANCIERA, AMBIENTAL Y JURÍDICA AL CONTRATO SUSCRITO DE LA | $ 13.965.400 | Mínima cuantía | Media |
-| 2026-11-26 | PERSONERIA MUNICIPALCAICEDONIA. | Prestación de servicios profesionales como geógrafo para apoyar a la Personería Municipal de Caicedonia en la  | $ 8.400.000 | Contratación directa | Alta |
-| 2026-11-26 | SANTIAGO DE CALI DISTRITO ESPECIAL - SECRETARÍA DE GESTIÓN DEL RIESGO DE EMERGENCIAS Y DESASTRE | Prestar servicios profesionales a la Secretaría de Gestión del Riesgo de Emergencias y Desastres del Distrito  | $ 7.894.000 | Contratación directa | Alta |
-| 2026-11-26 | SANTIAGO DE CALI DISTRITO ESPECIAL - SECRETARIA DE GOBIERNO | Prestar sus servicios de apoyo a la gestion en el desarrollo de actividades requeridas en la Secretaria de Gob | $ 7.102.000 | Contratación directa | Alta |
-| 2026-11-26 | INSTITUCION EDUCATIVA ALFONSO LOPEZ PUMAREJO - JAMUNDI | PRESTACION DE SERVICIOS DE REPARACIONES LOCATIVAS POR AFECTACIONES DEL TERREMOTO EN LAS SEDES ALFONSO LOPEZ PU | $ 6.756.000 | Contratación régimen especial | Alta |
-| 2026-11-26 | MUNICIPIO DE SANTA ROSA DE CABAL | PRESTACION DE SERVICIOS PROFESIONALES ESPECIALIZADOS PARA APOYAR LA REALIZACION DE LOS ANALISIS ESPACIALES CAR | $ 5.000.000 | Contratación directa | Alta |
-| 2026-11-26 | MUNICIPIO DE PEREIRA- OFICIAL | PRESTACIÓN DE SERVICIOS PROFESIONALES PARA ATENDER SITUACIONES TÉCNICAS EN EL CAMPO DE LA INGENIERÍA CIVIL, RE | $ 5.000.000 | Contratación directa | Alta |
-| 2026-11-26 | MUNICIPIO DE SANTA ROSA DE CABAL | PRESTACION DE SERVICIOS PROFESIONALES ESPECIALIZADOS COMO ARQUITECTO PARA APOYAR LA REALIZACION DE LOS ANÁLISI | $ 5.000.000 | Contratación directa | Alta |
-| 2026-11-26 | INSTITUTO DE FINANCIAMIENTO PROMOCIÓN Y DESARROLLO DE MANIZALES - INFI-MANIZALES | PRESTAR SERVICIOS DE APOYO A LA GESTIÓN A INFIMANIZALES COMO ASESOR TÉCNICO DEL EQUIPO DE APOYO DEL PLAN DE RE | $ 4.200.000 | Contratación directa | Alta |
-| 2026-11-26 | INSTITUCION EDUCATIVA LEOCADIO SALAZAR | SUMINISTRO DE EXTINTOR CO2 Y RECARGA DE EXTINTORES ABC 10 Y 20 LIBRAS Y DOTACIÓN DE BOTIQUÍN PARA EJECUCIÓN  D | $ 1.000.000 | Contratación régimen especial | Media |
-
-## Modificaciones sobre registros ya conocidos
-
-| Fuente | Identificador | Campo | Antes | Ahora |
-|---|---|---|---|---|
-| contratos | CO1.PCCNTR.10181729 | estado_contrato | En ejecución | terminado |
-| contratos | CO1.PCCNTR.10216834 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10202112 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10220750 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10208529 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10216037 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10218641 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10218663 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10217166 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10215290 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10216415 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10219742 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10225247 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10191640 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10223498 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10216421 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10216731 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10223862 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10216626 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10220279 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10216164 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10214918 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10198739 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10217030 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10209932 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10209932 | nombre_supervisor | No definido | Carlos Marino Santacruz Aguirre |
-| contratos | CO1.PCCNTR.10221319 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10215394 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10218542 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10072612 | valor_del_contrato | 7000000 | 10500000 |
-| contratos | CO1.PCCNTR.10072612 | estado_contrato | En ejecución | Modificado |
-| contratos | CO1.PCCNTR.10072612 | fecha_de_fin_del_contrato | 2026-11-30T23:00:00.000 | 2026-12-31T23:00:00.000 |
-| contratos | CO1.PCCNTR.10072612 | dias_adicionados | 0 | 31 |
-| contratos | CO1.PCCNTR.10072612 | valor_pendiente_de_pago | 7000000 | 10500000 |
-| contratos | CO1.PCCNTR.10167526 | estado_contrato | En ejecución | Modificado |
-| contratos | CO1.PCCNTR.10204303 | nombre_supervisor | No definido | Jorge Alberto Buitrago Trujillo |
-| contratos | CO1.PCCNTR.10213150 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10089906 | valor_del_contrato | 7000000 | 10500000 |
-| contratos | CO1.PCCNTR.10089906 | estado_contrato | En ejecución | Modificado |
-| contratos | CO1.PCCNTR.10089906 | fecha_de_fin_del_contrato | 2026-11-30T12:00:00.000 | 2026-12-31T12:00:00.000 |
-| contratos | CO1.PCCNTR.10089906 | dias_adicionados | 0 | 31 |
-| contratos | CO1.PCCNTR.10089906 | valor_pendiente_de_pago | 7000000 | 10500000 |
-| contratos | CO1.PCCNTR.10218737 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10220973 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10218708 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10096121 | valor_del_contrato | 8000000 | 12000000 |
-| contratos | CO1.PCCNTR.10096121 | estado_contrato | En ejecución | Modificado |
-| contratos | CO1.PCCNTR.10096121 | fecha_de_fin_del_contrato | 2026-11-30T23:59:00.000 | 2026-12-31T11:59:00.000 |
-| contratos | CO1.PCCNTR.10096121 | dias_adicionados | 0 | 30 |
-| contratos | CO1.PCCNTR.10096121 | valor_pendiente_de_pago | 8000000 | 12000000 |
-| contratos | CO1.PCCNTR.10216976 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10216254 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10216883 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10219126 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10219709 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10219709 | nombre_supervisor | No definido | JOSE LUIS CASTRO PEREIRA |
-| contratos | CO1.PCCNTR.10096006 | valor_pendiente_de_pago | 7000000 | 10500000 |
-| contratos | CO1.PCCNTR.10214535 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10095562 | valor_del_contrato | 8000000 | 12000000 |
-| contratos | CO1.PCCNTR.10095562 | estado_contrato | En ejecución | Modificado |
 
 ## Alertas
 
