@@ -1,6 +1,6 @@
 # Reporte de contratacion - urgencia manifiesta sismo 10 ago 2026
 
-**Corte:** 2026-11-29 21:36  |  **Ventana:** 2026-08-10 en adelante
+**Corte:** 2026-11-30 23:39  |  **Ventana:** 2026-08-10 en adelante
 
 ## Resumen · Cali, Valle del Cauca y UNGRD
 
@@ -8,43 +8,43 @@
 |---|---|
 | Contratos relacionados (alta + media) | 1174 |
 | Valor de esos contratos | $ 225.927.696.926 |
-| Procesos relacionados (alta + media) | 2030 |
-| Contratos nuevos en esta ejecucion | 570 |
-| Procesos nuevos en esta ejecucion | 0 |
-| Modificaciones detectadas | 3487 |
-| Registros revisados en total | 91281 |
+| Procesos relacionados (alta + media) | 2044 |
+| Contratos nuevos en esta ejecucion | 88 |
+| Procesos nuevos en esta ejecucion | 554 |
+| Modificaciones detectadas | 1583 |
+| Registros revisados en total | 91923 |
 
 ### Desglose por nivel de gobierno
 
 | Grupo | Contratos | Valor | Procesos |
 |---|---:|---:|---:|
-| Alcaldía de Cali | 565 | $ 98.616.774.878 | 824 |
-| Gobernación del Valle | 11 | $ 14.215.066.042 | 101 |
-| Otras entidades del Valle | 537 | $ 102.221.670.832 | 949 |
+| Alcaldía de Cali | 565 | $ 98.616.774.878 | 830 |
+| Gobernación del Valle | 11 | $ 14.215.066.042 | 102 |
+| Otras entidades del Valle | 537 | $ 102.221.670.832 | 956 |
 | UNGRD y FNGRD | 0 | $ 0 | 0 |
 
 ### Contratación ordinaria de la Alcaldía y la Gobernación
 
 | Grupo | Contratos | Valor | Procesos |
 |---|---:|---:|---:|
-| Alcaldía de Cali | 11794 | $ 527.540.150.589 | 10653 |
-| Gobernación del Valle | 8121 | $ 203.634.484.580 | 7585 |
-| Descentralizadas de Cali | 463 | $ 290.634.704.794 | 2478 |
-| Descentralizadas de la Gobernación | 3697 | $ 85.398.729.407 | 5389 |
+| Alcaldía de Cali | 11862 | $ 533.630.883.089 | 10773 |
+| Gobernación del Valle | 8124 | $ 204.491.984.580 | 7729 |
+| Descentralizadas de Cali | 463 | $ 290.634.704.794 | 2487 |
+| Descentralizadas de la Gobernación | 3697 | $ 85.911.229.407 | 5450 |
 | UNGRD | 8 | $ 198.717.066 | 355 |
 
 No tiene relación con el sismo y no suma en los indicadores de arriba. Se incluye porque son las dos entidades que expidieron los decretos.
 
 ### Referencia: fuera del Valle del Cauca
 
-- **Relacionados con el sismo:** 423 contratos ($ 156.741.048.472) y 568 procesos de otras regiones del país.
-- **Urgencia manifiesta por otras causas:** 383 contratos ($ 888.759.570.106) y 635 procesos. No tienen relación con el sismo; sirven para dimensionar cuánta urgencia manifiesta se declara en el país por motivos distintos.
+- **Relacionados con el sismo:** 424 contratos ($ 156.821.048.472) y 574 procesos de otras regiones del país.
+- **Urgencia manifiesta por otras causas:** 385 contratos ($ 889.976.166.234) y 641 procesos. No tienen relación con el sismo; sirven para dimensionar cuánta urgencia manifiesta se declara en el país por motivos distintos.
 
 Nada de lo anterior cuenta en los indicadores de Cali y el Valle.
 
 ## SECOP I
 
-- **Relacionados con el sismo: 315** (179 que suman en los indicadores, por $ 24.230.054.761).
+- **Relacionados con el sismo: 317** (181 que suman en los indicadores, por $ 24.941.626.149).
 
 | Fecha | Entidad | Objeto | Valor | Modalidad / causal | Relacion |
 |---|---|---|---:|---|---|
@@ -56,6 +56,7 @@ Nada de lo anterior cuenta en los indicadores de Cali y el Valle.
 | 2026-08-26 | VALLE DEL CAUCA - ALCALDÍA MUNICIPIO DE EL CAIRO | ADQUISICIoN DE UNA (1) RETROEXCAVADORA PARA LA REMOCIoN DE ESCOMBROS; LA HABILITACIoN Y REHABILITACIoN DE ViAS | $ 720.000.000 | Contratación Directa (Ley 1150 de 2007) · Urgencia Manifiesta (Literal A) | Alta |
 | 2026-10-27 | RISARALDA - ALCALDÍA MUNICIPIO DE QUINCHIA | REALIZAR EL SUMINISTRO Y TRANSPORTE DE MATERIALES DE CONSTRUCCIoN; PARA ATENDER A FAMILIAS INDiGENAS DEL TERRI | $ 575.287.135 | Contratación Directa (Ley 1150 de 2007) · Urgencia Manifiesta (Literal A) | Alta |
 | 2026-08-28 | CAUCA - FONDO DE VIVIENDA MUNICIPAL Y REFORMA URBANA DEL MUNICIPIO DE PUERTO TEJADA | EJECUCIoN DE OBRAS DE ADECUACIoN; MEJORAMIENTO Y REFORZAMIENTO DE LAS VIVIENDAS AFECTADAS POR EL EVENTO SiSMIC | $ 550.000.000 | Contratación Directa (Ley 1150 de 2007) · Urgencia Manifiesta (Literal A) | Alta |
+| 2026-11-25 | VALLE DEL CAUCA - ALCALDÍA MUNICIPIO DE ARGELIA | GERENCIA DE RECURSOS PARA FACILITAR EL ACCESO DE LA POBLACIoN A LOS SERVICIOS DE SANEAMIENTO BaSICO RURAL CON  | $ 489.819.043 | Contratación Directa (Ley 1150 de 2007) · Contratos Interadministrativos (Literal C) | Media |
 | 2026-10-02 | VALLE DEL CAUCA - CÁMARA DE COMERCIO DE CALI | AUNAR ESFUERZOS TeCNICOS; FINANCIEROS Y OPERATIVOS PARA CONTRIBUIR A LA REACTIVACIoN Y RECUPERACIoN DEL SECTOR | $ 487.802.256 | Régimen Especial · No Definido | Alta |
 | 2026-08-18 | RISARALDA - ALCALDÍA MUNICIPIO DE PUEBLO RICO | SUMINISTRO DE ELEMENTOS DE FERRETERiA DESTINADOS A LA ATENCIoN DE LA EMERGENCIA; REHABILITACIoN Y RECONSTRUCCI | $ 460.953.226 | Contratación Directa (Ley 1150 de 2007) · Urgencia Manifiesta (Literal A) | Alta |
 | 2026-08-29 | VALLE DEL CAUCA - ALCALDÍA MUNICIPIO DE EL ÁGUILA | SUMINISTRO Y ENTREGA DE MATERIALES DE FERRETERiA PARA EL MEJORAMIENTO POR AUTOCONSTRUCCIoN DE VIVIENDAS AFECTA | $ 445.285.043 | Contratación Directa (Ley 1150 de 2007) · Urgencia Manifiesta (Literal A) | Alta |
@@ -77,7 +78,6 @@ Nada de lo anterior cuenta en los indicadores de Cali y el Valle.
 | 2026-08-20 | TOLIMA - ALCALDÍA MUNICIPIO DE ROVIRA | CONTRATAR EL SUMINISTRO A MONTO AGOTABLE DE MATERIALES DE CONSTRUCCIoN PARA LA REHABILITACIoN; REPARACIoN Y RE | $ 250.000.000 | Contratación Directa (Ley 1150 de 2007) · Urgencia Manifiesta (Literal A) | Alta |
 | 2026-11-19 | RISARALDA - CÁMARA DE COMERCIO DE PEREIRA | AUNAR ESFUERZOS TeCNICOS; ADMINISTRATIVOS; LOGiSTICOS Y FINANCIEROS ENTRE LA CaMARA DE COMERCIO DE PEREIRA Y L | $ 240.000.000 | Régimen Especial · No Definido | Alta |
 | 2026-11-05 | VALLE DEL CAUCA - ALCALDÍA MUNICIPIO DE ARGELIA | ADQUISICIoN; A TiTULO DE COMPRAVENTA; DEL BIEN INMUEBLE UBICADO EN LA CALLE 2 # 8  58; aREA URBANA DEL MUNICIP | $ 227.000.000 | Contratación Directa (Ley 1150 de 2007) · Urgencia Manifiesta (Literal A) | Alta |
-| 2026-10-16 | CHOCÓ - ALCALDÍA MUNICIPIO DE MEDIO ATRATO | SUMINISTRO; TRANSPORTE Y ENTREGA DE MATERIALES DE FERRETERiA PARA EL MEJORAMIENTO DE LAS VIVIENDAS AFECTADAS E | $ 199.275.189 | Contratación Directa (Ley 1150 de 2007) · Urgencia Manifiesta (Literal A) | Alta |
 
 _No se listan 216 registros de SECOP I con urgencia manifiesta por otras causas o por calamidades anteriores al sismo. Quedan en `datos/secop1.csv`._
 
@@ -107,95 +107,101 @@ _Se revisaron 365 registros de contratacion de estas dos entidades en la ventana
 | INSTITUTO TECNICO NACIONAL DE COMERCIO SIMON RODRIGUEZ | 3 | $ 2.988.923.153 |
 | SANTIAGO DE CALI DISTRITO ESPECIAL - SECRETARIA DE INFRAESTRUCTURA | 2 | $ 2.849.451.216 |
 
-## Contratos nuevos (20 relacionados de 570 publicados)
+## Contratos nuevos (1 relacionados de 88 publicados)
 
 | Fecha de firma | Entidad | Objeto | Valor | Proveedor | Relacion |
 |---|---|---|---:|---|---|
-| 2026-11-27 | SANTIAGO DE CALI DISTRITO ESPECIAL - SECRETARÍA DE GESTIÓN DEL RIESGO DE EMERGENCIAS Y DESASTRE | EJECUTAR ACTIVIDADES DE REPIQUE; DEMOLICIÓN Y GESTIÓN INTEGRAL DEL RCD EN EL CONJUNTO RESIDENCIAL GUADALUPE; E | $ 3.708.021.522 | DEMOLICIONES ATILA IMPLOSION S.A.S. | Alta |
-| 2026-11-27 | SANTIAGO DE CALI DISTRITO ESPECIAL - SECRETARÍA DE GESTIÓN DEL RIESGO DE EMERGENCIAS Y DESASTRE | PRESTAR SERVICIOS DE APOYO LOGÍSTICO; POR MONTO AGOTABLE A PRECIOS UNITARIOS FIJOS; PARA FORTALECER LA CAPACID | $ 2.932.307.415 | TODO FACIL SAS | Alta |
-| 2026-11-27 | GOBERNACION DEL CHOCÓ. | REHABILITACIÓN DE PUNTOS CRÍTICOS EN LA VÍA DEPARTAMENTAL 1307 NÓVITA-LAS ÁNIMAS-QUIBDÓ; AFECTADOS POR EL EVEN | $ 1.829.190.555 | INGENIERIA & CONSTRUCCIONES JARLOMO SAS | Alta |
-| 2026-11-27 | SANTIAGO DE CALI DISTRITO ESPECIAL - SECRETARÍA DE GESTIÓN DEL RIESGO DE EMERGENCIAS Y DESASTRE | EJECUTAR LAS ACTIVIDADES DE DEMOLICIÓN; RETIRO; TRANSPORTE Y GESTIÓN INTEGRAL DE LOS RESIDUOS DE CONSTRUCCIÓN  | $ 1.653.630.851 | INCODI | Alta |
-| 2026-11-27 | MUNICIPIO DE BUGALAGRANDE | IMPLEMENTACIÓN DE SOLUCIONES DE SANEAMIENTO BÁSICO MEDIANTE EL SUMINISTRO E INSTALACIÓN DE SISTEMAS INDIVIDUAL | $ 431.292.611 | TERRA ARQUITECTOS SAS | Media |
-| 2026-11-27 | LOCALIDAD ISLA DEL CASCAJAL | AUNAR ESFUERZOS TECNICOS; HUMANOS; ADMINISTRATIVOS Y FINANCIEROS PARA EL FORTALECIMIENTO Y REACTIVACION ECONOM | $ 306.983.654 | FUNDACION RAFAEL FE Y ESPERANZA | Alta |
-| 2026-11-27 | ALCALDIA MUNICIPAL DE YOTOCO | AUNAR ESFUERZOS TÉCNICOS; ADMINISTRATIVOS; OPERATIVOS Y FINANCIEROS PARA EL DESARROLLO DE LA ESTRATEGIA DE DES | $ 130.000.000 | FUNMUNAYCO | Alta |
-| 2026-11-27 | ALCALDIA DISTRITAL DE BUENAVENTURA-VALLE | PRESTACIÓN DE SERVICIOS DE APOYO LOGÍSTICO PARA LA PROMOCIÓN DE UNIDADES PRODUCTIVAS A BENEFICIARIAS DEL PROGR | $ 102.428.254 | EVENTOS Y PRODUCCIONES LONDON MUSIC SAS | Media |
-| 2026-11-27 | MUNICIPIO DE SEVILLA | PRESTACIÓN DE SERVICIOS DE EDUCACIÓN; FORTALECIENDO LOS VALORES EN LA CONVIVENCIA SOCIAL; UN COMPONENTE ESENCI | $ 59.209.806 | FUNDACIÓN SANAM SERVICIOS DE SALUD NUTRICIÓN Y AMBIENTE | Alta |
-| 2026-11-27 | ALCALDIA MUNICIPAL DE SAN PEDRO VALLE DEL CAUCA | SUMINISTRO DE MATERIALES DE CONSTRUCCIÓN PARA LA ATENCIÓN; ASISTENCIA Y RECONSTRUCCIÓN DE LAS VIVIENDAS DE LAS | $ 49.000.000 | MOISES MENDOZA MUÑOZ | Alta |
-| 2026-11-27 | ALCALDIA MUNICIPIO DE CIRCASIA QUINDIO | PRESTACIÓN DE SERVICIO DE ALOJAMIENTO TEMPORAL O DE EMERGENCIA PARA PERSONAS DAMNIFICADAS POR EL SISMO DEL 10  | $ 36.900.000 | ISABEL SOFIA ZAPATA GUTIERREZ | Alta |
-| 2026-11-27 | ALCALDÍA MUNICIPAL DE ROLDANILLO | PRESTACION DE SERVICIOS DE APOYO OPERATIVO Y LOGÍSTICO PARA EL DESARROLLO DE TALLERES EDUCATIVOS Y ESTRATEGIAS | $ 29.945.000 | FUNDACIÓN VIDA SILVESTRE | Media |
-| 2026-11-27 | SANTIAGO DE CALI DISTRITO ESPECIAL - SECRETARIA DE GOBIERNO | Prestar servicios profesionales en la gestión jurídica de la Secretaría de Gobierno. | $ 12.494.000 | Maria Cristina Torrado Ramirez | Alta |
-| 2026-11-27 | SANTIAGO DE CALI DISTRITO ESPECIAL - SECRETARIA DE GOBIERNO | Prestar servicios de apoyo a la gestión al desarrollo de talleres de la estrategia de gobernanza en la Secreta | $ 7.102.000 | LUZ STELLA LOPEZ MOLANO | Alta |
-| 2026-11-27 | SANTIAGO DE CALI DISTRITO ESPECIAL - SECRETARIA DE GOBIERNO | Prestar sus servicios de apoyo a la gestion en el desarrollo de actividades requeridas en la Secretaria de Gob | $ 7.102.000 | Maria Camila Yepes Marin | Alta |
-| 2026-11-27 | SANTIAGO DE CALI DISTRITO ESPECIAL - SECRETARIA DE GOBIERNO | Prestar servicios de apoyo a la gestión en la comunicación institucional y administrativa de la Secretaría de  | $ 6.510.000 | VIVIAN DANIELA ZAPATA GONZALEZ | Alta |
-| 2026-11-27 | ALCALDIA MUNICIPAL DE SAN PEDRO VALLE DEL CAUCA | PRESTACIÓN DE SERVICIOS DE APOYO A LA GESTIÓN PARA EL FORTALECIMIENTO ADMINISTRATIVO Y DOCUMENTAL DE LA OFICIN | $ 4.600.000 | CRISTIAN OROZCO | Alta |
-| 2026-11-27 | ALCALDIA MUNICIPIO DE CALARCA | PRESTACIÓN DE SERVICIOS PROFESIONALES PARA BRINDAR APOYO TÉCNICO A LA SECRETARÍA DE PLANEACIÓN MUNICIPAL DE CA | $ 3.570.000 | VALENTINA SUÁREZ FERNÁDEZ | Alta |
-| 2026-11-27 | ALCALDIA MUNICIPIO DE CALARCA | Contrato de prestación de servicios profesionales para brindar apoyo en las visitas técnicas a los predios afe | $ 3.228.000 | Jorge Esteban Mora Mejia | Alta |
-| 2026-11-27 | MUNICIPIO DE TORO | PRESTAR SERVICIOS DE APOYO OPERATIVO LOGÍSTICO A LA ADMINISTRACIÓN MUNICIPAL DE TORO; VALLE DEL CAUCA; MEDIANT | $ 2.300.000 | HECTOR DE JESUS MORALES | Alta |
+| 2026-11-28 | MUNICIPIO DE PALERMO HUILA | SUMINISTRO DE MATERIALES DE CONSTRUCCIÓN Y FERRETERÍA PARA ATENDER A LA POBLACION VICTIMA DE LA EMERGENCIA CON | $ 80.000.000 | FERREHORIZONTE NEIVA SAS | Alta |
+
+## Procesos nuevos (20 relacionados de 554 publicados)
+
+| Fecha de publicacion | Entidad | Objeto | Precio base | Modalidad | Relacion |
+|---|---|---|---:|---|---|
+| 2026-11-27 | SANTIAGO DE CALI DISTRITO ESPECIAL - SECRETARÍA DE GESTIÓN DEL RIESGO DE EMERGENCIAS Y DESASTRE | EJECUTAR ACTIVIDADES DE REPIQUE, DEMOLICIÓN Y GESTIÓN INTEGRAL DEL RCD EN EL CONJUNTO RESIDENCIAL GUADALUPE, E | $ 3.708.021.522 | Contratación directa | Alta |
+| 2026-11-27 | DEPARTAMENTO DEL VALLE DEL CAUCA-SECRETARIA DE GESTION DEL RIESGO DE DESASTRES | RESTACIÓN DE SERVICIOS PARA LA EVALUACION, CLASIFICACIÓN, ESTIMACIÓN PRESUPUESTAL Y SEGUIMIENTO DE LOS DAÑOS E | $ 3.466.848.000 | Contratación régimen especial | Alta |
+| 2026-11-27 | SANTIAGO DE CALI DISTRITO ESPECIAL - SECRETARÍA DE GESTIÓN DEL RIESGO DE EMERGENCIAS Y DESASTRE | PRESTAR SERVICIOS DE APOYO LOGÍSTICO, POR MONTO AGOTABLE A PRECIOS UNITARIOS FIJOS, PARA FORTALECER LA CAPACID | $ 2.932.307.415 | Contratación directa | Alta |
+| 2026-11-27 | LOCALIDAD ISLA DEL CASCAJAL | AUNAR ESFUERZOS TECNICOS, HUMANOS, ADMINISTRATIVOS Y FINANCIEROS PARA EL FORTALECIMIENTO Y REACTIVACION ECONOM | $ 306.983.654 | Contratación régimen especial | Alta |
+| 2026-11-27 | ALCALDIA DE ISTMINA | CONTRATAR LA OPTIMIZACIÓN Y MEJORAMIENTO DEL SISTEMA DE ACUEDUCTO DEL CORREGIMIENTO DE BOCA DE LUIS, UBICADO E | $ 130.000.000 | Contratación directa | Alta |
+| 2026-11-27 | MUNICIPIO DE MARMATO CALDAS | SUMINISTRO DE MATERIALES DE CONSTRUCCIÓN PARA LA ATENCIÓN DE FAMILIAS AFECTADAS POR EL SISMO OCURRIDO EL 10 DE | $ 110.000.000 | Selección abreviada subasta inversa | Alta |
+| 2026-11-27 | INSTITUCION EDUCATIVA VILLASANTANA | Realizar adecuaciones locativas en la Institución Educativa Villa Santana para la vigencia 2026, encaminadas a | $ 34.900.000 | Contratación régimen especial | Alta |
+| 2026-11-27 | MUNICIPIO DE DAGUA | REALIZAR LA INTERVENCIÓN Y ADECUACIÓN ESTRUCTURAL DE LAS INSTALACIONES DEL HOGAR INFANTIL NUESTRA SEÑORA DE LO | $ 29.998.945 | Mínima cuantía | Media |
+| 2026-11-27 | NUESTRA SEÑORA DE CHIQUINQUIRA | CONTRATAR LA EJECUCIÓN A TODO COSTO DE TRABAJOS DE MANTENIMIENTO, REPARACIÓN, DEMOLICIÓN Y ADECUACIÓN DE DIFER | $ 14.350.000 | Contratación régimen especial | Media |
+| 2026-11-27 | SANTIAGO DE CALI DISTRITO ESPECIAL - SECRETARIA DE GOBIERNO | Prestar servicios profesionales en la gestión jurídica de la Secretaría de Gobierno. | $ 12.494.000 | Contratación directa | Alta |
+| 2026-11-27 | MUNICIPIO DE FLORIDA | PRESTACIÓN DE SERVICIOS DE APOYO TÉCNICO EN ELECTROMECÁNICA PARA REALIZAR EL DIAGNÓSTICO Y EL MANTENIMIENTO PR | $ 9.000.000 | Contratación directa | Media |
+| 2026-11-27 | SANTIAGO DE CALI DISTRITO ESPECIAL - SECRETARIA DE GOBIERNO | Prestar sus servicios de apoyo a la gestion en el desarrollo de actividades requeridas en la Secretaria de Gob | $ 7.102.000 | Contratación directa | Alta |
+| 2026-11-27 | SANTIAGO DE CALI DISTRITO ESPECIAL - SECRETARIA DE GOBIERNO | Prestar servicios de apoyo a la gestión al desarrollo de talleres de la estrategia de gobernanza en la Secreta | $ 7.102.000 | Contratación directa | Alta |
+| 2026-11-27 | SANTIAGO DE CALI DISTRITO ESPECIAL - SECRETARIA DE GOBIERNO | Prestar servicios de apoyo a la gestión en la comunicación institucional y administrativa de la Secretaría de  | $ 6.510.000 | Contratación directa | Alta |
+| 2026-11-27 | INSTITUCION EDUCATIVA TECNICO INDUSTRIAL DONALD RODRIGO TAFUR | COMPRA MUEBLES Y ENSERES | $ 4.438.700 | Contratación régimen especial | Media |
+| 2026-11-27 | INSTITUTO DE FINANCIAMIENTO PROMOCIÓN Y DESARROLLO DE MANIZALES - INFI-MANIZALES | PRESTAR SERVICIOS DE APOYO A LA GESTIÓN A INFIMANIZALES COMO ASESOR TÉCNICO DEL EQUIPO DE APOYO DEL PLAN DE RE | $ 4.200.000 | Contratación directa | Alta |
+| 2026-11-27 | MUNICIPIO DE FLORIDA | PRESTACIÓN DE SERVICIOS DE APOYO OPERATIVO Y LOGÍSTICO PARA LA RECOPILACIÓN, ORGANIZACIÓN Y REGISTRO DE INFORM | $ 4.000.000 | Contratación directa | Media |
+| 2026-11-27 | ALCALDIA MUNICIPIO DE CALARCA | PRESTACIÓN DE SERVICIOS PROFESIONALES PARA BRINDAR APOYO TÉCNICO A LA SECRETARÍA DE PLANEACIÓN MUNICIPAL DE CA | $ 3.570.000 | Contratación directa | Alta |
+| 2026-11-27 | ALCALDIA MUNICIPIO DE CALARCA | Contrato de prestación de servicios profesionales para brindar apoyo en las visitas técnicas a los predios afe | $ 3.228.000 | Contratación directa | Alta |
+| 2026-11-27 | MUNICIPIO DE TORO | PRESTAR SERVICIOS DE APOYO OPERATIVO LOGÍSTICO A LA ADMINISTRACIÓN MUNICIPAL DE TORO, VALLE DEL CAUCA, MEDIANT | $ 2.300.000 | Contratación directa | Alta |
 
 ## Modificaciones sobre registros ya conocidos
 
 | Fuente | Identificador | Campo | Antes | Ahora |
 |---|---|---|---|---|
-| contratos | CO1.PCCNTR.10228319 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10223695 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10205958 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10226937 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.9992675 | valor_del_contrato | 25134000 | 33512000 |
-| contratos | CO1.PCCNTR.9992675 | estado_contrato | En ejecución | Modificado |
-| contratos | CO1.PCCNTR.9992675 | fecha_de_fin_del_contrato | 2026-11-30T23:59:00.000 | 2026-12-31T11:59:00.000 |
-| contratos | CO1.PCCNTR.9992675 | dias_adicionados | 0 | 30 |
-| contratos | CO1.PCCNTR.9992675 | valor_pendiente_de_pago | 25134000 | 33512000 |
-| contratos | CO1.PCCNTR.10188195 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10002751 | estado_contrato | En ejecución | Cerrado |
-| contratos | CO1.PCCNTR.10073722 | estado_contrato | En ejecución | Cerrado |
-| contratos | CO1.PCCNTR.10073722 | valor_pagado | 0 | 4000000 |
-| contratos | CO1.PCCNTR.10073722 | dias_adicionados | 0 | 364 |
-| contratos | CO1.PCCNTR.10073722 | valor_pendiente_de_pago | 4000000 | 0 |
-| contratos | CO1.PCCNTR.10208422 | nombre_supervisor | NEY HERNANDO MUÑOZ SANCHEZ | ADRIANA GIRALDO GALLEGO |
-| contratos | CO1.PCCNTR.10224092 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10200230 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10200230 | valor_pendiente_de_pago | 0 | 7894000 |
-| contratos | CO1.PCCNTR.10222799 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10060122 | valor_del_contrato | 12000000 | 18000000 |
-| contratos | CO1.PCCNTR.10060122 | estado_contrato | En ejecución | Modificado |
-| contratos | CO1.PCCNTR.10060122 | fecha_de_fin_del_contrato | 2026-11-30T23:59:00.000 | 2026-12-31T23:59:00.000 |
-| contratos | CO1.PCCNTR.10060122 | dias_adicionados | 0 | 31 |
-| contratos | CO1.PCCNTR.10060122 | valor_pendiente_de_pago | 12000000 | 18000000 |
-| contratos | CO1.PCCNTR.10206637 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10221459 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10060112 | valor_del_contrato | 10000000 | 15000000 |
-| contratos | CO1.PCCNTR.10060112 | estado_contrato | En ejecución | Modificado |
-| contratos | CO1.PCCNTR.10060112 | fecha_de_fin_del_contrato | 2026-11-30T23:59:00.000 | 2026-12-31T23:59:00.000 |
-| contratos | CO1.PCCNTR.10060112 | dias_adicionados | 0 | 31 |
-| contratos | CO1.PCCNTR.10060112 | valor_pendiente_de_pago | 10000000 | 15000000 |
-| contratos | CO1.PCCNTR.10210501 | nombre_supervisor | No definido | LUIS EDUARDO VARELA GUTIERREZ |
-| contratos | CO1.PCCNTR.10214441 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10227264 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10076518 | estado_contrato | En ejecución | Cerrado |
-| contratos | CO1.PCCNTR.10076518 | valor_pagado | 0 | 4000000 |
-| contratos | CO1.PCCNTR.10076518 | valor_pendiente_de_pago | 4000000 | 0 |
-| contratos | CO1.PCCNTR.10219089 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10002396 | estado_contrato | En ejecución | Cerrado |
-| contratos | CO1.PCCNTR.10225334 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10228645 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10227639 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10202599 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10220893 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10224451 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10219770 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10224455 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10223395 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.9806747 | estado_contrato | En ejecución | Cerrado |
-| contratos | CO1.PCCNTR.10211415 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10226326 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10224183 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10231224 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10222707 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.9859711 | valor_del_contrato | 12000000 | 16000000 |
-| contratos | CO1.PCCNTR.9859711 | estado_contrato | En ejecución | Modificado |
-| contratos | CO1.PCCNTR.9859711 | fecha_de_fin_del_contrato | 2026-11-30T11:59:00.000 | 2026-12-31T11:59:00.000 |
-| contratos | CO1.PCCNTR.9859711 | dias_adicionados | 0 | 31 |
-| contratos | CO1.PCCNTR.9859711 | valor_pendiente_de_pago | 12000000 | 16000000 |
+| contratos | CO1.PCCNTR.10226317 | estado_contrato | Aprobado | En ejecución |
+| contratos | CO1.PCCNTR.10224409 | estado_contrato | Aprobado | En ejecución |
+| contratos | CO1.PCCNTR.10224409 | proveedor_adjudicado | ANDREY ALEXIS HERNANDEZ MARTINEZ | andrey alexis hernandez martinez |
+| contratos | CO1.PCCNTR.10230182 | estado_contrato | Aprobado | En ejecución |
+| contratos | CO1.PCCNTR.10225263 | estado_contrato | Aprobado | En ejecución |
+| contratos | CO1.PCCNTR.9995467 | valor_pendiente_de_pago | 11841000 | 15788000 |
+| contratos | CO1.PCCNTR.9995390 | valor_pendiente_de_pago | 6813000 | 9084000 |
+| contratos | CO1.PCCNTR.10231461 | estado_contrato | Aprobado | En ejecución |
+| contratos | CO1.PCCNTR.9839496 | valor_del_contrato | 14204000 | 17755000 |
+| contratos | CO1.PCCNTR.9839496 | estado_contrato | En ejecución | Modificado |
+| contratos | CO1.PCCNTR.9839496 | fecha_de_fin_del_contrato | 2026-11-30T23:59:00.000 | 2026-12-31T23:59:00.000 |
+| contratos | CO1.PCCNTR.9839496 | dias_adicionados | 0 | 31 |
+| contratos | CO1.PCCNTR.9839496 | valor_pendiente_de_pago | 14204000 | 17755000 |
+| contratos | CO1.PCCNTR.10231299 | estado_contrato | Aprobado | En ejecución |
+| contratos | CO1.PCCNTR.10221496 | estado_contrato | Aprobado | En ejecución |
+| contratos | CO1.PCCNTR.10218197 | estado_contrato | Aprobado | En ejecución |
+| contratos | CO1.PCCNTR.10218507 | estado_contrato | Aprobado | En ejecución |
+| contratos | CO1.PCCNTR.10226340 | estado_contrato | Aprobado | En ejecución |
+| contratos | CO1.PCCNTR.10231262 | estado_contrato | Aprobado | En ejecución |
+| contratos | CO1.PCCNTR.10220970 | estado_contrato | Aprobado | En ejecución |
+| contratos | CO1.PCCNTR.10096613 | valor_pendiente_de_pago | 5000000 | 7500000 |
+| contratos | CO1.PCCNTR.10222559 | estado_contrato | Aprobado | En ejecución |
+| contratos | CO1.PCCNTR.10095526 | valor_pendiente_de_pago | 7000000 | 10500000 |
+| contratos | CO1.PCCNTR.10228701 | estado_contrato | Aprobado | En ejecución |
+| contratos | CO1.PCCNTR.9995663 | valor_pendiente_de_pago | 16989000 | 22652000 |
+| contratos | CO1.PCCNTR.10100102 | valor_pendiente_de_pago | 5000000 | 7500000 |
+| contratos | CO1.PCCNTR.10221228 | estado_contrato | Aprobado | En ejecución |
+| contratos | CO1.PCCNTR.10223130 | estado_contrato | Aprobado | En ejecución |
+| contratos | CO1.PCCNTR.10226121 | estado_contrato | Aprobado | En ejecución |
+| contratos | CO1.PCCNTR.10183040 | estado_contrato | Aprobado | En ejecución |
+| contratos | CO1.PCCNTR.10218219 | estado_contrato | Aprobado | En ejecución |
+| contratos | CO1.PCCNTR.10216147 | estado_contrato | Aprobado | En ejecución |
+| contratos | CO1.PCCNTR.9864167 | valor_pendiente_de_pago | 11168000 | 13960000 |
+| contratos | CO1.PCCNTR.9992850 | valor_del_contrato | 11841000 | 15788000 |
+| contratos | CO1.PCCNTR.9992850 | estado_contrato | En ejecución | Modificado |
+| contratos | CO1.PCCNTR.9992850 | fecha_de_fin_del_contrato | 2026-11-30T23:59:00.000 | 2026-12-31T23:59:00.000 |
+| contratos | CO1.PCCNTR.9992850 | dias_adicionados | 0 | 31 |
+| contratos | CO1.PCCNTR.9992850 | valor_pendiente_de_pago | 11841000 | 15788000 |
+| contratos | CO1.PCCNTR.10228601 | estado_contrato | Aprobado | En ejecución |
+| contratos | CO1.PCCNTR.9982390 | valor_pendiente_de_pago | 8715000 | 11620000 |
+| contratos | CO1.PCCNTR.10211912 | estado_contrato | Aprobado | En ejecución |
+| contratos | CO1.PCCNTR.9995395 | valor_pendiente_de_pago | 14415000 | 19220000 |
+| contratos | CO1.PCCNTR.10095439 | valor_pendiente_de_pago | 8000000 | 12000000 |
+| contratos | CO1.PCCNTR.10228947 | estado_contrato | Aprobado | En ejecución |
+| contratos | CO1.PCCNTR.10231766 | estado_contrato | Aprobado | En ejecución |
+| contratos | CO1.PCCNTR.10222688 | estado_contrato | Aprobado | En ejecución |
+| contratos | CO1.PCCNTR.10221054 | estado_contrato | Aprobado | En ejecución |
+| contratos | CO1.PCCNTR.10231805 | estado_contrato | Aprobado | En ejecución |
+| contratos | CO1.PCCNTR.10224415 | estado_contrato | Aprobado | En ejecución |
+| contratos | CO1.PCCNTR.10216806 | estado_contrato | Aprobado | En ejecución |
+| contratos | CO1.PCCNTR.10220971 | estado_contrato | Aprobado | En ejecución |
+| contratos | CO1.PCCNTR.10222766 | estado_contrato | Aprobado | En ejecución |
+| contratos | CO1.PCCNTR.9982119 | valor_pendiente_de_pago | 8715000 | 11620000 |
+| contratos | CO1.PCCNTR.9936776 | valor_pendiente_de_pago | 6327000 | 8436000 |
+| contratos | CO1.PCCNTR.10231742 | estado_contrato | Aprobado | En ejecución |
+| contratos | CO1.PCCNTR.10231837 | estado_contrato | Aprobado | En ejecución |
+| contratos | CO1.PCCNTR.10231467 | estado_contrato | Aprobado | En ejecución |
+| contratos | CO1.PCCNTR.10233036 | estado_contrato | Aprobado | En ejecución |
+| contratos | CO1.PCCNTR.10221314 | estado_contrato | Aprobado | En ejecución |
+| contratos | CO1.PCCNTR.10229041 | estado_contrato | Aprobado | En ejecución |
 
 ## Alertas
 
