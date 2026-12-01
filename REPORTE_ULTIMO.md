@@ -1,6 +1,6 @@
 # Reporte de contratacion - urgencia manifiesta sismo 10 ago 2026
 
-**Corte:** 2026-11-30 23:39  |  **Ventana:** 2026-08-10 en adelante
+**Corte:** 2026-12-01 04:50  |  **Ventana:** 2026-08-10 en adelante
 
 ## Resumen · Cali, Valle del Cauca y UNGRD
 
@@ -9,9 +9,9 @@
 | Contratos relacionados (alta + media) | 1174 |
 | Valor de esos contratos | $ 225.927.696.926 |
 | Procesos relacionados (alta + media) | 2044 |
-| Contratos nuevos en esta ejecucion | 88 |
-| Procesos nuevos en esta ejecucion | 554 |
-| Modificaciones detectadas | 1583 |
+| Contratos nuevos en esta ejecucion | 0 |
+| Procesos nuevos en esta ejecucion | 0 |
+| Modificaciones detectadas | 0 |
 | Registros revisados en total | 91923 |
 
 ### Desglose por nivel de gobierno
@@ -44,7 +44,7 @@ Nada de lo anterior cuenta en los indicadores de Cali y el Valle.
 
 ## SECOP I
 
-- **Relacionados con el sismo: 317** (181 que suman en los indicadores, por $ 24.941.626.149).
+- **Relacionados con el sismo: 320** (181 que suman en los indicadores, por $ 24.941.626.149).
 
 | Fecha | Entidad | Objeto | Valor | Modalidad / causal | Relacion |
 |---|---|---|---:|---|---|
@@ -79,7 +79,7 @@ Nada de lo anterior cuenta en los indicadores de Cali y el Valle.
 | 2026-11-19 | RISARALDA - CÁMARA DE COMERCIO DE PEREIRA | AUNAR ESFUERZOS TeCNICOS; ADMINISTRATIVOS; LOGiSTICOS Y FINANCIEROS ENTRE LA CaMARA DE COMERCIO DE PEREIRA Y L | $ 240.000.000 | Régimen Especial · No Definido | Alta |
 | 2026-11-05 | VALLE DEL CAUCA - ALCALDÍA MUNICIPIO DE ARGELIA | ADQUISICIoN; A TiTULO DE COMPRAVENTA; DEL BIEN INMUEBLE UBICADO EN LA CALLE 2 # 8  58; aREA URBANA DEL MUNICIP | $ 227.000.000 | Contratación Directa (Ley 1150 de 2007) · Urgencia Manifiesta (Literal A) | Alta |
 
-_No se listan 216 registros de SECOP I con urgencia manifiesta por otras causas o por calamidades anteriores al sismo. Quedan en `datos/secop1.csv`._
+_No se listan 219 registros de SECOP I con urgencia manifiesta por otras causas o por calamidades anteriores al sismo. Quedan en `datos/secop1.csv`._
 
 ## UNGRD y FNGRD · NIT 900.478.966-6 y 900.978.341
 
@@ -106,102 +106,6 @@ _Se revisaron 365 registros de contratacion de estas dos entidades en la ventana
 | MUNICIPIO DE CALIMA EL DARIEN VALLE | 12 | $ 3.068.941.547 |
 | INSTITUTO TECNICO NACIONAL DE COMERCIO SIMON RODRIGUEZ | 3 | $ 2.988.923.153 |
 | SANTIAGO DE CALI DISTRITO ESPECIAL - SECRETARIA DE INFRAESTRUCTURA | 2 | $ 2.849.451.216 |
-
-## Contratos nuevos (1 relacionados de 88 publicados)
-
-| Fecha de firma | Entidad | Objeto | Valor | Proveedor | Relacion |
-|---|---|---|---:|---|---|
-| 2026-11-28 | MUNICIPIO DE PALERMO HUILA | SUMINISTRO DE MATERIALES DE CONSTRUCCIÓN Y FERRETERÍA PARA ATENDER A LA POBLACION VICTIMA DE LA EMERGENCIA CON | $ 80.000.000 | FERREHORIZONTE NEIVA SAS | Alta |
-
-## Procesos nuevos (20 relacionados de 554 publicados)
-
-| Fecha de publicacion | Entidad | Objeto | Precio base | Modalidad | Relacion |
-|---|---|---|---:|---|---|
-| 2026-11-27 | SANTIAGO DE CALI DISTRITO ESPECIAL - SECRETARÍA DE GESTIÓN DEL RIESGO DE EMERGENCIAS Y DESASTRE | EJECUTAR ACTIVIDADES DE REPIQUE, DEMOLICIÓN Y GESTIÓN INTEGRAL DEL RCD EN EL CONJUNTO RESIDENCIAL GUADALUPE, E | $ 3.708.021.522 | Contratación directa | Alta |
-| 2026-11-27 | DEPARTAMENTO DEL VALLE DEL CAUCA-SECRETARIA DE GESTION DEL RIESGO DE DESASTRES | RESTACIÓN DE SERVICIOS PARA LA EVALUACION, CLASIFICACIÓN, ESTIMACIÓN PRESUPUESTAL Y SEGUIMIENTO DE LOS DAÑOS E | $ 3.466.848.000 | Contratación régimen especial | Alta |
-| 2026-11-27 | SANTIAGO DE CALI DISTRITO ESPECIAL - SECRETARÍA DE GESTIÓN DEL RIESGO DE EMERGENCIAS Y DESASTRE | PRESTAR SERVICIOS DE APOYO LOGÍSTICO, POR MONTO AGOTABLE A PRECIOS UNITARIOS FIJOS, PARA FORTALECER LA CAPACID | $ 2.932.307.415 | Contratación directa | Alta |
-| 2026-11-27 | LOCALIDAD ISLA DEL CASCAJAL | AUNAR ESFUERZOS TECNICOS, HUMANOS, ADMINISTRATIVOS Y FINANCIEROS PARA EL FORTALECIMIENTO Y REACTIVACION ECONOM | $ 306.983.654 | Contratación régimen especial | Alta |
-| 2026-11-27 | ALCALDIA DE ISTMINA | CONTRATAR LA OPTIMIZACIÓN Y MEJORAMIENTO DEL SISTEMA DE ACUEDUCTO DEL CORREGIMIENTO DE BOCA DE LUIS, UBICADO E | $ 130.000.000 | Contratación directa | Alta |
-| 2026-11-27 | MUNICIPIO DE MARMATO CALDAS | SUMINISTRO DE MATERIALES DE CONSTRUCCIÓN PARA LA ATENCIÓN DE FAMILIAS AFECTADAS POR EL SISMO OCURRIDO EL 10 DE | $ 110.000.000 | Selección abreviada subasta inversa | Alta |
-| 2026-11-27 | INSTITUCION EDUCATIVA VILLASANTANA | Realizar adecuaciones locativas en la Institución Educativa Villa Santana para la vigencia 2026, encaminadas a | $ 34.900.000 | Contratación régimen especial | Alta |
-| 2026-11-27 | MUNICIPIO DE DAGUA | REALIZAR LA INTERVENCIÓN Y ADECUACIÓN ESTRUCTURAL DE LAS INSTALACIONES DEL HOGAR INFANTIL NUESTRA SEÑORA DE LO | $ 29.998.945 | Mínima cuantía | Media |
-| 2026-11-27 | NUESTRA SEÑORA DE CHIQUINQUIRA | CONTRATAR LA EJECUCIÓN A TODO COSTO DE TRABAJOS DE MANTENIMIENTO, REPARACIÓN, DEMOLICIÓN Y ADECUACIÓN DE DIFER | $ 14.350.000 | Contratación régimen especial | Media |
-| 2026-11-27 | SANTIAGO DE CALI DISTRITO ESPECIAL - SECRETARIA DE GOBIERNO | Prestar servicios profesionales en la gestión jurídica de la Secretaría de Gobierno. | $ 12.494.000 | Contratación directa | Alta |
-| 2026-11-27 | MUNICIPIO DE FLORIDA | PRESTACIÓN DE SERVICIOS DE APOYO TÉCNICO EN ELECTROMECÁNICA PARA REALIZAR EL DIAGNÓSTICO Y EL MANTENIMIENTO PR | $ 9.000.000 | Contratación directa | Media |
-| 2026-11-27 | SANTIAGO DE CALI DISTRITO ESPECIAL - SECRETARIA DE GOBIERNO | Prestar sus servicios de apoyo a la gestion en el desarrollo de actividades requeridas en la Secretaria de Gob | $ 7.102.000 | Contratación directa | Alta |
-| 2026-11-27 | SANTIAGO DE CALI DISTRITO ESPECIAL - SECRETARIA DE GOBIERNO | Prestar servicios de apoyo a la gestión al desarrollo de talleres de la estrategia de gobernanza en la Secreta | $ 7.102.000 | Contratación directa | Alta |
-| 2026-11-27 | SANTIAGO DE CALI DISTRITO ESPECIAL - SECRETARIA DE GOBIERNO | Prestar servicios de apoyo a la gestión en la comunicación institucional y administrativa de la Secretaría de  | $ 6.510.000 | Contratación directa | Alta |
-| 2026-11-27 | INSTITUCION EDUCATIVA TECNICO INDUSTRIAL DONALD RODRIGO TAFUR | COMPRA MUEBLES Y ENSERES | $ 4.438.700 | Contratación régimen especial | Media |
-| 2026-11-27 | INSTITUTO DE FINANCIAMIENTO PROMOCIÓN Y DESARROLLO DE MANIZALES - INFI-MANIZALES | PRESTAR SERVICIOS DE APOYO A LA GESTIÓN A INFIMANIZALES COMO ASESOR TÉCNICO DEL EQUIPO DE APOYO DEL PLAN DE RE | $ 4.200.000 | Contratación directa | Alta |
-| 2026-11-27 | MUNICIPIO DE FLORIDA | PRESTACIÓN DE SERVICIOS DE APOYO OPERATIVO Y LOGÍSTICO PARA LA RECOPILACIÓN, ORGANIZACIÓN Y REGISTRO DE INFORM | $ 4.000.000 | Contratación directa | Media |
-| 2026-11-27 | ALCALDIA MUNICIPIO DE CALARCA | PRESTACIÓN DE SERVICIOS PROFESIONALES PARA BRINDAR APOYO TÉCNICO A LA SECRETARÍA DE PLANEACIÓN MUNICIPAL DE CA | $ 3.570.000 | Contratación directa | Alta |
-| 2026-11-27 | ALCALDIA MUNICIPIO DE CALARCA | Contrato de prestación de servicios profesionales para brindar apoyo en las visitas técnicas a los predios afe | $ 3.228.000 | Contratación directa | Alta |
-| 2026-11-27 | MUNICIPIO DE TORO | PRESTAR SERVICIOS DE APOYO OPERATIVO LOGÍSTICO A LA ADMINISTRACIÓN MUNICIPAL DE TORO, VALLE DEL CAUCA, MEDIANT | $ 2.300.000 | Contratación directa | Alta |
-
-## Modificaciones sobre registros ya conocidos
-
-| Fuente | Identificador | Campo | Antes | Ahora |
-|---|---|---|---|---|
-| contratos | CO1.PCCNTR.10226317 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10224409 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10224409 | proveedor_adjudicado | ANDREY ALEXIS HERNANDEZ MARTINEZ | andrey alexis hernandez martinez |
-| contratos | CO1.PCCNTR.10230182 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10225263 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.9995467 | valor_pendiente_de_pago | 11841000 | 15788000 |
-| contratos | CO1.PCCNTR.9995390 | valor_pendiente_de_pago | 6813000 | 9084000 |
-| contratos | CO1.PCCNTR.10231461 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.9839496 | valor_del_contrato | 14204000 | 17755000 |
-| contratos | CO1.PCCNTR.9839496 | estado_contrato | En ejecución | Modificado |
-| contratos | CO1.PCCNTR.9839496 | fecha_de_fin_del_contrato | 2026-11-30T23:59:00.000 | 2026-12-31T23:59:00.000 |
-| contratos | CO1.PCCNTR.9839496 | dias_adicionados | 0 | 31 |
-| contratos | CO1.PCCNTR.9839496 | valor_pendiente_de_pago | 14204000 | 17755000 |
-| contratos | CO1.PCCNTR.10231299 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10221496 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10218197 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10218507 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10226340 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10231262 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10220970 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10096613 | valor_pendiente_de_pago | 5000000 | 7500000 |
-| contratos | CO1.PCCNTR.10222559 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10095526 | valor_pendiente_de_pago | 7000000 | 10500000 |
-| contratos | CO1.PCCNTR.10228701 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.9995663 | valor_pendiente_de_pago | 16989000 | 22652000 |
-| contratos | CO1.PCCNTR.10100102 | valor_pendiente_de_pago | 5000000 | 7500000 |
-| contratos | CO1.PCCNTR.10221228 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10223130 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10226121 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10183040 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10218219 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10216147 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.9864167 | valor_pendiente_de_pago | 11168000 | 13960000 |
-| contratos | CO1.PCCNTR.9992850 | valor_del_contrato | 11841000 | 15788000 |
-| contratos | CO1.PCCNTR.9992850 | estado_contrato | En ejecución | Modificado |
-| contratos | CO1.PCCNTR.9992850 | fecha_de_fin_del_contrato | 2026-11-30T23:59:00.000 | 2026-12-31T23:59:00.000 |
-| contratos | CO1.PCCNTR.9992850 | dias_adicionados | 0 | 31 |
-| contratos | CO1.PCCNTR.9992850 | valor_pendiente_de_pago | 11841000 | 15788000 |
-| contratos | CO1.PCCNTR.10228601 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.9982390 | valor_pendiente_de_pago | 8715000 | 11620000 |
-| contratos | CO1.PCCNTR.10211912 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.9995395 | valor_pendiente_de_pago | 14415000 | 19220000 |
-| contratos | CO1.PCCNTR.10095439 | valor_pendiente_de_pago | 8000000 | 12000000 |
-| contratos | CO1.PCCNTR.10228947 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10231766 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10222688 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10221054 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10231805 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10224415 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10216806 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10220971 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10222766 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.9982119 | valor_pendiente_de_pago | 8715000 | 11620000 |
-| contratos | CO1.PCCNTR.9936776 | valor_pendiente_de_pago | 6327000 | 8436000 |
-| contratos | CO1.PCCNTR.10231742 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10231837 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10231467 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10233036 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10221314 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10229041 | estado_contrato | Aprobado | En ejecución |
 
 ## Alertas
 
