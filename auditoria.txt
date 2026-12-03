@@ -1,11 +1,11 @@
-Ventana verificada: 2026-08-10T00:00:00 <= fecha < 2026-12-04T00:00:00
+Ventana verificada: 2026-08-10T00:00:00 <= fecha < 2026-12-05T00:00:00
 Entidades auditadas: 53  (2 centrales + 2 UNGRD/FNGRD + 12 descentralizadas de Cali + 18 de la Gobernacion + 19 otras del Valle)
 Comprobaciones: 53 entidades x 3 fuentes = 159, cada una por tres caminos independientes
 
 Fuente     Entidad                NIT         API simple  API amplio    CSV   Veredicto
 ------------------------------------------------------------------------------------
-contratos  Alcaldia de Cali       890399011        12283       12427  12427   OK
-contratos  Gobernacion del Valle  890399029         4408        8135   8135   OK
+contratos  Alcaldia de Cali       890399011        12358       12506  12506   OK
+contratos  Gobernacion del Valle  890399029         4411        8138   8138   OK
 contratos  UNGRD / FNGRD          900478966            7           7      7   OK
 contratos  UNGRD / FNGRD          900978341            1           1      1   OK
 contratos  Desc.Cali EMCALI - Empresas Munici890399003            0           0      0   OK
@@ -20,9 +20,9 @@ contratos  Desc.Cali Personeria Distrital de 805003895          102         102 
 contratos  Desc.Cali Contraloria de Santiago 800217831           52          52     52   OK
 contratos  Desc.Cali IE Normal Superior Santi800243065            0           0      0   OK
 contratos  Desc.Cali Camara de Comercio de Ca890399001            0           0      0   OK
-contratos  Desc.Gob  INDERVALLE - Instituto d805012896         3167        3167   3167   OK
+contratos  Desc.Gob  INDERVALLE - Instituto d805012896         3170        3170   3170   OK
 contratos  Desc.Gob  INFIVALLE - Instituto Fi890308051           68          68     68   OK
-contratos  Desc.Gob  INCIVA       800086201          186         186    186   OK
+contratos  Desc.Gob  INCIVA       800086201          187         187    187   OK
 contratos  Desc.Gob  Universidad del Valle890399010            0           0      0   OK
 contratos  Desc.Gob  Instituto Departamental 890325989           60          60     60   OK
 contratos  Desc.Gob  Biblioteca Departamental890399039           21          21     21   OK
@@ -51,17 +51,17 @@ contratos  Otras     Personeria Municipal de 891900493          233         237 
 contratos  Otras     Personeria Municipal de 901159063            1           1      1   OK
 contratos  Otras     Personeria Municipal de 900085817            2           2      2   OK
 contratos  Otras     Personeria Municipal de 800100524          156         156    156   OK
-contratos  Otras     Concejo Municipal de Jam890399046          961         962    962   OK
+contratos  Otras     Concejo Municipal de Jam890399046          963         964    964   OK
 contratos  Otras     IE Alfonso Lopez Pumarej805000057            0           0      0   OK
 contratos  Otras     IE Paulo VI - Palmira815004730            0           0      0   OK
 contratos  Otras     IE Ginebra La Salle891380108            0           0      0   OK
 contratos  Otras     IE Zaragoza - Cartago800034326            0           0      0   OK
 contratos  Otras     IE Camilo Torres - Dagua805015675            0           0      0   OK
-procesos   Alcaldia de Cali       890399011        11471       11603  11603   OK
-procesos   Gobernacion del Valle  890399029         4272        7831   7831   OK
+procesos   Alcaldia de Cali       890399011        11546       11694  11694   OK
+procesos   Gobernacion del Valle  890399029         4275        7837   7837   OK
 procesos   UNGRD / FNGRD          900478966            6           6      6   OK
 procesos   UNGRD / FNGRD          900978341          351         351    351   OK
-procesos   Desc.Cali EMCALI - Empresas Munici890399003          935         935    935   OK
+procesos   Desc.Cali EMCALI - Empresas Munici890399003          938         938    938   OK
 procesos   Desc.Cali Metro Cali S.A.805013171          221         221    221   OK
 procesos   Desc.Cali Red de Salud de Ladera E805027289          842         842    842   OK
 procesos   Desc.Cali Red de Salud del Norte E805027287          120         120    120   OK
@@ -73,13 +73,13 @@ procesos   Desc.Cali Personeria Distrital de 805003895          128         128 
 procesos   Desc.Cali Contraloria de Santiago 800217831           52          52     52   OK
 procesos   Desc.Cali IE Normal Superior Santi800243065           21          21     21   OK
 procesos   Desc.Cali Camara de Comercio de Ca890399001            0           0      0   OK
-procesos   Desc.Gob  INDERVALLE - Instituto d805012896         3194        3194   3194   OK
+procesos   Desc.Gob  INDERVALLE - Instituto d805012896         3198        3198   3198   OK
 procesos   Desc.Gob  INFIVALLE - Instituto Fi890308051           70          70     70   OK
 procesos   Desc.Gob  INCIVA       800086201          184         184    184   OK
-procesos   Desc.Gob  Universidad del Valle890399010          800         800    800   OK
+procesos   Desc.Gob  Universidad del Valle890399010          809         809    809   OK
 procesos   Desc.Gob  Instituto Departamental 890325989           60          60     60   OK
 procesos   Desc.Gob  Biblioteca Departamental890399039           23          23     23   OK
-procesos   Desc.Gob  Vallecaucana de Aguas S.900333452           94          94     94   OK
+procesos   Desc.Gob  Vallecaucana de Aguas S.900333452           95          95     95   OK
 procesos   Desc.Gob  ACUAVALLE - Acueductos y890399032           79          79     79   OK
 procesos   Desc.Gob  Beneficencia del Valle d890399027           35          35     35   OK
 procesos   Desc.Gob  Industria de Licores del890399012           80          80     80   OK
@@ -87,7 +87,7 @@ procesos   Desc.Gob  HUV - Hospital Universit890303461          172         172 
 procesos   Desc.Gob  Hospital Departamental P890304155           41          41     41   OK
 procesos   Desc.Gob  Hospital Departamental M890399047          365         365    365   OK
 procesos   Desc.Gob  Hospital Departamental T891901158           38          38     38   OK
-procesos   Desc.Gob  Hospital Departamental S891900343           15          15     15   OK
+procesos   Desc.Gob  Hospital Departamental S891900343           16          16     16   OK
 procesos   Desc.Gob  Hospital Departamental S891900441          147         147    147   OK
 procesos   Desc.Gob  Hospital Departamental C821003143          116         116    116   OK
 procesos   Desc.Gob  Contraloria Departamenta800090735            6           6      6   OK
