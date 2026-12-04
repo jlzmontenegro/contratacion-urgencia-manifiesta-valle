@@ -1,6 +1,6 @@
 # Reporte de contratacion - urgencia manifiesta sismo 10 ago 2026
 
-**Corte:** 2026-12-04 05:36  |  **Ventana:** 2026-08-10 en adelante
+**Corte:** 2026-12-04 16:58  |  **Ventana:** 2026-08-10 en adelante
 
 ## Resumen · Cali, Valle del Cauca y UNGRD
 
@@ -8,37 +8,37 @@
 |---|---|
 | Contratos relacionados (alta + media) | 1182 |
 | Valor de esos contratos | $ 230.869.288.631 |
-| Procesos relacionados (alta + media) | 2071 |
-| Contratos nuevos en esta ejecucion | 246 |
-| Procesos nuevos en esta ejecucion | 919 |
-| Modificaciones detectadas | 4965 |
-| Registros revisados en total | 93439 |
+| Procesos relacionados (alta + media) | 2097 |
+| Contratos nuevos en esta ejecucion | 0 |
+| Procesos nuevos en esta ejecucion | 618 |
+| Modificaciones detectadas | 1379 |
+| Registros revisados en total | 94057 |
 
 ### Desglose por nivel de gobierno
 
 | Grupo | Contratos | Valor | Procesos |
 |---|---:|---:|---:|
-| Alcaldía de Cali | 568 | $ 102.258.383.784 | 837 |
-| Gobernación del Valle | 11 | $ 14.215.066.042 | 102 |
-| Otras entidades del Valle | 541 | $ 103.198.695.913 | 972 |
+| Alcaldía de Cali | 568 | $ 102.258.383.784 | 844 |
+| Gobernación del Valle | 11 | $ 14.215.066.042 | 103 |
+| Otras entidades del Valle | 541 | $ 103.198.695.913 | 989 |
 | UNGRD y FNGRD | 0 | $ 0 | 0 |
 
 ### Contratación ordinaria de la Alcaldía y la Gobernación
 
 | Grupo | Contratos | Valor | Procesos |
 |---|---:|---:|---:|
-| Alcaldía de Cali | 12011 | $ 538.740.538.302 | 10965 |
-| Gobernación del Valle | 8187 | $ 206.886.304.202 | 8195 |
-| Descentralizadas de Cali | 465 | $ 290.862.317.709 | 2512 |
-| Descentralizadas de la Gobernación | 3709 | $ 102.718.488.706 | 5490 |
+| Alcaldía de Cali | 12011 | $ 538.740.538.302 | 11047 |
+| Gobernación del Valle | 8187 | $ 206.886.304.202 | 8496 |
+| Descentralizadas de Cali | 465 | $ 290.862.317.709 | 2522 |
+| Descentralizadas de la Gobernación | 3709 | $ 102.718.488.706 | 5509 |
 | UNGRD | 8 | $ 198.717.066 | 357 |
 
 No tiene relación con el sismo y no suma en los indicadores de arriba. Se incluye porque son las dos entidades que expidieron los decretos.
 
 ### Referencia: fuera del Valle del Cauca
 
-- **Relacionados con el sismo:** 426 contratos ($ 156.891.932.814) y 584 procesos de otras regiones del país.
-- **Urgencia manifiesta por otras causas:** 387 contratos ($ 890.991.032.986) y 655 procesos. No tienen relación con el sismo; sirven para dimensionar cuánta urgencia manifiesta se declara en el país por motivos distintos.
+- **Relacionados con el sismo:** 426 contratos ($ 156.891.932.814) y 587 procesos de otras regiones del país.
+- **Urgencia manifiesta por otras causas:** 387 contratos ($ 890.991.032.986) y 659 procesos. No tienen relación con el sismo; sirven para dimensionar cuánta urgencia manifiesta se declara en el país por motivos distintos.
 
 Nada de lo anterior cuenta en los indicadores de Cali y el Valle.
 
@@ -107,112 +107,104 @@ _Se revisaron 367 registros de contratacion de estas dos entidades en la ventana
 | MUNICIPIO DE CALIMA EL DARIEN VALLE | 12 | $ 3.068.941.547 |
 | INSTITUTO TECNICO NACIONAL DE COMERCIO SIMON RODRIGUEZ | 3 | $ 2.988.923.153 |
 
-## Contratos nuevos (6 relacionados de 246 publicados)
-
-| Fecha de firma | Entidad | Objeto | Valor | Proveedor | Relacion |
-|---|---|---|---:|---|---|
-| 2026-11-30 | SANTIAGO DE CALI DISTRITO ESPECIAL - SECRETARIA DE SEGURIDAD Y JUSTICIA | PRESTAR LOS SERVICIOS DE APOYO LOGÍSTICO; OPERATIVO Y ORGANIZACIONAL PARA EL DESARROLLO DE LAS ACTIVIDADES; JO | $ 1.700.000.000 | Corporación de Eventos, Ferias y Espectáculos de Cali | Alta |
-| 2026-11-30 | SANTIAGO DE CALI DISTRITO ESPECIAL - SECRETARIA DISTRITAL DE SALUD DE CALI | Contratar a la Red de Salud de Sur Oriente (ESE) para que ejecute de manera integral las acciones del Plan de  | $ 271.007.749 | RED DE SALUD DEL SURORIENTE EMPRESA SOCIAL DEL ESTADO | Media |
-| 2026-11-30 | CVC | Implementar la estrategia corporativa de educación ambiental en gestión del riesgo; en territorios de comunida | $ 50.000.000 | Consejo Comunitario de la Comunidad Negra de la Caucana | Media |
-| 2026-11-30 | DEPARTAMENTO DE ANTIOQUIA// | CONVENIO INTERADMINISTRATIVO PARA AUNAR ESFUERZOS ENTRE EL DEPARTAMENTO DE ANTIOQUIA Y EL MUNICIPIO DE ANGELÓP | $ 32.781.924 | ALCALDIA MUNICIPIO DE ANGELOPOLIS.. | Alta |
-| 2026-11-30 | MUNICIPIO DE YUMBO VALLE | ADQUISICIÓN DE EQUIPOS DE RADIOCOMUNICACIÓN (RADIOS PORTATILES; RADIO BASE; REPETIDOR Y ACCESORIOS) PARA EL FO | $ 30.000.000 | RGM ELECTRONICA S.A.S. | Media |
-| 2026-11-30 | SANTIAGO DE CALI DISTRITO ESPECIAL - SECRETARÍA DE GESTIÓN DEL RIESGO DE EMERGENCIAS Y DESASTRE | Prestar servicios de apoyo a la gestión a la Secretaría de Gestión del Riesgo de Emergencias y Desastres del D | $ 7.102.000 | MARIA JOSE GRANADOS HIDALGO | Alta |
-
-## Procesos nuevos (26 relacionados de 919 publicados)
+## Procesos nuevos (29 relacionados de 618 publicados)
 
 | Fecha de publicacion | Entidad | Objeto | Precio base | Modalidad | Relacion |
 |---|---|---|---:|---|---|
-| 2026-11-30 | SANTIAGO DE CALI DISTRITO ESPECIAL - SECRETARIA DE SEGURIDAD Y JUSTICIA | PRESTAR LOS SERVICIOS DE APOYO LOGÍSTICO, OPERATIVO Y ORGANIZACIONAL PARA EL DESARROLLO DE LAS ACTIVIDADES, JO | $ 1.700.000.000 | Contratación Directa (con ofertas) | Alta |
-| 2026-11-30 | ALCALDÍA MUNICIPAL DE EL ESPINAL | CONTRATAR EL MEJORAMIENTO Y ADECUACIONES LOCATIVAS DE LAS AREAS DESTINADAS A LA PREPARACION Y MANIPULACION DE  | $ 360.282.384 | Selección Abreviada de Menor Cuantía | Alta |
-| 2026-12-01 | MUNICIPIO DE MARSELLA | PRESTACIÓN DEL SERVICIO DE RECOLECCIÓN, CARGUE, TRANSPORTE Y DISPOSICIÓN FINAL DE LOS ESCOMBROS Y DEMÁS RESIDU | $ 293.625.218 | Contratación directa | Alta |
-| 2026-11-30 | HUV - HOSPITAL UNIVERSITARIO DEL VALLE EVARISTO GARCIA E.S.E. | ADQUISICION DE TRANSFORMADOR DE 400 KVA PARA LA SUBESTACION ELECTRICA CALLE 5TA CON EL FIN DE REEMPLAZAR EL EQ | $ 252.820.125 | Contratación régimen especial | Alta |
-| 2026-11-30 | ALCALDIA MUNICIPIO DE JAMUNDI | Prestación de servicios de consultoría y desarrollo de estudios técnicos especializados dirigidos a la evaluac | $ 167.258.405 | Contratación directa | Alta |
-| 2026-11-30 | UAEPA2 | EJECUTAR LAS OBRAS Y ACTIVIDADES DE MANTENIMIENTO, ADECUACION, REFORZAMIENTO Y MEJORAMIENTO DE LA INFRAESTRUCT | $ 166.700.368 | Mínima cuantía | Media |
-| 2026-12-01 | MUNICIPIO DE DAGUA | ADQUISICIÓN E INSTALACIÓN DE CARPA A DOS AGUAS PARA EL SITIO DE EXPENDIO DEL MUNICIPIO DE DAGUA - VALLE DEL CA | $ 87.335.449 | Selección abreviada subasta inversa | Media |
-| 2026-12-01 | MUNICIPIO DE ZARZAL | CONSTRUCCIÓN E INSTALACIÓN DE OCHO (8) ESTUFAS ECOEFICIENTES FIJAS PARA FAMILIAS RURALES DEL MUNICIPIO DE ZARZ | $ 69.999.410 | Selección Abreviada de Menor Cuantía | Media |
-| 2026-11-30 | EMPRESA DE OBRAS SANITARIAS DE CALDAS S.A E.S.P. | MANTENIMIENTO ADECUACION REHABILITACION Y DOTACION DE MOBILIARIO EN LAS INSTALACIONES DESTINADAS AL FUNCIONAMI | $ 69.929.855 | Contratación régimen especial | Alta |
-| 2026-12-01 | MUNICIPIO DE DAGUA | ADQUISICIÓN DE INSUMOS Y SEMILLAS AGROPECUARIAS PARA LA RECUPERACIÓN Y EL FORTALECIMIENTO DE LA CAPACIDAD PROD | $ 44.804.022 | Mínima cuantía | Media |
-| 2026-12-01 | MUNICIPIO DE DAGUA | ADQUISICION DE EQUIPOS Y HERRAMIENTAS AGROPECUARIAS PARA LA RECUPERACIÓN Y FORTALECIMIENTO DE LA CAPACIDAD PRO | $ 29.195.978 | Mínima cuantía | Media |
-| 2026-11-30 | ASOCIACION MULTICAMPUS LADERA// | Prestación de servicios profesionales de asesoría como abogado, para el fortalecimiento institucional, la miti | $ 25.200.000 | Contratación régimen especial | Media |
-| 2026-11-30 | ASOCIACION MULTICAMPUS LADERA// | Prestación de servicios profesionales de asesoría como administradora de empresas, para el fortalecimiento ins | $ 25.200.000 | Contratación régimen especial | Media |
-| 2026-11-30 | EMPRESAS MUNICIPALES DE CALI | Prestar servicios profesionales especializados de asesoría jurídica a la Gerencia de Área Comercial y Gestión  | $ 23.772.320 | Contratación régimen especial | Media |
-| 2026-11-30 | MUNICIPIO DE TORO | PRESTACIÓN DE SERVICIOS PROFESIONALES ESPECIALIZADOS PARA REALIZAR LA EVALUACION Y DIAGNOSTICO ESTRUCTURAL DE  | $ 20.000.000 | Mínima cuantía | Media |
-| 2026-11-30 | EMPRESA SOCIAL DEL ESTADO HOSPITAL SAN VICENTE DE PAUL REMEDIOS | EJECUCION DE OBRAS DE MENORES DE LA INFRAESTRUCTURA FISICA AFECTADA POR EL EVENTO SISMICO DEL 10 DE AGOSTO DE  | $ 18.970.827 | Contratación régimen especial | Alta |
-| 2026-11-30 | INSTITUCION EDUCATIVA SANTIAGO GUTIERREZ ANGEL | COMPRA DE ELEMENTOS Y MATERIALES DE FERRETERÍA (DISCRIMINADOS EN EL ESTUDIO PREVIO), PARA EL MANTENIMIENTO LOC | $ 15.000.000 | Contratación régimen especial | Alta |
-| 2026-12-01 | ALCALDIA MUNICIPAL DE GINEBRA | SUMINISTRO DE DOTACIÓN DE MOBILIARIO Y ENSERES PARA LA HABITACIÓN CONSTRUIDA EN LA CASA DEL ADULTO MAYOR DEL M | $ 10.000.000 | Mínima cuantía | Media |
-| 2026-11-30 | REGION ADMINISTRATIVA DE PLANIFICACION RAP PACIFICO | Prestar servicios profesionales de comunicación social y periodismo para el diseño, la producción y la divulga | $ 8.000.000 | Contratación directa | Media |
-| 2026-11-30 | UAEPA2 | PRESTAR SERVICIOS DE APOYO GESTIÓN ASISTENCIAL EN EL ÁREA DE ALBERGUE Y CLINICA ACOMPAÑANDO LOS PROCESOS DE AD | $ 5.584.000 | Contratación directa | Media |
-| 2026-12-02 | MUNICIPIO DE SEVILLA | PRESTAR SERVICIOS PROFESIONALES PARA REALIZAR LA EVALUACIÓN DE EDIFICACIONES E INFRAESTRUCTURA AFECTADA POR EL | $ 5.000.000 | Contratación directa | Alta |
-| 2026-11-30 | ALCALDIA MUNICIPAL DE RESTREPO VALLE DEL CAUCA | Suministrar los elementos necesarios para la atención oportuna de emergencias y el fortalecimiento de la Defen | $ 5.000.000 | Mínima cuantía | Media |
-| 2026-12-01 | MUNICIPIO DE PEREIRA- OFICIAL | PRESTAR SERVICIOS PROFESIONALES EN LA SUBSECRETARIA DE PLANEACIÓN Y CALIDAD EDUCATIVA PARA ADELANTAR ACCIONES  | $ 3.420.000 | Contratación directa | Alta |
-| 2026-12-02 | MUNICIPIO DE SEVILLA | PRESTAR SERVICIOS DE APOYO A LAS ACTIVIDADES DE RECOPILACIÓN, REGISTRO, ORGANIZACIÓN Y CONSOLIDACIÓN DE INFORM | $ 2.000.000 | Contratación directa | Alta |
-| 2026-11-30 | SANTIAGO DE CALI DISTRITO ESPECIAL - SECRETARIA DE PAZ Y CULTURA CIUDADANA | Aunar esfuerzos técnicos, administrativos y financieros para desarrollar intervenciones artísticas participati | $ 0 | Solicitud de información a los Proveedores | Alta |
-| 2026-11-30 | SANTIAGO DE CALI DISTRITO ESPECIAL - SECRETARIA DE MOVILIDAD | ENTREGAR REAL Y MATERIALMENTE EN CALIDAD DE COMODATO O PRESTAMO DE USO, POR PARTE DEL DISTRITO ESPECIAL DE SAN | $ 0 | Contratación directa | Media |
+| 2026-12-01 | SANTIAGO DE CALI DISTRITO ESPECIAL - SECRETARÍA DE GESTIÓN DEL RIESGO DE EMERGENCIAS Y DESASTRE | EJECUTAR LAS ACTIVIDADES DE DEMOLICIÓN, RETIRO, TRANSPORTE Y GESTIÓN INTEGRAL DE LOS RESIDUOS DE CONSTRUCCIÓN  | $ 2.680.233.000 | Contratación directa | Alta |
+| 2026-12-02 | GOBVALLE - HACIENDA | Contratar la prestación de los servicios para el diseño , ejecución y difusión de interés público de la ordena | $ 490.294.280 | Contratación Directa (con ofertas) | Alta |
+| 2026-12-01 | ALCALDIA MUNICIPAL DE BUGA | AUNAR ESFUERZOS TÉCNICOS, ADMINISTRATIVOS Y FINANCIEROS PARA LA IMPLEMENTACIÓN Y OPERACIÓN DEL PROGRAMA CONSUL | $ 70.000.000 | Contratación régimen especial | Media |
+| 2026-12-02 | INDUSTRIA DE LICORES DEL VALLE | SUMINISTRO DE ELEMENTOS DE PROTECCIÓN PERSONAL PARA LOS TRABAJADORES DE LA ILV Y ELEMENTOS DE ATENCIÓN DE EMER | $ 63.213.633 | Contratación régimen especial | Media |
+| 2026-12-01 | ALCALDÍA MUNICIPAL DE CANDELARIA VALLE | PRESTACION DE SERVICIOS DE APOYO LOGISTICO, PARA REALIZAR LA  CONMEMORACION DE LA MEMORIA HISTORICA Y LA FERIA | $ 49.000.000 | Mínima cuantía | Media |
+| 2026-12-01 | ALCALDIA DISTRITAL DE BUENAVENTURA-VALLE | FORTALECIMIENTO DE LAS CAPACIDADES COMUNITARIAS PARA LA PREVENCIÓN, PREPARACIÓN Y RESPUESTA ANTE EMERGENCIAS Y | $ 24.023.999 | Contratación directa | Media |
+| 2026-12-01 | ALCALDIA DISTRITAL DE BUENAVENTURA-VALLE | FORTALECIMIENTO DE LAS CAPACIDADES COMUNITARIAS PARA LA PREVENCION, PREPARACIÓN Y RESPUESTA ANTE EMERGENCIAS Y | $ 15.399.999 | Contratación directa | Media |
+| 2026-12-01 | ASOCIACION MULTICAMPUS LADERA// | Prestación de servicios profesionales como Ingeniero Civil para brindar apoyo en la gestión, administración, m | $ 13.000.000 | Contratación régimen especial | Media |
+| 2026-12-02 | UAEPA2 | PRESTAR SERVICIOS DE APOYO GESTIÓN TECNICA EN EL ÁREA DE ALBERGUE Y CLINICA ACOMPAÑANDO LOS PROCESOS DE ADOPCI | $ 10.653.000 | Contratación directa | Media |
+| 2026-12-02 | UAEPA2 | PRESTAR SERVICIOS DE APOYO GESTIÓN EN EL ÁREA DE ALBERGUE Y CLINICA ACOMPAÑANDO LOS PROCESOS DE ADOPCIÓN DE AN | $ 8.376.000 | Contratación directa | Media |
+| 2026-12-02 | SANTIAGO DE CALI DISTRITO ESPECIAL - SECRETARIA DE PAZ Y CULTURA CIUDADANA | Prestar los servicios profesionales a la Secretaría de Paz y Cultura Ciudadana, en cumplimiento del Plan de Ac | $ 7.894.000 | Contratación directa | Alta |
+| 2026-12-02 | ALCALDÍA MUNICIPAL DE CANDELARIA VALLE | PRESTACION DE SERVICIOS PROFESIONALES COMO INGENIERO AMBIENTAL Y SANITARIO PARA EL FORTALECIMIENTO DE ESTRATEG | $ 6.000.000 | Contratación directa | Media |
+| 2026-12-01 | SANTIAGO DE CALI DISTRITO ESPECIAL - SECRETARIA DE PAZ Y CULTURA CIUDADANA | Prestar los servicios de apoyo a la gestión a la Secretaría de Paz y Cultura Ciudadana, en cumplimiento del Pl | $ 5.584.000 | Contratación directa | Alta |
+| 2026-12-01 | SANTIAGO DE CALI DISTRITO ESPECIAL - SECRETARIA DE PAZ Y CULTURA CIUDADANA | Prestar los servicios de apoyo a la gestión a la Secretaría de Paz y Cultura Ciudadana, en cumplimiento del Pl | $ 5.584.000 | Contratación directa | Alta |
+| 2026-12-01 | INSTITUCION EDUCATIVA SAN RAFAEL*/ | PRESTACIÓN DE SERVICIOS URGENTES DE FOTOCOPIADO Y ENTREGA DE GUÍAS PEDAGÓGICAS Y MATERIAL DE ESTUDIO FORMATIVO | $ 4.593.150 | Contratación régimen especial | Alta |
+| 2026-12-01 | INSTITUCION EDUCATIVA CRSITOBAL COLON | Mantenimiento preventivo de aires acondicionados en la Institución Educativa Cristóbal Colón y todas sus sedes | $ 4.537.000 | Contratación régimen especial | Media |
+| 2026-12-01 | INSTITUTO DE FINANCIAMIENTO PROMOCIÓN Y DESARROLLO DE MANIZALES - INFI-MANIZALES | PRESTAR SERVICIOS DE APOYO A LA GESTIÓN A INFIMANIZALES COMO ASESOR TÉCNICO DEL EQUIPO DE APOYO DEL PLAN DE RE | $ 3.920.000 | Contratación directa | Alta |
+| 2026-12-02 | ALCALDÍA MUNICIPAL DE CANDELARIA VALLE | PRESTACION DE SERVICIOS DE APOYO PARA EL FORTALECIMIENTO DE ESTRATEGIAS PARA EL CONOCIMIENTO, LA REDUCCION DEL | $ 3.600.000 | Contratación directa | Media |
+| 2026-12-02 | ALCALDÍA MUNICIPAL DE CANDELARIA VALLE | PRESTACION DE SERVICIOS DE APOYO PARA EL FORTALECIMIENTO DE ESTRATEGIAS PARA EL CONOCIMIENTO, LA REDUCCION DEL | $ 3.600.000 | Contratación directa | Media |
+| 2026-12-01 | UNIDAD EJECUTORA DE SANEAMIENTO DEL VALLE DEL CAUCA | Prestar servicios de apoyo a la gestión llevando cabo las actividades de inspección, diagnóstico sanitario e i | $ 2.000.000 | Contratación directa | Alta |
+| 2026-12-01 | UNIDAD EJECUTORA DE SANEAMIENTO DEL VALLE DEL CAUCA | Prestar servicios de apoyo a la gestión llevando a cabo actividades de la caracterización de las condiciones s | $ 2.000.000 | Contratación directa | Alta |
+| 2026-12-01 | UNIDAD EJECUTORA DE SANEAMIENTO DEL VALLE DEL CAUCA | Prestar servicios de apoyo a la gestión llevando cabo las actividades de inspección, diagnóstico sanitario e i | $ 2.000.000 | Contratación directa | Alta |
+| 2026-12-01 | UNIDAD EJECUTORA DE SANEAMIENTO DEL VALLE DEL CAUCA | Prestar servicios de apoyo a la gestión llevando cabo las actividades de inspección, diagnóstico sanitario e i | $ 2.000.000 | Contratación directa | Alta |
+| 2026-12-01 | UNIDAD EJECUTORA DE SANEAMIENTO DEL VALLE DEL CAUCA | Prestar servicios de apoyo a la gestión llevando cabo las actividades de inspección, diagnóstico sanitario e i | $ 2.000.000 | Contratación directa | Alta |
+| 2026-12-01 | UNIDAD EJECUTORA DE SANEAMIENTO DEL VALLE DEL CAUCA | Prestar servicios de apoyo a la gestión llevando cabo las actividades de inspección, diagnóstico sanitario e i | $ 2.000.000 | Contratación directa | Alta |
+| 2026-12-01 | UNIDAD EJECUTORA DE SANEAMIENTO DEL VALLE DEL CAUCA | Prestar servicios de apoyo a la gestión llevando cabo las actividades de inspección, diagnóstico sanitario e i | $ 2.000.000 | Contratación directa | Alta |
+| 2026-12-01 | UNIDAD EJECUTORA DE SANEAMIENTO DEL VALLE DEL CAUCA | Prestar servicios de apoyo a la gestión llevando cabo las actividades de inspección, diagnóstico sanitario e i | $ 2.000.000 | Contratación directa | Alta |
+| 2026-12-01 | INSTITUCION EDUCATIVA SAN RAFAEL*/ | Realizar las actividades de rocería, limpieza y despeje de áreas verdes, patios, zonas de acceso y perímetros  | $ 800.000 | Contratación régimen especial | Alta |
+| 2026-12-01 | SANTIAGO DE CALI DISTRITO ESPECIAL - SECRETARIA DE PAZ Y CULTURA CIUDADANA | Aunar esfuerzos técnicos, administrativos y financieros para implementar intervenciones pedagógicas de cultura | $ 0 | Solicitud de información a los Proveedores | Alta |
 
 ## Modificaciones sobre registros ya conocidos
 
 | Fuente | Identificador | Campo | Antes | Ahora |
 |---|---|---|---|---|
-| contratos | CO1.PCCNTR.10233221 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10236835 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10029765 | valor_del_contrato | 8000000 | 12000000 |
-| contratos | CO1.PCCNTR.10029765 | estado_contrato | En ejecución | Modificado |
-| contratos | CO1.PCCNTR.10029765 | fecha_de_fin_del_contrato | 2026-11-30T23:59:00.000 | 2026-12-31T11:59:00.000 |
-| contratos | CO1.PCCNTR.10029765 | dias_adicionados | 0 | 30 |
-| contratos | CO1.PCCNTR.10238772 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10238772 | valor_pendiente_de_pago | 0 | 14072000 |
-| contratos | CO1.PCCNTR.10238969 | valor_pendiente_de_pago | 0 | 11326000 |
-| contratos | CO1.PCCNTR.10031005 | valor_del_contrato | 6000000 | 9000000 |
-| contratos | CO1.PCCNTR.10031005 | estado_contrato | En ejecución | Modificado |
-| contratos | CO1.PCCNTR.10031005 | fecha_de_fin_del_contrato | 2026-11-30T23:59:00.000 | 2026-12-31T23:59:00.000 |
-| contratos | CO1.PCCNTR.10031005 | dias_adicionados | 0 | 31 |
-| contratos | CO1.PCCNTR.10211919 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10225669 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10202647 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10033803 | valor_del_contrato | 6000000 | 9000000 |
-| contratos | CO1.PCCNTR.10033803 | estado_contrato | En ejecución | Modificado |
-| contratos | CO1.PCCNTR.10033803 | fecha_de_fin_del_contrato | 2026-11-30T23:59:00.000 | 2026-12-31T23:59:00.000 |
-| contratos | CO1.PCCNTR.10033803 | dias_adicionados | 0 | 31 |
-| contratos | CO1.PCCNTR.10035165 | valor_del_contrato | 9610000 | 14415000 |
-| contratos | CO1.PCCNTR.10035165 | estado_contrato | En ejecución | Modificado |
-| contratos | CO1.PCCNTR.10035165 | fecha_de_fin_del_contrato | 2026-11-30T11:59:00.000 | 2026-12-31T11:59:00.000 |
-| contratos | CO1.PCCNTR.10035165 | dias_adicionados | 0 | 31 |
-| contratos | CO1.PCCNTR.9860468 | valor_del_contrato | 31304000 | 39130000 |
-| contratos | CO1.PCCNTR.9860468 | estado_contrato | En ejecución | Modificado |
-| contratos | CO1.PCCNTR.9860468 | fecha_de_fin_del_contrato | 2026-11-30T23:00:00.000 | 2026-12-31T23:00:00.000 |
-| contratos | CO1.PCCNTR.9860468 | dias_adicionados | 0 | 31 |
-| contratos | CO1.PCCNTR.9860468 | valor_pendiente_de_pago | 31304000 | 39130000 |
-| contratos | CO1.PCCNTR.10043561 | valor_del_contrato | 140208000 | 150208000 |
-| contratos | CO1.PCCNTR.10043561 | estado_contrato | En ejecución | Modificado |
-| contratos | CO1.PCCNTR.10043561 | valor_pendiente_de_pago | 140208000 | 150208000 |
-| contratos | CO1.PCCNTR.10200369 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10087629 | valor_del_contrato | 7894000 | 11841000 |
-| contratos | CO1.PCCNTR.10087629 | estado_contrato | En ejecución | Modificado |
-| contratos | CO1.PCCNTR.10087629 | fecha_de_fin_del_contrato | 2026-11-30T23:59:00.000 | 2026-12-31T23:59:00.000 |
-| contratos | CO1.PCCNTR.10087629 | dias_adicionados | 0 | 31 |
-| contratos | CO1.PCCNTR.10087629 | valor_pendiente_de_pago | 7894000 | 11841000 |
-| contratos | CO1.PCCNTR.10231709 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10232679 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.9975021 | valor_pagado | 2500000 | 5000000 |
-| contratos | CO1.PCCNTR.9975021 | valor_facturado | 2500000 | 5000000 |
-| contratos | CO1.PCCNTR.9975021 | valor_pendiente_de_pago | 2500000 | 0 |
-| contratos | CO1.PCCNTR.10031590 | valor_del_contrato | 8000000 | 12000000 |
-| contratos | CO1.PCCNTR.10031590 | estado_contrato | En ejecución | Modificado |
-| contratos | CO1.PCCNTR.10031590 | fecha_de_fin_del_contrato | 2026-11-30T23:59:00.000 | 2026-12-31T11:59:00.000 |
-| contratos | CO1.PCCNTR.10031590 | dias_adicionados | 0 | 30 |
-| contratos | CO1.PCCNTR.10231733 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.9960984 | valor_del_contrato | 14415000 | 19220000 |
-| contratos | CO1.PCCNTR.9960984 | estado_contrato | En ejecución | Modificado |
-| contratos | CO1.PCCNTR.9960984 | fecha_de_fin_del_contrato | 2026-11-30T23:00:00.000 | 2026-12-31T23:00:00.000 |
-| contratos | CO1.PCCNTR.9960984 | dias_adicionados | 0 | 31 |
-| contratos | CO1.PCCNTR.9960984 | valor_pendiente_de_pago | 14415000 | 19220000 |
-| contratos | CO1.PCCNTR.10203188 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10216408 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10209627 | nombre_supervisor | No definido | LUIS EDUARDO VARELA GUTIERREZ |
-| contratos | CO1.PCCNTR.9825422 | estado_contrato | En ejecución | Modificado |
-| contratos | CO1.PCCNTR.9825422 | fecha_de_fin_del_contrato | 2026-11-30T23:59:00.000 | 2026-12-20T23:59:00.000 |
-| contratos | CO1.PCCNTR.9825422 | dias_adicionados | 0 | 20 |
-| contratos | CO1.PCCNTR.10236994 | estado_contrato | Aprobado | En ejecución |
+| procesos | CO1.REQ.11455600 | fase |  | Presentación de oferta |
+| procesos | CO1.REQ.11455600 | estado_resumen | No Definido | Presentación de oferta |
+| procesos | CO1.REQ.11446188 | fase |  | Presentación de oferta |
+| procesos | CO1.REQ.11446188 | estado_resumen | No Definido | Presentación de oferta |
+| procesos | CO1.REQ.11449401 | estado_del_procedimiento | Publicado | Seleccionado |
+| procesos | CO1.REQ.11453913 | estado_del_procedimiento | Aprobado | Seleccionado |
+| procesos | CO1.REQ.11453913 | fase |  | Presentación de oferta |
+| procesos | CO1.REQ.11453913 | estado_resumen | No Definido | Presentación de oferta |
+| procesos | CO1.REQ.11455028 | fase |  | Presentación de oferta |
+| procesos | CO1.REQ.11455028 | estado_resumen | No Definido | Presentación de oferta |
+| procesos | CO1.REQ.11453464 | fase |  | Presentación de oferta |
+| procesos | CO1.REQ.11453464 | estado_resumen | No Definido | Presentación de oferta |
+| procesos | CO1.REQ.11452778 | fase |  | Fase de ofertas |
+| procesos | CO1.REQ.11452778 | estado_resumen | No Definido | Fase de ofertas |
+| procesos | CO1.REQ.11453713 | estado_del_procedimiento | Aprobado | Seleccionado |
+| procesos | CO1.REQ.11453713 | fase |  | Presentación de oferta |
+| procesos | CO1.REQ.11453713 | estado_resumen | No Definido | Presentación de oferta |
+| procesos | CO1.REQ.11455753 | estado_del_procedimiento | En aprobación | Seleccionado |
+| procesos | CO1.REQ.11455753 | fase |  | Presentación de oferta |
+| procesos | CO1.REQ.11455753 | estado_resumen | No Definido | Presentación de oferta |
+| procesos | CO1.REQ.11452038 | fase |  | Presentación de oferta |
+| procesos | CO1.REQ.11452038 | estado_resumen | No Definido | Presentación de oferta |
+| procesos | CO1.REQ.11449451 | estado_del_procedimiento | En aprobación | Seleccionado |
+| procesos | CO1.REQ.11449451 | fase |  | Presentación de oferta |
+| procesos | CO1.REQ.11449451 | estado_resumen | No Definido | Presentación de oferta |
+| procesos | CO1.REQ.11455204 | fase |  | Presentación de oferta |
+| procesos | CO1.REQ.11455204 | estado_resumen | No Definido | Presentación de oferta |
+| procesos | CO1.REQ.11453716 | fase |  | Presentación de oferta |
+| procesos | CO1.REQ.11453716 | estado_resumen | No Definido | Presentación de oferta |
+| procesos | CO1.REQ.11454152 | estado_del_procedimiento | En aprobación | Seleccionado |
+| procesos | CO1.REQ.11454152 | fase |  | Presentación de oferta |
+| procesos | CO1.REQ.11454152 | estado_resumen | No Definido | Presentación de oferta |
+| procesos | CO1.REQ.11454013 | fase |  | Presentación de oferta |
+| procesos | CO1.REQ.11454013 | estado_resumen | No Definido | Presentación de oferta |
+| procesos | CO1.REQ.11449692 | estado_del_procedimiento | Aprobado | Seleccionado |
+| procesos | CO1.REQ.11449692 | fase |  | Presentación de oferta |
+| procesos | CO1.REQ.11449692 | estado_resumen | No Definido | Presentación de oferta |
+| procesos | CO1.REQ.11454981 | estado_del_procedimiento | Aprobado | Seleccionado |
+| procesos | CO1.REQ.11454981 | fase |  | Presentación de oferta |
+| procesos | CO1.REQ.11454981 | estado_resumen | No Definido | Presentación de oferta |
+| procesos | CO1.REQ.11453383 | fase |  | Presentación de oferta |
+| procesos | CO1.REQ.11453383 | estado_resumen | No Definido | Presentación de oferta |
+| procesos | CO1.REQ.11453733 | fase |  | Presentación de oferta |
+| procesos | CO1.REQ.11453733 | estado_resumen | No Definido | Presentación de oferta |
+| procesos | CO1.REQ.11455177 | fase |  | Presentación de oferta |
+| procesos | CO1.REQ.11455177 | estado_resumen | No Definido | Presentación de oferta |
+| procesos | CO1.REQ.11452610 | fase |  | Presentación de oferta |
+| procesos | CO1.REQ.11452610 | estado_resumen | No Definido | Presentación de oferta |
+| procesos | CO1.REQ.11446179 | fase |  | Presentación de oferta |
+| procesos | CO1.REQ.11446179 | estado_resumen | No Definido | Presentación de oferta |
+| procesos | CO1.REQ.11453314 | fase |  | Presentación de oferta |
+| procesos | CO1.REQ.11453314 | estado_resumen | No Definido | Presentación de oferta |
+| procesos | CO1.REQ.11449093 | estado_del_procedimiento | En aprobación | Seleccionado |
+| procesos | CO1.REQ.11449093 | fase |  | Presentación de oferta |
+| procesos | CO1.REQ.11449093 | estado_resumen | No Definido | Presentación de oferta |
+| procesos | CO1.REQ.11454068 | fase |  | Presentación de oferta |
+| procesos | CO1.REQ.11454068 | estado_resumen | No Definido | Presentación de oferta |
+| procesos | CO1.REQ.11445970 | fase |  | Presentación de oferta |
+| procesos | CO1.REQ.11445970 | estado_resumen | No Definido | Presentación de oferta |
+| procesos | CO1.REQ.11454464 | fase |  | Presentación de oferta |
 
 ## Alertas
 
