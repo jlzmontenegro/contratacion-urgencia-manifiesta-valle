@@ -1,12 +1,12 @@
 {
-  "ultima_ejecucion": "2026-12-03 03:57:46",
-  "contratos": 40477,
-  "procesos": 51797,
-  "secop1": 1995,
-  "nuevos_contratos": 118,
-  "nuevos_procesos": 233,
-  "nuevos_secop1": 0,
-  "nuevos_en_esta_corrida": 351,
-  "cambios": 2192,
-  "alertas": 94
+  "ultima_ejecucion": "2026-12-04 05:36:00",
+  "contratos": 40723,
+  "procesos": 52716,
+  "secop1": 2012,
+  "nuevos_contratos": 246,
+  "nuevos_procesos": 919,
+  "nuevos_secop1": 31,
+  "nuevos_en_esta_corrida": 1196,
+  "cambios": 4965,
+  "alertas": 95
 }
