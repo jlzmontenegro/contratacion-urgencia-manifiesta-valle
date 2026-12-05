@@ -1,6 +1,6 @@
 # Reporte de contratacion - urgencia manifiesta sismo 10 ago 2026
 
-**Corte:** 2026-12-04 16:58  |  **Ventana:** 2026-08-10 en adelante
+**Corte:** 2026-12-04 21:52  |  **Ventana:** 2026-08-10 en adelante
 
 ## Resumen · Cali, Valle del Cauca y UNGRD
 
@@ -10,8 +10,8 @@
 | Valor de esos contratos | $ 230.869.288.631 |
 | Procesos relacionados (alta + media) | 2097 |
 | Contratos nuevos en esta ejecucion | 0 |
-| Procesos nuevos en esta ejecucion | 618 |
-| Modificaciones detectadas | 1379 |
+| Procesos nuevos en esta ejecucion | 0 |
+| Modificaciones detectadas | 0 |
 | Registros revisados en total | 94057 |
 
 ### Desglose por nivel de gobierno
@@ -106,105 +106,6 @@ _Se revisaron 367 registros de contratacion de estas dos entidades en la ventana
 | FONDO ROTATORIO** | 1 | $ 3.228.571.429 |
 | MUNICIPIO DE CALIMA EL DARIEN VALLE | 12 | $ 3.068.941.547 |
 | INSTITUTO TECNICO NACIONAL DE COMERCIO SIMON RODRIGUEZ | 3 | $ 2.988.923.153 |
-
-## Procesos nuevos (29 relacionados de 618 publicados)
-
-| Fecha de publicacion | Entidad | Objeto | Precio base | Modalidad | Relacion |
-|---|---|---|---:|---|---|
-| 2026-12-01 | SANTIAGO DE CALI DISTRITO ESPECIAL - SECRETARÍA DE GESTIÓN DEL RIESGO DE EMERGENCIAS Y DESASTRE | EJECUTAR LAS ACTIVIDADES DE DEMOLICIÓN, RETIRO, TRANSPORTE Y GESTIÓN INTEGRAL DE LOS RESIDUOS DE CONSTRUCCIÓN  | $ 2.680.233.000 | Contratación directa | Alta |
-| 2026-12-02 | GOBVALLE - HACIENDA | Contratar la prestación de los servicios para el diseño , ejecución y difusión de interés público de la ordena | $ 490.294.280 | Contratación Directa (con ofertas) | Alta |
-| 2026-12-01 | ALCALDIA MUNICIPAL DE BUGA | AUNAR ESFUERZOS TÉCNICOS, ADMINISTRATIVOS Y FINANCIEROS PARA LA IMPLEMENTACIÓN Y OPERACIÓN DEL PROGRAMA CONSUL | $ 70.000.000 | Contratación régimen especial | Media |
-| 2026-12-02 | INDUSTRIA DE LICORES DEL VALLE | SUMINISTRO DE ELEMENTOS DE PROTECCIÓN PERSONAL PARA LOS TRABAJADORES DE LA ILV Y ELEMENTOS DE ATENCIÓN DE EMER | $ 63.213.633 | Contratación régimen especial | Media |
-| 2026-12-01 | ALCALDÍA MUNICIPAL DE CANDELARIA VALLE | PRESTACION DE SERVICIOS DE APOYO LOGISTICO, PARA REALIZAR LA  CONMEMORACION DE LA MEMORIA HISTORICA Y LA FERIA | $ 49.000.000 | Mínima cuantía | Media |
-| 2026-12-01 | ALCALDIA DISTRITAL DE BUENAVENTURA-VALLE | FORTALECIMIENTO DE LAS CAPACIDADES COMUNITARIAS PARA LA PREVENCIÓN, PREPARACIÓN Y RESPUESTA ANTE EMERGENCIAS Y | $ 24.023.999 | Contratación directa | Media |
-| 2026-12-01 | ALCALDIA DISTRITAL DE BUENAVENTURA-VALLE | FORTALECIMIENTO DE LAS CAPACIDADES COMUNITARIAS PARA LA PREVENCION, PREPARACIÓN Y RESPUESTA ANTE EMERGENCIAS Y | $ 15.399.999 | Contratación directa | Media |
-| 2026-12-01 | ASOCIACION MULTICAMPUS LADERA// | Prestación de servicios profesionales como Ingeniero Civil para brindar apoyo en la gestión, administración, m | $ 13.000.000 | Contratación régimen especial | Media |
-| 2026-12-02 | UAEPA2 | PRESTAR SERVICIOS DE APOYO GESTIÓN TECNICA EN EL ÁREA DE ALBERGUE Y CLINICA ACOMPAÑANDO LOS PROCESOS DE ADOPCI | $ 10.653.000 | Contratación directa | Media |
-| 2026-12-02 | UAEPA2 | PRESTAR SERVICIOS DE APOYO GESTIÓN EN EL ÁREA DE ALBERGUE Y CLINICA ACOMPAÑANDO LOS PROCESOS DE ADOPCIÓN DE AN | $ 8.376.000 | Contratación directa | Media |
-| 2026-12-02 | SANTIAGO DE CALI DISTRITO ESPECIAL - SECRETARIA DE PAZ Y CULTURA CIUDADANA | Prestar los servicios profesionales a la Secretaría de Paz y Cultura Ciudadana, en cumplimiento del Plan de Ac | $ 7.894.000 | Contratación directa | Alta |
-| 2026-12-02 | ALCALDÍA MUNICIPAL DE CANDELARIA VALLE | PRESTACION DE SERVICIOS PROFESIONALES COMO INGENIERO AMBIENTAL Y SANITARIO PARA EL FORTALECIMIENTO DE ESTRATEG | $ 6.000.000 | Contratación directa | Media |
-| 2026-12-01 | SANTIAGO DE CALI DISTRITO ESPECIAL - SECRETARIA DE PAZ Y CULTURA CIUDADANA | Prestar los servicios de apoyo a la gestión a la Secretaría de Paz y Cultura Ciudadana, en cumplimiento del Pl | $ 5.584.000 | Contratación directa | Alta |
-| 2026-12-01 | SANTIAGO DE CALI DISTRITO ESPECIAL - SECRETARIA DE PAZ Y CULTURA CIUDADANA | Prestar los servicios de apoyo a la gestión a la Secretaría de Paz y Cultura Ciudadana, en cumplimiento del Pl | $ 5.584.000 | Contratación directa | Alta |
-| 2026-12-01 | INSTITUCION EDUCATIVA SAN RAFAEL*/ | PRESTACIÓN DE SERVICIOS URGENTES DE FOTOCOPIADO Y ENTREGA DE GUÍAS PEDAGÓGICAS Y MATERIAL DE ESTUDIO FORMATIVO | $ 4.593.150 | Contratación régimen especial | Alta |
-| 2026-12-01 | INSTITUCION EDUCATIVA CRSITOBAL COLON | Mantenimiento preventivo de aires acondicionados en la Institución Educativa Cristóbal Colón y todas sus sedes | $ 4.537.000 | Contratación régimen especial | Media |
-| 2026-12-01 | INSTITUTO DE FINANCIAMIENTO PROMOCIÓN Y DESARROLLO DE MANIZALES - INFI-MANIZALES | PRESTAR SERVICIOS DE APOYO A LA GESTIÓN A INFIMANIZALES COMO ASESOR TÉCNICO DEL EQUIPO DE APOYO DEL PLAN DE RE | $ 3.920.000 | Contratación directa | Alta |
-| 2026-12-02 | ALCALDÍA MUNICIPAL DE CANDELARIA VALLE | PRESTACION DE SERVICIOS DE APOYO PARA EL FORTALECIMIENTO DE ESTRATEGIAS PARA EL CONOCIMIENTO, LA REDUCCION DEL | $ 3.600.000 | Contratación directa | Media |
-| 2026-12-02 | ALCALDÍA MUNICIPAL DE CANDELARIA VALLE | PRESTACION DE SERVICIOS DE APOYO PARA EL FORTALECIMIENTO DE ESTRATEGIAS PARA EL CONOCIMIENTO, LA REDUCCION DEL | $ 3.600.000 | Contratación directa | Media |
-| 2026-12-01 | UNIDAD EJECUTORA DE SANEAMIENTO DEL VALLE DEL CAUCA | Prestar servicios de apoyo a la gestión llevando cabo las actividades de inspección, diagnóstico sanitario e i | $ 2.000.000 | Contratación directa | Alta |
-| 2026-12-01 | UNIDAD EJECUTORA DE SANEAMIENTO DEL VALLE DEL CAUCA | Prestar servicios de apoyo a la gestión llevando a cabo actividades de la caracterización de las condiciones s | $ 2.000.000 | Contratación directa | Alta |
-| 2026-12-01 | UNIDAD EJECUTORA DE SANEAMIENTO DEL VALLE DEL CAUCA | Prestar servicios de apoyo a la gestión llevando cabo las actividades de inspección, diagnóstico sanitario e i | $ 2.000.000 | Contratación directa | Alta |
-| 2026-12-01 | UNIDAD EJECUTORA DE SANEAMIENTO DEL VALLE DEL CAUCA | Prestar servicios de apoyo a la gestión llevando cabo las actividades de inspección, diagnóstico sanitario e i | $ 2.000.000 | Contratación directa | Alta |
-| 2026-12-01 | UNIDAD EJECUTORA DE SANEAMIENTO DEL VALLE DEL CAUCA | Prestar servicios de apoyo a la gestión llevando cabo las actividades de inspección, diagnóstico sanitario e i | $ 2.000.000 | Contratación directa | Alta |
-| 2026-12-01 | UNIDAD EJECUTORA DE SANEAMIENTO DEL VALLE DEL CAUCA | Prestar servicios de apoyo a la gestión llevando cabo las actividades de inspección, diagnóstico sanitario e i | $ 2.000.000 | Contratación directa | Alta |
-| 2026-12-01 | UNIDAD EJECUTORA DE SANEAMIENTO DEL VALLE DEL CAUCA | Prestar servicios de apoyo a la gestión llevando cabo las actividades de inspección, diagnóstico sanitario e i | $ 2.000.000 | Contratación directa | Alta |
-| 2026-12-01 | UNIDAD EJECUTORA DE SANEAMIENTO DEL VALLE DEL CAUCA | Prestar servicios de apoyo a la gestión llevando cabo las actividades de inspección, diagnóstico sanitario e i | $ 2.000.000 | Contratación directa | Alta |
-| 2026-12-01 | INSTITUCION EDUCATIVA SAN RAFAEL*/ | Realizar las actividades de rocería, limpieza y despeje de áreas verdes, patios, zonas de acceso y perímetros  | $ 800.000 | Contratación régimen especial | Alta |
-| 2026-12-01 | SANTIAGO DE CALI DISTRITO ESPECIAL - SECRETARIA DE PAZ Y CULTURA CIUDADANA | Aunar esfuerzos técnicos, administrativos y financieros para implementar intervenciones pedagógicas de cultura | $ 0 | Solicitud de información a los Proveedores | Alta |
-
-## Modificaciones sobre registros ya conocidos
-
-| Fuente | Identificador | Campo | Antes | Ahora |
-|---|---|---|---|---|
-| procesos | CO1.REQ.11455600 | fase |  | Presentación de oferta |
-| procesos | CO1.REQ.11455600 | estado_resumen | No Definido | Presentación de oferta |
-| procesos | CO1.REQ.11446188 | fase |  | Presentación de oferta |
-| procesos | CO1.REQ.11446188 | estado_resumen | No Definido | Presentación de oferta |
-| procesos | CO1.REQ.11449401 | estado_del_procedimiento | Publicado | Seleccionado |
-| procesos | CO1.REQ.11453913 | estado_del_procedimiento | Aprobado | Seleccionado |
-| procesos | CO1.REQ.11453913 | fase |  | Presentación de oferta |
-| procesos | CO1.REQ.11453913 | estado_resumen | No Definido | Presentación de oferta |
-| procesos | CO1.REQ.11455028 | fase |  | Presentación de oferta |
-| procesos | CO1.REQ.11455028 | estado_resumen | No Definido | Presentación de oferta |
-| procesos | CO1.REQ.11453464 | fase |  | Presentación de oferta |
-| procesos | CO1.REQ.11453464 | estado_resumen | No Definido | Presentación de oferta |
-| procesos | CO1.REQ.11452778 | fase |  | Fase de ofertas |
-| procesos | CO1.REQ.11452778 | estado_resumen | No Definido | Fase de ofertas |
-| procesos | CO1.REQ.11453713 | estado_del_procedimiento | Aprobado | Seleccionado |
-| procesos | CO1.REQ.11453713 | fase |  | Presentación de oferta |
-| procesos | CO1.REQ.11453713 | estado_resumen | No Definido | Presentación de oferta |
-| procesos | CO1.REQ.11455753 | estado_del_procedimiento | En aprobación | Seleccionado |
-| procesos | CO1.REQ.11455753 | fase |  | Presentación de oferta |
-| procesos | CO1.REQ.11455753 | estado_resumen | No Definido | Presentación de oferta |
-| procesos | CO1.REQ.11452038 | fase |  | Presentación de oferta |
-| procesos | CO1.REQ.11452038 | estado_resumen | No Definido | Presentación de oferta |
-| procesos | CO1.REQ.11449451 | estado_del_procedimiento | En aprobación | Seleccionado |
-| procesos | CO1.REQ.11449451 | fase |  | Presentación de oferta |
-| procesos | CO1.REQ.11449451 | estado_resumen | No Definido | Presentación de oferta |
-| procesos | CO1.REQ.11455204 | fase |  | Presentación de oferta |
-| procesos | CO1.REQ.11455204 | estado_resumen | No Definido | Presentación de oferta |
-| procesos | CO1.REQ.11453716 | fase |  | Presentación de oferta |
-| procesos | CO1.REQ.11453716 | estado_resumen | No Definido | Presentación de oferta |
-| procesos | CO1.REQ.11454152 | estado_del_procedimiento | En aprobación | Seleccionado |
-| procesos | CO1.REQ.11454152 | fase |  | Presentación de oferta |
-| procesos | CO1.REQ.11454152 | estado_resumen | No Definido | Presentación de oferta |
-| procesos | CO1.REQ.11454013 | fase |  | Presentación de oferta |
-| procesos | CO1.REQ.11454013 | estado_resumen | No Definido | Presentación de oferta |
-| procesos | CO1.REQ.11449692 | estado_del_procedimiento | Aprobado | Seleccionado |
-| procesos | CO1.REQ.11449692 | fase |  | Presentación de oferta |
-| procesos | CO1.REQ.11449692 | estado_resumen | No Definido | Presentación de oferta |
-| procesos | CO1.REQ.11454981 | estado_del_procedimiento | Aprobado | Seleccionado |
-| procesos | CO1.REQ.11454981 | fase |  | Presentación de oferta |
-| procesos | CO1.REQ.11454981 | estado_resumen | No Definido | Presentación de oferta |
-| procesos | CO1.REQ.11453383 | fase |  | Presentación de oferta |
-| procesos | CO1.REQ.11453383 | estado_resumen | No Definido | Presentación de oferta |
-| procesos | CO1.REQ.11453733 | fase |  | Presentación de oferta |
-| procesos | CO1.REQ.11453733 | estado_resumen | No Definido | Presentación de oferta |
-| procesos | CO1.REQ.11455177 | fase |  | Presentación de oferta |
-| procesos | CO1.REQ.11455177 | estado_resumen | No Definido | Presentación de oferta |
-| procesos | CO1.REQ.11452610 | fase |  | Presentación de oferta |
-| procesos | CO1.REQ.11452610 | estado_resumen | No Definido | Presentación de oferta |
-| procesos | CO1.REQ.11446179 | fase |  | Presentación de oferta |
-| procesos | CO1.REQ.11446179 | estado_resumen | No Definido | Presentación de oferta |
-| procesos | CO1.REQ.11453314 | fase |  | Presentación de oferta |
-| procesos | CO1.REQ.11453314 | estado_resumen | No Definido | Presentación de oferta |
-| procesos | CO1.REQ.11449093 | estado_del_procedimiento | En aprobación | Seleccionado |
-| procesos | CO1.REQ.11449093 | fase |  | Presentación de oferta |
-| procesos | CO1.REQ.11449093 | estado_resumen | No Definido | Presentación de oferta |
-| procesos | CO1.REQ.11454068 | fase |  | Presentación de oferta |
-| procesos | CO1.REQ.11454068 | estado_resumen | No Definido | Presentación de oferta |
-| procesos | CO1.REQ.11445970 | fase |  | Presentación de oferta |
-| procesos | CO1.REQ.11445970 | estado_resumen | No Definido | Presentación de oferta |
-| procesos | CO1.REQ.11454464 | fase |  | Presentación de oferta |
 
 ## Alertas
 
