@@ -1,6 +1,6 @@
 # Reporte de contratacion - urgencia manifiesta sismo 10 ago 2026
 
-**Corte:** 2026-12-05 11:19  |  **Ventana:** 2026-08-10 en adelante
+**Corte:** 2026-12-05 16:52  |  **Ventana:** 2026-08-10 en adelante
 
 ## Resumen · Cali, Valle del Cauca y UNGRD
 
@@ -9,9 +9,9 @@
 | Contratos relacionados (alta + media) | 1215 |
 | Valor de esos contratos | $ 236.999.670.145 |
 | Procesos relacionados (alta + media) | 2097 |
-| Contratos nuevos en esta ejecucion | 1400 |
+| Contratos nuevos en esta ejecucion | 0 |
 | Procesos nuevos en esta ejecucion | 0 |
-| Modificaciones detectadas | 1426 |
+| Modificaciones detectadas | 0 |
 | Registros revisados en total | 95457 |
 
 ### Desglose por nivel de gobierno
@@ -106,114 +106,6 @@ _Se revisaron 367 registros de contratacion de estas dos entidades en la ventana
 | FONDO ROTATORIO** | 1 | $ 3.228.571.429 |
 | MUNICIPIO DE CALIMA EL DARIEN VALLE | 12 | $ 3.068.941.547 |
 | INSTITUTO TECNICO NACIONAL DE COMERCIO SIMON RODRIGUEZ | 3 | $ 2.988.923.153 |
-
-## Contratos nuevos (38 relacionados de 1400 publicados)
-
-| Fecha de firma | Entidad | Objeto | Valor | Proveedor | Relacion |
-|---|---|---|---:|---|---|
-| 2026-12-01 | SANTIAGO DE CALI DISTRITO ESPECIAL - SECRETARÍA DE GESTIÓN DEL RIESGO DE EMERGENCIAS Y DESASTRE | EJECUTAR LAS ACTIVIDADES DE DEMOLICIÓN; RETIRO; TRANSPORTE Y GESTIÓN INTEGRAL DE LOS RESIDUOS DE CONSTRUCCIÓN  | $ 2.680.233.000 | REHIMAC S.A | Alta |
-| 2026-12-02 | SANTIAGO DE CALI DISTRITO ESPECIAL - SECRETARIA DE DESARROLLO TERRITORIAL Y PARTICIPACION CIUDADANA | PRESTAR SERVICIOS DE APOYO LOGÍSTICO PARA EL FORTALECIMIENTO DE LA CAPACIDAD DE RESPUESTA DEL DISTRITO ESPECIA | $ 2.200.000.000 | INNPACTA SOLUCIONES SAS | Alta |
-| 2026-12-03 | GOBERNACIÓN DE RISARALDA** | INTERVENTORÍA PARA LA EJECUCIÓN DE ACTIVIDADES PRELIMINARES Y LOS ESTUDIOS TÉCNICOS DE VULNERABILIDAD SÍSMICA  | $ 1.418.423.636 | MG INGENIERIA ESTRUCTURAL S.A.S | Alta |
-| 2026-12-02 | GOBVALLE - HACIENDA | Contratar la prestación de los servicios para el diseño ; ejecución y difusión de interés público de la ordena | $ 490.294.280 | INNOVATECH E.I.C.E. | Alta |
-| 2026-12-02 | MUNICIPIO DE LA UNION | SUMINISTRO DE MATERIALES DE CONSTRUCCIÓN DESTINADOS A LA REHABILITACIÓN; REPARACIÓN Y MEJORAMIENTO DE LAS VIVI | $ 292.924.500 | FERREMATERIALES EL TRIUNFO | Alta |
-| 2026-12-02 | ALCALDIA DE ISTMINA | CONTRATAR LA OPTIMIZACIÓN Y  MEJORAMIENTO DEL SISTEMA DE  ACUEDUCTO DEL CORREGIMIENTO DE  BOCA DE LUIS; UBICAD | $ 130.000.000 | CONSTRUCCIONES E&V S.A.S | Alta |
-| 2026-12-03 | CVC | Realizar la implementacion de acciones de conservacion en el Consejo Comunitario de la comunidad negra del cor | $ 129.482.072 | Consejo comunitario del Corregimiento de Bocas del palo | Media |
-| 2026-12-02 | DEPARTAMENTO DE ANTIOQUIA// | CONVENIO INTERADMINISTRATIVO PARA AUNAR ESFUERZOS ENTRE EL DEPARTAMENTO DE ANTIOQUIA Y EL MUNICIPIO DE CIUDAD  | $ 115.748.667 | ALCALDIA DE CIUDAD BOLIVAR | Alta |
-| 2026-12-01 | ALCALDIA DISTRITAL DE BUENAVENTURA-VALLE | REALIZAR LA INTERVENTORÍA TÉCNICA; AMBIENTAL; JURÍDICA Y FINANCIERA AL CONTRATO CUYO OBJETO ES: REALIZAR OBRAS | $ 95.914.000 | CONSULTORIA INGENIERIA CIVIL & MEDIO AMBIENTE - CICMA S.A.S | Media |
-| 2026-12-01 | ALCALDIA MUNICIPAL DE BUGA | AUNAR ESFUERZOS TÉCNICOS; ADMINISTRATIVOS Y FINANCIEROS PARA LA IMPLEMENTACIÓN Y OPERACIÓN DEL PROGRAMA CONSUL | $ 80.000.000 | E.S.E HOSPITAL DIVINO NIÑO | Media |
-| 2026-12-03 | ALCALDÍA MUNICIPAL DE ROLDANILLO | CONSTRUCCIÓN DE CIMENTACIONES Y PLACAS DE CONTRAPISO EN CONCRETO PARA LA INSTALACIÓN DE SOLUCIONES DE VIVIENDA | $ 28.769.615 | INVERSIONES LITRUPE SAS | Alta |
-| 2026-12-02 | ALCALDIA DISTRITAL DE BUENAVENTURA-VALLE | FORTALECIMIENTO DE LAS CAPACIDADES COMUNITARIAS PARA LA PREVENCIÓN; PREPARACIÓN Y RESPUESTA ANTE EMERGENCIAS Y | $ 24.023.999 | CONSEJO DE GOBIERNO PROPIO DE LA ORGANIZACION REGIONAL INDIGENA VALLE DEL CAUCA | Media |
-| 2026-12-02 | ALCALDIA DISTRITAL DE BUENAVENTURA-VALLE | FORTALECIMIENTO DE LAS CAPACIDADES COMUNITARIAS PARA LA PREVENCIÓN; PREPARACIÓN Y RESPUESTA ANTE EMERGENCIAS Y | $ 15.399.999 | KOWONDEV | Media |
-| 2026-12-03 | UNIAJC | REALIZAR AVALÚO COMERCIAL DEL INMUEBLE URBANO UBICADO EN LA CALLE 9B # 29A 67 DE LA CIUDAD DE SANTIAGO DE CALI | $ 12.078.500 | CORPORACION LONJAS INMOBILIARIAS DE AVALUOS DE COLOMBIA | Media |
-| 2026-12-03 | SANTIAGO DE CALI DISTRITO ESPECIAL - SECRETARIA DE PAZ Y CULTURA CIUDADANA | Prestar los servicios profesionales a la Secretaría de Paz y Cultura Ciudadana; en cumplimiento del Plan de Ac | $ 7.894.000 | Esteban Lucas Miguel Jose Copete Alvarez | Alta |
-| 2026-12-03 | SANTIAGO DE CALI DISTRITO ESPECIAL - SECRETARIA DE PAZ Y CULTURA CIUDADANA | Prestar los servicios de apoyo a la gestión a la Secretaría de Paz y Cultura Ciudadana; en cumplimiento del Pl | $ 5.584.000 | ERIKA JOHANA POSSU GOMEZ | Alta |
-| 2026-12-01 | SANTIAGO DE CALI DISTRITO ESPECIAL - SECRETARIA DE PAZ Y CULTURA CIUDADANA | Prestar los servicios de apoyo a la gestión a la Secretaría de Paz y Cultura Ciudadana; en cumplimiento del Pl | $ 5.584.000 | Tomas Gomez Vallejo | Alta |
-| 2026-12-03 | MUNICIPIO DE TORO | SUMINISTRO DE COMBUSTIBLES Y LUBRICANTES PARA GARANTIZAR LA OPERACIÓN Y MOVILIZACIÓN DE VEHÍCULOS; MAQUINARIA  | $ 5.000.000 | DANIEL FELIPE MURILLO TOTO | Alta |
-| 2026-12-03 | MUNICIPIO DE SEVILLA | PRESTAR SERVICIOS PROFESIONALES PARA REALIZAR LA EVALUACIÓN DE EDIFICACIONES E INFRAESTRUCTURA AFECTADA POR EL | $ 5.000.000 | Camilo Mauricio Chamorro Chávez | Alta |
-| 2026-12-02 | INSTITUTO DE FINANCIAMIENTO PROMOCIÓN Y DESARROLLO DE MANIZALES - INFI-MANIZALES | PRESTAR SERVICIOS DE APOYO A LA GESTIÓN A INFIMANIZALES COMO ASESOR TÉCNICO DEL EQUIPO DE APOYO DEL PLAN DE RE | $ 3.920.000 | Maria del Pilar Aristizabal Pineda | Alta |
-| 2026-12-02 | MUNICIPIO DE PIENDAMO | PRESTACIÓN DE SERVICIOS DE APOYO A LA GESTIÓN COMO CARACTERIZADOR NUMERO 1; PARA DESARROLLAR ACTIVIDADES TÉCNI | $ 2.700.000 | YALEL PAULIN PEREZ MAESTRE | Alta |
-| 2026-12-02 | UNIDAD EJECUTORA DE SANEAMIENTO DEL VALLE DEL CAUCA | Prestar servicios de apoyo a la gestión llevando cabo las actividades de inspección; diagnóstico sanitario e i | $ 2.000.000 | Alejandro ortega | Alta |
-| 2026-12-03 | UNIDAD EJECUTORA DE SANEAMIENTO DEL VALLE DEL CAUCA | Prestar servicios de apoyo a la gestión llevando a cabo actividades de la caracterización de las condiciones s | $ 2.000.000 | BRAYAN STEVEN RENDON PIZARRO | Alta |
-| 2026-12-02 | UNIDAD EJECUTORA DE SANEAMIENTO DEL VALLE DEL CAUCA | Prestar servicios de apoyo a la gestión llevando cabo las actividades de inspección; diagnóstico sanitario e i | $ 2.000.000 | Luis Arbey Parra Garcia | Alta |
-| 2026-12-03 | UNIDAD EJECUTORA DE SANEAMIENTO DEL VALLE DEL CAUCA | Prestar servicios de apoyo a la gestión llevando cabo las actividades de inspección; diagnóstico sanitario e i | $ 2.000.000 | KAREN LORENA BRAVO SALAZAR | Alta |
-| 2026-12-03 | UNIDAD EJECUTORA DE SANEAMIENTO DEL VALLE DEL CAUCA | Prestar servicios de apoyo a la gestión llevando cabo las actividades de inspección; diagnóstico sanitario e i | $ 2.000.000 | LINA JHOHANNA AGREDO LOPEZ | Alta |
-| 2026-12-02 | UNIDAD EJECUTORA DE SANEAMIENTO DEL VALLE DEL CAUCA | Prestar servicios de apoyo a la gestión llevando cabo las actividades de inspección; diagnóstico sanitario e i | $ 2.000.000 | Estilo y calle | Alta |
-| 2026-12-03 | UNIDAD EJECUTORA DE SANEAMIENTO DEL VALLE DEL CAUCA | Prestar servicios de apoyo a la gestión llevando cabo las actividades de inspección; diagnóstico sanitario e i | $ 2.000.000 | JOHAN MAURICIO SALAZAR RIOS | Alta |
-| 2026-12-03 | UNIDAD EJECUTORA DE SANEAMIENTO DEL VALLE DEL CAUCA | Prestar servicios de apoyo a la gestión llevando cabo las actividades de inspección; diagnóstico sanitario e i | $ 2.000.000 | yiney andra marin | Alta |
-| 2026-12-03 | UNIDAD EJECUTORA DE SANEAMIENTO DEL VALLE DEL CAUCA | Prestar servicios de apoyo a la gestión llevando cabo las actividades de inspección; diagnóstico sanitario e i | $ 2.000.000 | ELDER ANDRES VELEZ OCHOA | Alta |
-| 2026-12-03 | UNIDAD EJECUTORA DE SANEAMIENTO DEL VALLE DEL CAUCA | Prestar servicios de apoyo a la gestión llevando cabo las actividades de inspección; diagnóstico sanitario e i | $ 2.000.000 | Angela Maria Agudelo Ramirez | Alta |
-| 2026-12-03 | UNIDAD EJECUTORA DE SANEAMIENTO DEL VALLE DEL CAUCA | Prestar servicios de apoyo a la gestión llevando a cabo actividades de la caracterización de las condiciones s | $ 2.000.000 | MARIA ISABEL CANO CAICEDO | Alta |
-| 2026-12-02 | UNIDAD EJECUTORA DE SANEAMIENTO DEL VALLE DEL CAUCA | Prestar servicios de apoyo a la gestión llevando cabo las actividades de inspección; diagnóstico sanitario e i | $ 2.000.000 | HELEN JYHAN MONTOYA MONTOYA | Alta |
-| 2026-12-03 | UNIDAD EJECUTORA DE SANEAMIENTO DEL VALLE DEL CAUCA | Prestar servicios de apoyo a la gestión llevando cabo las actividades de inspección; diagnóstico sanitario e i | $ 2.000.000 | CARLOS AUGUSTO DAVILA URIBE | Alta |
-| 2026-12-02 | UNIDAD EJECUTORA DE SANEAMIENTO DEL VALLE DEL CAUCA | Prestar servicios de apoyo a la gestión llevando cabo las actividades de inspección; diagnóstico sanitario e i | $ 2.000.000 | Jazmin Mejia | Alta |
-| 2026-12-02 | UNIDAD EJECUTORA DE SANEAMIENTO DEL VALLE DEL CAUCA | Prestar servicios de apoyo a la gestión llevando a cabo actividades de la caracterización de las condiciones s | $ 2.000.000 | Camilo Francisco Cabrera Manrique | Alta |
-| 2026-12-02 | UNIDAD EJECUTORA DE SANEAMIENTO DEL VALLE DEL CAUCA | Prestar servicios de apoyo a la gestión llevando cabo las actividades de inspección; diagnóstico sanitario e i | $ 2.000.000 | VICTOR FERNANDO PORRAS MORALES | Alta |
-| 2026-12-03 | MUNICIPIO DE SEVILLA | PRESTAR SERVICIOS DE APOYO A LAS ACTIVIDADES DE RECOPILACIÓN; REGISTRO; ORGANIZACIÓN Y CONSOLIDACIÓN DE INFORM | $ 2.000.000 | LUZ AYDEE REYES ALZATE | Alta |
-
-## Modificaciones sobre registros ya conocidos
-
-| Fuente | Identificador | Campo | Antes | Ahora |
-|---|---|---|---|---|
-| contratos | CO1.PCCNTR.10243714 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.9836374 | nombre_supervisor | Antonio Jose Triana Yusti | BIBIANA MORALES MORALES |
-| contratos | CO1.PCCNTR.10220609 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10236850 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10227866 | nombre_supervisor | No definido | LUIS EDUARDO VARELA GUTIERREZ |
-| contratos | CO1.PCCNTR.10216230 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10186304 | valor_del_contrato | 6980000 | 5584000 |
-| contratos | CO1.PCCNTR.10186304 | estado_contrato | En ejecución | Modificado |
-| contratos | CO1.PCCNTR.10199199 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10226347 | nombre_supervisor | JONATHAN GRAIN ALVAREZ | LUIS EMILIO ESPINOSA PACHECO |
-| contratos | CO1.PCCNTR.10228732 | nombre_supervisor | MARIO ALFONSO ESCOBAR MEDINA | MARIA CRISTINA HURTADO CASTRO |
-| contratos | CO1.PCCNTR.10226092 | nombre_supervisor | No definido | LUIS EDUARDO VARELA GUTIERREZ |
-| contratos | CO1.PCCNTR.10211014 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10228224 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10227756 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10216419 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10243025 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10212402 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10190907 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10051327 | nombre_supervisor | No definido | SANDRA YANETH SANCHEZ MINA |
-| contratos | CO1.PCCNTR.10244539 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10210383 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10229403 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10220267 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10216241 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10226617 | nombre_supervisor | No definido | LUIS EDUARDO VARELA GUTIERREZ |
-| contratos | CO1.PCCNTR.10156719 | valor_facturado | 0 | 2500000 |
-| contratos | CO1.PCCNTR.10237533 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10227668 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10229812 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10234797 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10236694 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10156983 | valor_facturado | 0 | 2500000 |
-| contratos | CO1.PCCNTR.10156908 | valor_facturado | 0 | 4000000 |
-| contratos | CO1.PCCNTR.10190212 | estado_contrato | Aprobado | Modificado |
-| contratos | CO1.PCCNTR.10190212 | dias_adicionados | 0 | 31 |
-| contratos | CO1.PCCNTR.10227848 | nombre_supervisor | ARLES OCTAVIO LEMOS CASTRO | SANDRA YULIETH ESPINOSA GARCÍA |
-| contratos | CO1.PCCNTR.10228258 | nombre_supervisor | No definido | LUIS EDUARDO VARELA GUTIERREZ |
-| contratos | CO1.PCCNTR.10216605 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10227831 | nombre_supervisor | No definido | LUIS EDUARDO VARELA GUTIERREZ |
-| contratos | CO1.PCCNTR.10204014 | nombre_supervisor | No definido | LUIS EDUARDO VARELA GUTIERREZ |
-| contratos | CO1.PCCNTR.10236972 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10230308 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10046885 | nombre_supervisor | Crhistian Mejía Orrego | Wilmer Adolfo Diaz Mosquera |
-| contratos | CO1.PCCNTR.10240854 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10237553 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10237553 | nombre_supervisor | No definido | Jairo Tobar Bedoya |
-| contratos | CO1.PCCNTR.10176886 | valor_facturado | 0 | 4000000 |
-| contratos | CO1.PCCNTR.10220823 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10046182 | nombre_supervisor | ANGELICA MARIA BETANCUR AYALA | JUAN CARLOS CARMONA |
-| contratos | CO1.PCCNTR.10199812 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10206613 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10241558 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10213943 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10236770 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10229246 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10225935 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10237041 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10235889 | estado_contrato | Aprobado | En ejecución |
-| contratos | CO1.PCCNTR.10233008 | nombre_supervisor | No definido | LUIS EDUARDO VARELA GUTIERREZ |
 
 ## Alertas
 
