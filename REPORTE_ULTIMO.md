@@ -1,6 +1,6 @@
 # Reporte de contratacion - urgencia manifiesta sismo 10 ago 2026
 
-**Corte:** 2026-12-05 16:52  |  **Ventana:** 2026-08-10 en adelante
+**Corte:** 2026-12-05 21:14  |  **Ventana:** 2026-08-10 en adelante
 
 ## Resumen · Cali, Valle del Cauca y UNGRD
 
@@ -11,7 +11,7 @@
 | Procesos relacionados (alta + media) | 2097 |
 | Contratos nuevos en esta ejecucion | 0 |
 | Procesos nuevos en esta ejecucion | 0 |
-| Modificaciones detectadas | 0 |
+| Modificaciones detectadas | 12 |
 | Registros revisados en total | 95457 |
 
 ### Desglose por nivel de gobierno
@@ -44,19 +44,19 @@ Nada de lo anterior cuenta en los indicadores de Cali y el Valle.
 
 ## SECOP I
 
-- **Relacionados con el sismo: 325** (184 que suman en los indicadores, por $ 24.967.059.729).
+- **Relacionados con el sismo: 329** (186 que suman en los indicadores, por $ 24.975.909.729).
 
 | Fecha | Entidad | Objeto | Valor | Modalidad / causal | Relacion |
 |---|---|---|---:|---|---|
 | 2026-09-25 | VALLE DEL CAUCA - CÁMARA DE COMERCIO DE CALI | EL PRESENTE CONVENIO TIENE POR OBJETO ESTABLECER LOS TeRMINOS DE LA COOPERACIoN ENTRE BANCoLDEX Y LA CaMARA PA | $ 14.000.000.000 | Régimen Especial · No Definido | Alta |
 | 2026-10-02 | VALLE DEL CAUCA - CÁMARA DE COMERCIO DE CALI | AUNAR ESFUERZOS; CAPACIDADES; CONOCIMIENTOS Y RECURSOS TeCNICOS; METODOLoGICOS; ADMINISTRATIVOS; OPERATIVOS; H | $ 3.600.000.000 | Régimen Especial · No Definido | Alta |
 | 2026-09-30 | CHOCÓ - ALCALDÍA MUNICIPIO DE UNION PANAMERICANA | OBRAS DE REHABILITACIoN DE LA INFRAESTRUCTURA DE LA SEDE ANTIGUA DE LA ALCALDiA MUNICIPAL AFECTADA POR EL EVEN | $ 1.259.292.986 | Contratación Directa (Ley 1150 de 2007) · Urgencia Manifiesta (Literal A) | Alta |
-| 2026-09-07 | ESCUELA NACIONAL DEL DEPORTE | EJECUTAR LAS OBRAS Y ACTIVIDADES NECESARIAS PARA LA RECUPERACIoN Y RESTABLECIMIENTO DE LOS ESPACIOS Y DE LA IN | $ 1.061.129.603 | Contratación Directa (Ley 1150 de 2007) · Prestación de Servicios Profesionales y de Apoyo a la Gestión (Literal H) | Alta |
+| 2026-09-02 | ESCUELA NACIONAL DEL DEPORTE | EJECUTAR LAS OBRAS Y ACTIVIDADES NECESARIAS PARA LA RECUPERACIoN Y RESTABLECIMIENTO DE LOS ESPACIOS Y DE LA IN | $ 1.061.129.603 | Contratación Directa (Ley 1150 de 2007) · Prestación de Servicios Profesionales y de Apoyo a la Gestión (Literal H) | Alta |
 | 2026-11-14 | VALLE DEL CAUCA - ALCALDÍA MUNICIPIO DE EL CAIRO | CONTRATO INTERADMINISTRATIVO DE MANDATO SIN REPRESENTACIoN PARA LA GERENCIA INTEGRAL Y LA ADMINISTRACIoN DELEG | $ 839.432.382 | Contratación Directa (Ley 1150 de 2007) · Contratos Interadministrativos (Literal C) | Alta |
 | 2026-08-26 | VALLE DEL CAUCA - ALCALDÍA MUNICIPIO DE EL CAIRO | ADQUISICIoN DE UNA (1) RETROEXCAVADORA PARA LA REMOCIoN DE ESCOMBROS; LA HABILITACIoN Y REHABILITACIoN DE ViAS | $ 720.000.000 | Contratación Directa (Ley 1150 de 2007) · Urgencia Manifiesta (Literal A) | Alta |
 | 2026-10-27 | RISARALDA - ALCALDÍA MUNICIPIO DE QUINCHIA | REALIZAR EL SUMINISTRO Y TRANSPORTE DE MATERIALES DE CONSTRUCCIoN; PARA ATENDER A FAMILIAS INDiGENAS DEL TERRI | $ 575.287.135 | Contratación Directa (Ley 1150 de 2007) · Urgencia Manifiesta (Literal A) | Alta |
 | 2026-08-28 | CAUCA - FONDO DE VIVIENDA MUNICIPAL Y REFORMA URBANA DEL MUNICIPIO DE PUERTO TEJADA | EJECUCIoN DE OBRAS DE ADECUACIoN; MEJORAMIENTO Y REFORZAMIENTO DE LAS VIVIENDAS AFECTADAS POR EL EVENTO SiSMIC | $ 550.000.000 | Contratación Directa (Ley 1150 de 2007) · Urgencia Manifiesta (Literal A) | Alta |
-| 2026-11-28 | VALLE DEL CAUCA - ALCALDÍA MUNICIPIO DE ARGELIA | GERENCIA DE RECURSOS PARA FACILITAR EL ACCESO DE LA POBLACIoN A LOS SERVICIOS DE SANEAMIENTO BaSICO RURAL CON  | $ 489.819.043 | Contratación Directa (Ley 1150 de 2007) · Contratos Interadministrativos (Literal C) | Media |
+| 2026-11-25 | VALLE DEL CAUCA - ALCALDÍA MUNICIPIO DE ARGELIA | GERENCIA DE RECURSOS PARA FACILITAR EL ACCESO DE LA POBLACIoN A LOS SERVICIOS DE SANEAMIENTO BaSICO RURAL CON  | $ 489.819.043 | Contratación Directa (Ley 1150 de 2007) · Contratos Interadministrativos (Literal C) | Media |
 | 2026-10-02 | VALLE DEL CAUCA - CÁMARA DE COMERCIO DE CALI | AUNAR ESFUERZOS TeCNICOS; FINANCIEROS Y OPERATIVOS PARA CONTRIBUIR A LA REACTIVACIoN Y RECUPERACIoN DEL SECTOR | $ 487.802.256 | Régimen Especial · No Definido | Alta |
 | 2026-08-18 | RISARALDA - ALCALDÍA MUNICIPIO DE PUEBLO RICO | SUMINISTRO DE ELEMENTOS DE FERRETERiA DESTINADOS A LA ATENCIoN DE LA EMERGENCIA; REHABILITACIoN Y RECONSTRUCCI | $ 460.953.226 | Contratación Directa (Ley 1150 de 2007) · Urgencia Manifiesta (Literal A) | Alta |
 | 2026-08-29 | VALLE DEL CAUCA - ALCALDÍA MUNICIPIO DE EL ÁGUILA | SUMINISTRO Y ENTREGA DE MATERIALES DE FERRETERiA PARA EL MEJORAMIENTO POR AUTOCONSTRUCCIoN DE VIVIENDAS AFECTA | $ 445.285.043 | Contratación Directa (Ley 1150 de 2007) · Urgencia Manifiesta (Literal A) | Alta |
@@ -73,13 +73,13 @@ Nada de lo anterior cuenta en los indicadores de Cali y el Valle.
 | 2026-10-09 | ANTIOQUIA - ALCALDÍA MUNICIPIO DE VIGÍA DEL FUERTE | SUMINISTRO DE MATERIALES DE CONSTRUCCIoN DESTINADOS AL APOYO Y ATENCIoN DE LAS VIVIENDAS QUE PRESENTARON PeRDI | $ 289.095.625 | Contratación Directa (Ley 1150 de 2007) · Urgencia Manifiesta (Literal A) | Alta |
 | 2026-10-09 | VALLE DEL CAUCA - ALCALDÍA MUNICIPIO DE ARGELIA | SUMINISTRO DE MATERIALES DE CONSTRUCCIoN PARA APOYAR EL MEJORAMIENTO DE LAS VIVIENDAS URBANAS Y RURALES DEL MU | $ 270.600.000 | Contratación Directa (Ley 1150 de 2007) · Urgencia Manifiesta (Literal A) | Alta |
 | 2026-10-27 | NARIÑO - ALCALDÍA MUNICIPIO DE OLAYA HERRERA | CONSTRUCCION DE TRES AULAS EN LA INSTITUCION EDUCATIVA CALABAZAL;  PARA SUSTITUIR LAS AULAS AFECTADAS POR EL T | $ 269.983.604 | Selección Abreviada de Menor Cuantía (Ley 1150 de 2007) · La contratación de menor cuantía (Literal B) | Alta |
-| 2026-11-26 | VALLE DEL CAUCA - ALCALDÍA MUNICIPIO DE TRUJILLO | GERENCIA DE RECURSOS; POR PARTE DE LA EMPRESA CARTAGÜEÑA DE DESARROLLO  EMCADE; PARA EL ANaLISIS INTEGRAL DE C | $ 263.388.526 | Contratación Directa (Ley 1150 de 2007) · Contratos Interadministrativos (Literal C) | Alta |
+| 2026-11-24 | VALLE DEL CAUCA - ALCALDÍA MUNICIPIO DE TRUJILLO | GERENCIA DE RECURSOS; POR PARTE DE LA EMPRESA CARTAGÜEÑA DE DESARROLLO  EMCADE; PARA EL ANaLISIS INTEGRAL DE C | $ 263.388.526 | Contratación Directa (Ley 1150 de 2007) · Contratos Interadministrativos (Literal C) | Alta |
 | 2026-08-11 | CHOCÓ - ALCALDÍA MUNICIPIO DE UNION PANAMERICANA | SUMINISTRO DE MERCADOS; KITS DE ASEO; COLCHONES; COLCHONETAS; ZINC Y OTROS MATERIALES Y ELEMENTOS; NECESARIOS  | $ 261.697.250 | Contratación Directa (Ley 1150 de 2007) · Urgencia Manifiesta (Literal A) | Alta |
-| 2026-08-22 | TOLIMA - ALCALDÍA MUNICIPIO DE ROVIRA | CONTRATAR EL SUMINISTRO A MONTO AGOTABLE DE MATERIALES DE CONSTRUCCIoN PARA LA REHABILITACIoN; REPARACIoN Y RE | $ 250.000.000 | Contratación Directa (Ley 1150 de 2007) · Urgencia Manifiesta (Literal A) | Alta |
+| 2026-08-20 | TOLIMA - ALCALDÍA MUNICIPIO DE ROVIRA | CONTRATAR EL SUMINISTRO A MONTO AGOTABLE DE MATERIALES DE CONSTRUCCIoN PARA LA REHABILITACIoN; REPARACIoN Y RE | $ 250.000.000 | Contratación Directa (Ley 1150 de 2007) · Urgencia Manifiesta (Literal A) | Alta |
 | 2026-11-19 | RISARALDA - CÁMARA DE COMERCIO DE PEREIRA | AUNAR ESFUERZOS TeCNICOS; ADMINISTRATIVOS; LOGiSTICOS Y FINANCIEROS ENTRE LA CaMARA DE COMERCIO DE PEREIRA Y L | $ 240.000.000 | Régimen Especial · No Definido | Alta |
 | 2026-11-05 | VALLE DEL CAUCA - ALCALDÍA MUNICIPIO DE ARGELIA | ADQUISICIoN; A TiTULO DE COMPRAVENTA; DEL BIEN INMUEBLE UBICADO EN LA CALLE 2 # 8  58; aREA URBANA DEL MUNICIP | $ 227.000.000 | Contratación Directa (Ley 1150 de 2007) · Urgencia Manifiesta (Literal A) | Alta |
 
-_No se listan 235 registros de SECOP I con urgencia manifiesta por otras causas o por calamidades anteriores al sismo. Quedan en `datos/secop1.csv`._
+_No se listan 248 registros de SECOP I con urgencia manifiesta por otras causas o por calamidades anteriores al sismo. Quedan en `datos/secop1.csv`._
 
 ## UNGRD y FNGRD · NIT 900.478.966-6 y 900.978.341
 
@@ -106,6 +106,23 @@ _Se revisaron 367 registros de contratacion de estas dos entidades en la ventana
 | FONDO ROTATORIO** | 1 | $ 3.228.571.429 |
 | MUNICIPIO DE CALIMA EL DARIEN VALLE | 12 | $ 3.068.941.547 |
 | INSTITUTO TECNICO NACIONAL DE COMERCIO SIMON RODRIGUEZ | 3 | $ 2.988.923.153 |
+
+## Modificaciones sobre registros ya conocidos
+
+| Fuente | Identificador | Campo | Antes | Ahora |
+|---|---|---|---|---|
+| secop1 | 26-12-14794365-13719558 | valor_total_de_adiciones | 0 | 20000000 |
+| secop1 | 26-12-14794365-13719558 | valor_contrato_con_adiciones | 40000000 | 60000000 |
+| secop1 | 26-12-14794365-13719558 | tiempo_adiciones_en_dias | 0 | 22 |
+| secop1 | 26-4-14845886-13770124 | estado_del_proceso | Celebrado | Liquidado |
+| secop1 | 26-4-14845886-13770124 | fecha_liquidacion |  | 2026-12-04T00:00:00.000 |
+| secop1 | 26-4-14849481-13773290 | estado_del_proceso | Celebrado | Liquidado |
+| secop1 | 26-4-14849481-13773290 | fecha_liquidacion |  | 2026-11-25T00:00:00.000 |
+| secop1 | 26-11-14782654-13733084 | fecha_fin_ejec_contrato | 2026-11-28T00:00:00.000 | 2026-12-28T00:00:00.000 |
+| secop1 | 26-11-14782654-13733084 | tiempo_adiciones_en_dias | 0 | 30 |
+| secop1 | 26-11-14852389 | estado_del_proceso | Borrador | Convocado |
+| secop1 | 26-13-14848551 | estado_del_proceso | Convocado | Terminado Anormalmente después de Convoc |
+| secop1 | 26-9-512517 | estado_del_proceso | Borrador | Convocado |
 
 ## Alertas
 
