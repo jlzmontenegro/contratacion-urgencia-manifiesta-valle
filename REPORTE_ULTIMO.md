@@ -1,6 +1,6 @@
 # Reporte de contratacion - urgencia manifiesta sismo 10 ago 2026
 
-**Corte:** 2026-12-07 22:29  |  **Ventana:** 2026-08-10 en adelante
+**Corte:** 2026-12-08 02:04  |  **Ventana:** 2026-08-10 en adelante
 
 ## Resumen · Cali, Valle del Cauca y UNGRD
 
@@ -11,7 +11,7 @@
 | Procesos relacionados (alta + media) | 2097 |
 | Contratos nuevos en esta ejecucion | 0 |
 | Procesos nuevos en esta ejecucion | 0 |
-| Modificaciones detectadas | 3 |
+| Modificaciones detectadas | 0 |
 | Registros revisados en total | 95457 |
 
 ### Desglose por nivel de gobierno
@@ -106,14 +106,6 @@ _Se revisaron 367 registros de contratacion de estas dos entidades en la ventana
 | FONDO ROTATORIO** | 1 | $ 3.228.571.429 |
 | MUNICIPIO DE CALIMA EL DARIEN VALLE | 12 | $ 3.068.941.547 |
 | INSTITUTO TECNICO NACIONAL DE COMERCIO SIMON RODRIGUEZ | 3 | $ 2.988.923.153 |
-
-## Modificaciones sobre registros ya conocidos
-
-| Fuente | Identificador | Campo | Antes | Ahora |
-|---|---|---|---|---|
-| secop1 | 26-9-512316 | estado_del_proceso | Convocado | Adjudicado |
-| secop1 | 26-11-14854081 | estado_del_proceso | Borrador | Convocado |
-| secop1 | 26-9-512315 | estado_del_proceso | Convocado | Adjudicado |
 
 ## Alertas
 
