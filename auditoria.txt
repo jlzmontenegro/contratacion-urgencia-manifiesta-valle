@@ -4,8 +4,8 @@ Comprobaciones: 53 entidades x 3 fuentes = 159, cada una por tres caminos indepe
 
 Fuente     Entidad                NIT         API simple  API amplio    CSV   Veredicto
 ------------------------------------------------------------------------------------
-contratos  Alcaldia de Cali       890399011        12761       12921  12921   OK
-contratos  Gobernacion del Valle  890399029         4638        8892   8892   OK
+contratos  Alcaldia de Cali       890399011        12824       12985  12985   OK
+contratos  Gobernacion del Valle  890399029         4640        8896   8896   OK
 contratos  UNGRD / FNGRD          900478966            7           7      7   OK
 contratos  UNGRD / FNGRD          900978341            1           1      1   OK
 contratos  Desc.Cali EMCALI - Empresas Munici890399003            0           0      0   OK
@@ -26,7 +26,7 @@ contratos  Desc.Gob  INCIVA       800086201          191         191    191   OK
 contratos  Desc.Gob  Universidad del Valle890399010            0           0      0   OK
 contratos  Desc.Gob  Instituto Departamental 890325989           61          61     61   OK
 contratos  Desc.Gob  Biblioteca Departamental890399039           21          21     21   OK
-contratos  Desc.Gob  Vallecaucana de Aguas S.900333452           84          84     84   OK
+contratos  Desc.Gob  Vallecaucana de Aguas S.900333452           85          85     85   OK
 contratos  Desc.Gob  ACUAVALLE - Acueductos y890399032            0           0      0   OK
 contratos  Desc.Gob  Beneficencia del Valle d890399027           36          36     36   OK
 contratos  Desc.Gob  Industria de Licores del890399012            0           0      0   OK
@@ -50,7 +50,7 @@ contratos  Otras     Instituto Distrital del 890399992            0           0 
 contratos  Otras     Personeria Municipal de 891900493          249         253    253   OK
 contratos  Otras     Personeria Municipal de 901159063            1           1      1   OK
 contratos  Otras     Personeria Municipal de 900085817            2           2      2   OK
-contratos  Otras     Personeria Municipal de 800100524          168         168    168   OK
+contratos  Otras     Personeria Municipal de 800100524          169         169    169   OK
 contratos  Otras     Concejo Municipal de Jam890399046          975         976    976   OK
 contratos  Otras     IE Alfonso Lopez Pumarej805000057            0           0      0   OK
 contratos  Otras     IE Paulo VI - Palmira815004730            0           0      0   OK
