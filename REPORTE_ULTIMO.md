@@ -1,6 +1,6 @@
 # Reporte de contratacion - urgencia manifiesta sismo 10 ago 2026
 
-**Corte:** 2026-12-08 19:40  |  **Ventana:** 2026-08-10 en adelante
+**Corte:** 2026-12-09 00:31  |  **Ventana:** 2026-08-10 en adelante
 
 ## Resumen · Cali, Valle del Cauca y UNGRD
 
@@ -11,7 +11,7 @@
 | Procesos relacionados (alta + media) | 2097 |
 | Contratos nuevos en esta ejecucion | 0 |
 | Procesos nuevos en esta ejecucion | 0 |
-| Modificaciones detectadas | 0 |
+| Modificaciones detectadas | 9 |
 | Registros revisados en total | 95457 |
 
 ### Desglose por nivel de gobierno
@@ -79,7 +79,7 @@ Nada de lo anterior cuenta en los indicadores de Cali y el Valle.
 | 2026-11-19 | RISARALDA - CÁMARA DE COMERCIO DE PEREIRA | AUNAR ESFUERZOS TeCNICOS; ADMINISTRATIVOS; LOGiSTICOS Y FINANCIEROS ENTRE LA CaMARA DE COMERCIO DE PEREIRA Y L | $ 240.000.000 | Régimen Especial · No Definido | Alta |
 | 2026-11-05 | VALLE DEL CAUCA - ALCALDÍA MUNICIPIO DE ARGELIA | ADQUISICIoN; A TiTULO DE COMPRAVENTA; DEL BIEN INMUEBLE UBICADO EN LA CALLE 2 # 8  58; aREA URBANA DEL MUNICIP | $ 227.000.000 | Contratación Directa (Ley 1150 de 2007) · Urgencia Manifiesta (Literal A) | Alta |
 
-_No se listan 248 registros de SECOP I con urgencia manifiesta por otras causas o por calamidades anteriores al sismo. Quedan en `datos/secop1.csv`._
+_No se listan 254 registros de SECOP I con urgencia manifiesta por otras causas o por calamidades anteriores al sismo. Quedan en `datos/secop1.csv`._
 
 ## UNGRD y FNGRD · NIT 900.478.966-6 y 900.978.341
 
@@ -106,6 +106,20 @@ _Se revisaron 367 registros de contratacion de estas dos entidades en la ventana
 | FONDO ROTATORIO** | 1 | $ 3.228.571.429 |
 | MUNICIPIO DE CALIMA EL DARIEN VALLE | 12 | $ 3.068.941.547 |
 | INSTITUTO TECNICO NACIONAL DE COMERCIO SIMON RODRIGUEZ | 3 | $ 2.988.923.153 |
+
+## Modificaciones sobre registros ya conocidos
+
+| Fuente | Identificador | Campo | Antes | Ahora |
+|---|---|---|---|---|
+| secop1 | 26-4-14842221-13766836 | estado_del_proceso | Celebrado | Liquidado |
+| secop1 | 26-4-14842221-13766836 | fecha_liquidacion |  | 2026-12-04T00:00:00.000 |
+| secop1 | 26-11-14841184 | estado_del_proceso | Convocado | Adjudicado |
+| secop1 | 26-4-14842206-13766827 | estado_del_proceso | Celebrado | Liquidado |
+| secop1 | 26-4-14842206-13766827 | fecha_liquidacion |  | 2026-12-04T00:00:00.000 |
+| secop1 | 26-4-14841083-13765986 | estado_del_proceso | Celebrado | Terminado sin Liquidar |
+| secop1 | 26-13-14825638-13765787 | valor_total_de_adiciones | 0 | 23261274 |
+| secop1 | 26-13-14825638-13765787 | valor_contrato_con_adiciones | 48848676 | 72109950 |
+| secop1 | 26-9-512321 | estado_del_proceso | Convocado | Adjudicado |
 
 ## Alertas
 
