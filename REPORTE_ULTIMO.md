@@ -1,6 +1,6 @@
 # Reporte de contratacion - urgencia manifiesta sismo 10 ago 2026
 
-**Corte:** 2026-12-10 00:01  |  **Ventana:** 2026-08-10 en adelante
+**Corte:** 2026-12-10 04:23  |  **Ventana:** 2026-08-10 en adelante
 
 ## Resumen · Cali, Valle del Cauca y UNGRD
 
@@ -10,8 +10,8 @@
 | Valor de esos contratos | $ 238.107.620.145 |
 | Procesos relacionados (alta + media) | 2160 |
 | Contratos nuevos en esta ejecucion | 0 |
-| Procesos nuevos en esta ejecucion | 1300 |
-| Modificaciones detectadas | 741 |
+| Procesos nuevos en esta ejecucion | 0 |
+| Modificaciones detectadas | 0 |
 | Registros revisados en total | 96840 |
 
 ### Desglose por nivel de gobierno
@@ -106,116 +106,6 @@ _Se revisaron 369 registros de contratacion de estas dos entidades en la ventana
 | FONDO ROTATORIO** | 1 | $ 3.228.571.429 |
 | MUNICIPIO DE CALIMA EL DARIEN VALLE | 12 | $ 3.068.941.547 |
 | INSTITUTO TECNICO NACIONAL DE COMERCIO SIMON RODRIGUEZ | 3 | $ 2.988.923.153 |
-
-## Procesos nuevos (76 relacionados de 1300 publicados)
-
-| Fecha de publicacion | Entidad | Objeto | Precio base | Modalidad | Relacion |
-|---|---|---|---:|---|---|
-| 2026-12-04 | MINISTERIO DE EDUCACION NACIONAL (MEN) | AUNAR ESFUERZOS TÉCNICOS, ADMINISTRATIVOS Y FINANCIEROS PARA DESARROLLAR ACTIVIDADES ENCAMINADAS AL MEJORAMIEN | $ 15.245.714.286 | Contratación régimen especial | Alta |
-| 2026-12-03 | SANTIAGO DE CALI DISTRITO ESPECIAL - UNIDAD ADMINISTRATIVA ESPECIAL DE SERVICIOS PUBLICOS | REALIZAR EL CARGUE, TRANSPORTE Y DISPOSICIÓN FINAL DE RESIDUOS DE CONSTRUCCIÓN Y DEMOLICIÓN -RCD EN EL DISTRIT | $ 11.999.960.000 | Contratación directa | Alta |
-| 2026-12-04 | EMPRESA DE ACUEDUCTO Y ALCANTARILLADO DE PEREIRA S.A.S. E.S.P. | CONSTRUCCIÓN DE OBRAS DE EMERGENCIA Y OBRAS DE MITIGACIÓN DE RIESGOS CON OCASIÓN DEL SISMO DE GRAN MAGNITUD Y  | $ 3.102.588.822 | No Definido | Alta |
-| 2026-12-02 | SANTIAGO DE CALI DISTRITO ESPECIAL - SECRETARIA DE DESARROLLO TERRITORIAL Y PARTICIPACION CIUDADANA | PRESTAR SERVICIOS DE APOYO LOGÍSTICO PARA EL FORTALECIMIENTO DE LA CAPACIDAD DE RESPUESTA DEL DISTRITO ESPECIA | $ 2.200.000.000 | Contratación directa | Alta |
-| 2026-12-03 | SANTIAGO DE CALI DISTRITO ESPECIAL - SECRETARÍA DE GESTIÓN DEL RIESGO DE EMERGENCIAS Y DESASTRE | AUNAR ESFUERZOS TÉCNICOS, ADMINISTRATIVOS Y FINANCIEROS PARA DESARROLLAR EL PROGRAMA CALI PREPARADA, MEDIANTE  | $ 1.101.000.000 | Contratación directa | Alta |
-| 2026-12-03 | FISCALÍA GENERAL DE LA NACIÓN REGIONAL EJE CAFETERO | Realizar las obras de reparación, reconstrucción y adecuación de áreas afectadas por el sismos del 10 de agost | $ 991.122.461 | Contratación directa | Alta |
-| 2026-12-03 | MUNICIPIO DE PRADERA | ADQUISICIÓN DE PREDIO PARA LA IMPLEMENTACIÓN DEL PUNTO LIMPIO MUNICIPAL DE RESIDUOS DE CONSTRUCCIÓN Y DEMOLICI | $ 741.798.830 | Contratación directa | Media |
-| 2026-12-02 | GOBVALLE - HACIENDA | Contratar la prestación de los servicios para el diseño , ejecución y difusión de interés público de la ordena | $ 490.294.280 | Contratación directa | Alta |
-| 2026-12-03 | ESE CENTRO | PRESTAR APOYO EN EL PROCESO DE GESTIÓN DEL RIESGO EN SALUD SUBACTIVIDAD RIAS PROMOCIÓN Y MANTENIMIENTO DE LA S | $ 405.000.000 | Contratación régimen especial | Media |
-| 2026-12-03 | FISCALÍA GENERAL DE LA NACIÓN REGIONAL EJE CAFETERO | Realizar las obras de reparación, reconstrucción y adecuación de áreas afectadas por el sismos del 10 de agost | $ 259.746.055 | Contratación directa | Alta |
-| 2026-12-03 | FISCALÍA GENERAL DE LA NACIÓN REGIONAL EJE CAFETERO | Realizar las obras de reparación, reconstrucción y adecuación de áreas afectadas por el sismos del 10 de agost | $ 245.773.475 | Contratación directa | Alta |
-| 2026-12-04 | DIRECCIÓN TERRITORIAL DE SALUD DE CALDAS | EJECUTAR LAS OBRAS DE DEMOLICIÓN Y REMOCIÓN DE MATERIALES SOBRANTES DEL ÁREA PRIVADA DE LA DIRECCIÓN TERRITORI | $ 111.307.652 | Contratación directa | Alta |
-| 2026-12-03 | Sena - Centro Agropecuario de Buga | Contratar el servicio de mantenimiento y limpieza de los sistemas de saneamiento básico e infraestructura hidr | $ 88.635.876 | Mínima cuantía | Media |
-| 2026-12-03 | ALCALDIA DISTRITAL DE BUENAVENTURA-VALLE | FORTALECIMIENTO DE LA GESTIÓN DEL RIESGO DE DESASTRES EN EL ÁMBITO EDUCATIVO, MEDIANTE EL DESARROLLO DE PROCES | $ 86.500.000 | Contratación directa | Media |
-| 2026-12-02 | Departamento Administrativo de Arte y Cultura - Alcaldía de Tuluá | ADQUISICIÓN DE MOBILIARIO, EQUIPOS AUDIOVISUALES, DE SONIDO Y ENSERES PARA EL FORTALECIMIENTO Y DESARROLLO DE  | $ 71.041.766 | Mínima cuantía | Media |
-| 2026-12-03 | MUNICIPIO DE DAGUA | ADECUACIÓN Y MANTENIMIENTO ESTRUCTURAL DEL JARDÍN INFANTIL UBICADO EN PROVIVIENDA, PARA GARANTIZAR CONDICIONES | $ 48.742.192 | Mínima cuantía | Media |
-| 2026-12-02 | INSTITUCION EDUCATIVA TECNICA CAMACHO ANGARITA | ADQUISICIÓN POR COMPRA DE BIENES DE CONSUMO, PARA FORTALECER Y CONSOLIDAR LOS CENTROS DE INTERÉS EN EL MARCO D | $ 35.535.170 | Mínima cuantía | Alta |
-| 2026-12-03 | ALCALDIA DE CAICEDONIA | Suministro de materiales de construcción para las instituciones educativas oficiales del municipio que fueron  | $ 30.000.000 | Contratación directa | Alta |
-| 2026-12-02 | INSTITUCION EDUCATIVA JULIO CAICEDO Y TELLEZ | Servicio de mano de obra y suministro de materiales y elementos para la adecuación de las instalaciones eléctr | $ 22.550.000 | Contratación régimen especial | Alta |
-| 2026-12-04 | INSTITUCION EDUCATIVA DE ROZO | MANO DE OBRA A TODO COSTO PARA REPARACION DE VIGAS EN COLUMNAS AFECTADAS POR EL TERREMOTO DEL 10 DE AGOSTO EN  | $ 19.700.571 | No Definido | Alta |
-| 2026-12-04 | INSTITUCION EDUCATIVA TECNICO INDUSTRIAL ANTONIO JOSE CAMACHO | PRESTACION DE SERVICIO, MANO DE OBRA A  TODO COSTO PARA ADECUACION DE  CUBIERTAS Y ZONAS AFECTADAS DE LA  SEDE | $ 11.150.047 | No Definido | Media |
-| 2026-12-04 | UAEPA2 | PRESTAR SERVICIOS DE APOYO GESTION TECNICA EN EL AREA DE ALBERGUE Y CLINICA ACOMPANANDO LOS PROCESOS DE ADOPCI | $ 10.653.000 | Contratación directa | Media |
-| 2026-12-03 | EMPRESA DE OBRAS SANITARIAS DE CALDAS S.A E.S.P. | PRESTACION DE SERVICIOS DE BIENESTAR LABORAL PARA ACOMPAÑAR LA RECUPERACION EMOCIONAL DE SERVIDORES DE EMPOCAL | $ 10.000.000 | Contratación régimen especial | Alta |
-| 2026-12-03 | VALLECAUCANA DE AGUAS S.A. E.S.P | PRESTACION DE SERVICIOS PROFESIONALES PARA APOYAR Y FORTALECER EL MANEJO EMPRESARIAL DE LOS SERVICIOS DE ACUED | $ 8.470.000 | Contratación directa | Media |
-| 2026-12-04 | UAEPA2 | Prestar servicios de apoyo gestión asistencial en el área de albergue y clinica acompañando los procesos de ad | $ 8.376.000 | No Definido | Media |
-| 2026-12-02 | SANTIAGO DE CALI DISTRITO ESPECIAL - SECRETARIA DE PAZ Y CULTURA CIUDADANA | Prestar los servicios profesionales a la Secretaría de Paz y Cultura Ciudadana, en cumplimiento del Plan de Ac | $ 7.894.000 | Contratación directa | Alta |
-| 2026-12-02 | INSTITUCION EDUCATIVA MARCO FIDEL SUAREZ | CONTRATAR EL SUMINISTRO DE INSUMOS Y FERRETERIA CON DESTINO A LAS REPARACIONES DE LA INSTITUCION EDUCATIVA ESC | $ 7.792.845 | Contratación régimen especial | Alta |
-| 2026-12-02 | SANTIAGO DE CALI DISTRITO ESPECIAL - SECRETARIA DE PAZ Y CULTURA CIUDADANA | Prestar los servicios de apoyo a la gestión a la Secretaría de Paz y Cultura Ciudadana, een cumplimiento del P | $ 7.102.000 | Contratación directa | Alta |
-| 2026-12-03 | INSTITUCION EDUCATIVA JOSE HOLGUIN GARCES | Adquisición de materiales para la reparación de la infraestructura afectada por el terremoto en la Institución | $ 6.223.552 | Contratación régimen especial | Alta |
-| 2026-12-03 | ALCALDIA MUNICIPAL DE RESTREPO VALLE DEL CAUCA | Contratar el servicio de poda inicial de un árbol Ficus Benjamina ubicado en la vereda Río Grande, del municip | $ 6.000.000 | Mínima cuantía | Media |
-| 2026-12-03 | ALCALDIA MUNICIPAL DE RESTREPO VALLE DEL CAUCA | Contratar el servicio de poda de un árbol Ficus Benjamina ubicado en la vereda Río Grande, del municipio de Re | $ 6.000.000 | Mínima cuantía | Media |
-| 2026-12-03 | ALCALDIA MUNICIPAL DE LA VICTORIA VALLE | PRESTACIÓN DE SERVICIOS PARA LA EJECUCIÓN DEL PROYECTO DE CAPACITACIÓN COMUNITARIA EN PREVENCIÓN DE SISMOS Y A | $ 6.000.000 | Contratación directa | Alta |
-| 2026-12-02 | SANTIAGO DE CALI DISTRITO ESPECIAL - SECRETARIA DE PAZ Y CULTURA CIUDADANA | Prestar los servicios de apoyo a la gestión a la Secretaría de Paz y Cultura Ciudadana, en cumplimiento del Pl | $ 5.584.000 | Contratación directa | Alta |
-| 2026-12-03 | MUNICIPIO DE SEVILLA | PRESTAR SERVICIOS PROFESIONALES PARA REALIZAR LA EVALUACIÓN DE EDIFICACIONES E INFRAESTRUCTURA AFECTADA POR EL | $ 5.000.000 | Contratación directa | Alta |
-| 2026-12-03 | ALCALDÍA MUNICIPAL DE CANDELARIA VALLE | PRESTACION DE SERVICIOS DE APOYO EN EL MARCO DEL PROYECTO  APOYO A LOS PROCESOS ORGANIZATIVOS DE LAS COMUNIDAD | $ 4.650.000 | Contratación directa | Media |
-| 2026-12-03 | ASOCIACIÓN MULTICAMPUS LADERA | Prestación de servicios profesionales de asesoría como abogado, para el fortalecimiento institucional, la miti | $ 4.000.000 | Contratación régimen especial | Media |
-| 2026-12-03 | ALCALDÍA MUNICIPAL DE CANDELARIA VALLE | PRESTACION DE SERVICIOS DE APOYO COMO TECNICO EN SISTEMAS AGROPECUARIOS PARA EL FORTALECIMIENTO DE ESTRATEGIAS | $ 3.900.000 | Contratación directa | Media |
-| 2026-12-02 | ALCALDÍA MUNICIPAL DE CANDELARIA VALLE | PRESTACION DE SERVICIOS DE APOYO PARA EL FORTALECIMIENTO DE ESTRATEGIAS PARA EL CONOCIMIENTO, LA REDUCCION DEL | $ 3.900.000 | Contratación directa | Media |
-| 2026-12-03 | ALCALDÍA MUNICIPAL DE CANDELARIA VALLE | PRESTACION DE SERVICIOS DE APOYO PARA EL FORTALECIMIENTO DE ESTRATEGIAS PARA EL CONOCIMIENTO, LA REDUCCION DEL | $ 3.900.000 | Contratación directa | Media |
-| 2026-12-04 | INSTITUTO DE FINANCIAMIENTO PROMOCIÓN Y DESARROLLO DE MANIZALES - INFI-MANIZALES | PRESTAR SERVICIOS DE APOYO A LA GESTIÓN A INFIMANIZALES COMO ASESOR TÉCNICO DEL EQUIPO DE APOYO DEL PLAN DE RE | $ 3.780.000 | No Definido | Alta |
-
-## Modificaciones sobre registros ya conocidos
-
-| Fuente | Identificador | Campo | Antes | Ahora |
-|---|---|---|---|---|
-| procesos | CO1.REQ.11456553 | estado_del_procedimiento | Publicado | Seleccionado |
-| procesos | CO1.REQ.11460971 | estado_del_procedimiento | Borrador | Seleccionado |
-| procesos | CO1.REQ.11460971 | fase |  | Presentación de oferta |
-| procesos | CO1.REQ.11460971 | estado_resumen | No Definido | Presentación de oferta |
-| procesos | CO1.REQ.11385482 | estado_del_procedimiento | Abierto | Seleccionado |
-| procesos | CO1.REQ.11385482 | valor_total_adjudicacion | 0 | 120000000 |
-| procesos | CO1.REQ.11385482 | adjudicado | No | Si |
-| procesos | CO1.REQ.11385482 | fecha_adjudicacion |  | 2026-12-03T23:32:30.318 |
-| procesos | CO1.REQ.11423422 | estado_del_procedimiento | Abierto | Seleccionado |
-| procesos | CO1.REQ.11423422 | valor_total_adjudicacion | 0 | 167183396 |
-| procesos | CO1.REQ.11423422 | adjudicado | No | Si |
-| procesos | CO1.REQ.11423422 | nombre_del_proveedor | No Definido | RILEZA SAS |
-| procesos | CO1.REQ.11423422 | fecha_adjudicacion |  | 2026-12-02T13:57:05.177 |
-| procesos | CO1.REQ.11423422 | estado_resumen | Presentación de oferta | Adjudicado |
-| procesos | CO1.REQ.11398091 | estado_del_procedimiento | Abierto | Seleccionado |
-| procesos | CO1.REQ.11398091 | valor_total_adjudicacion | 0 | 114954238 |
-| procesos | CO1.REQ.11398091 | adjudicado | No | Si |
-| procesos | CO1.REQ.11398091 | nombre_del_proveedor | No Definido | VISION BTL SAS |
-| procesos | CO1.REQ.11398091 | fecha_adjudicacion |  | 2026-12-02T16:11:55.260 |
-| procesos | CO1.REQ.11398091 | estado_resumen | Presentación de oferta | Adjudicado |
-| procesos | CO1.REQ.11278672 | estado_del_procedimiento | Publicado | Evaluación |
-| procesos | CO1.REQ.11421296 | estado_del_procedimiento | Abierto | Seleccionado |
-| procesos | CO1.REQ.11421296 | valor_total_adjudicacion | 0 | 14500000 |
-| procesos | CO1.REQ.11421296 | adjudicado | No | Si |
-| procesos | CO1.REQ.11421296 | nombre_del_proveedor | No Definido | GRUPOTNK |
-| procesos | CO1.REQ.11421296 | fecha_adjudicacion |  | 2026-12-03T11:16:03.140 |
-| procesos | CO1.REQ.11421296 | estado_resumen | Presentación de oferta | Adjudicado |
-| procesos | CO1.REQ.11414866 | estado_del_procedimiento | Publicado | Evaluación |
-| procesos | CO1.REQ.11416951 | estado_del_procedimiento | Abierto | Seleccionado |
-| procesos | CO1.REQ.11416951 | valor_total_adjudicacion | 0 | 175000000 |
-| procesos | CO1.REQ.11416951 | adjudicado | No | Si |
-| procesos | CO1.REQ.11416951 | fecha_adjudicacion |  | 2026-12-04T10:39:48.668 |
-| procesos | CO1.REQ.11377680 | estado_del_procedimiento | Publicado | Evaluación |
-| procesos | CO1.REQ.11452904 | estado_del_procedimiento | Aprobado | Seleccionado |
-| procesos | CO1.REQ.11366851 | estado_del_procedimiento | Evaluación | Abierto |
-| procesos | CO1.REQ.11455320 | estado_del_procedimiento | Publicado | Seleccionado |
-| procesos | CO1.REQ.11453347 | estado_del_procedimiento | Aprobado | Seleccionado |
-| procesos | CO1.REQ.11450662 | estado_del_procedimiento | Publicado | Abierto |
-| procesos | CO1.REQ.11460457 | estado_del_procedimiento | Borrador | Publicado |
-| procesos | CO1.REQ.11421322 | nombre_del_proveedor | No Definido | CONSTRUCTORA OIKOGENIA S.A.S |
-| procesos | CO1.REQ.11421322 | estado_resumen | Presentación de oferta | Adjudicado |
-| procesos | CO1.REQ.11450606 | estado_del_procedimiento | Publicado | Abierto |
-| procesos | CO1.REQ.11425335 | estado_del_procedimiento | Evaluación | Seleccionado |
-| procesos | CO1.REQ.11425335 | valor_total_adjudicacion | 0 | 1099998523 |
-| procesos | CO1.REQ.11425335 | adjudicado | No | Si |
-| procesos | CO1.REQ.11425335 | fecha_adjudicacion |  | 2026-12-03T19:10:09.704 |
-| procesos | CO1.REQ.11358476 | estado_del_procedimiento | Abierto | Seleccionado |
-| procesos | CO1.REQ.11358476 | valor_total_adjudicacion | 0 | 2200000000 |
-| procesos | CO1.REQ.11358476 | adjudicado | No | Si |
-| procesos | CO1.REQ.11358476 | fecha_adjudicacion |  | 2026-12-04T10:50:48.420 |
-| procesos | CO1.REQ.11458470 | estado_del_procedimiento | Borrador | Seleccionado |
-| procesos | CO1.REQ.11457433 | estado_del_procedimiento | Borrador | Evaluación |
-| procesos | CO1.REQ.11457433 | fase |  | Presentación de oferta |
-| procesos | CO1.REQ.11457433 | estado_resumen | No Definido | Presentación de oferta |
-| procesos | CO1.REQ.11451236 | estado_del_procedimiento | En aprobación | Seleccionado |
-| procesos | CO1.REQ.11421801 | estado_del_procedimiento | Abierto | Seleccionado |
-| procesos | CO1.REQ.11421801 | valor_total_adjudicacion | 0 | 843500000 |
-| procesos | CO1.REQ.11421801 | adjudicado | No | Si |
-| procesos | CO1.REQ.11421801 | nombre_del_proveedor | No Definido | CRP |
-| procesos | CO1.REQ.11421801 | fecha_adjudicacion |  | 2026-12-03T12:17:41.177 |
 
 ## Alertas
 
