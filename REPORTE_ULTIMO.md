@@ -1,6 +1,6 @@
 # Reporte de contratacion - urgencia manifiesta sismo 10 ago 2026
 
-**Corte:** 2026-12-10 04:23  |  **Ventana:** 2026-08-10 en adelante
+**Corte:** 2026-12-11 02:06  |  **Ventana:** 2026-08-10 en adelante
 
 ## Resumen · Cali, Valle del Cauca y UNGRD
 
@@ -11,7 +11,7 @@
 | Procesos relacionados (alta + media) | 2160 |
 | Contratos nuevos en esta ejecucion | 0 |
 | Procesos nuevos en esta ejecucion | 0 |
-| Modificaciones detectadas | 0 |
+| Modificaciones detectadas | 32 |
 | Registros revisados en total | 96840 |
 
 ### Desglose por nivel de gobierno
@@ -106,6 +106,43 @@ _Se revisaron 369 registros de contratacion de estas dos entidades en la ventana
 | FONDO ROTATORIO** | 1 | $ 3.228.571.429 |
 | MUNICIPIO DE CALIMA EL DARIEN VALLE | 12 | $ 3.068.941.547 |
 | INSTITUTO TECNICO NACIONAL DE COMERCIO SIMON RODRIGUEZ | 3 | $ 2.988.923.153 |
+
+## Modificaciones sobre registros ya conocidos
+
+| Fuente | Identificador | Campo | Antes | Ahora |
+|---|---|---|---|---|
+| contratos | CO1.PCCNTR.10251951 | valor_pendiente_de_pago | 0 | 3947000 |
+| contratos | CO1.PCCNTR.9834586 | valor_pagado | 10737087 | 14316116 |
+| contratos | CO1.PCCNTR.9834586 | valor_pendiente_de_pago | 3579029 | 0 |
+| contratos | CO1.PCCNTR.9839175 | valor_pagado | 9636000 | 12848000 |
+| contratos | CO1.PCCNTR.9839175 | valor_pendiente_de_pago | 3212000 | 0 |
+| contratos | CO1.PCCNTR.10034519 | valor_pagado | 0 | 4685333 |
+| contratos | CO1.PCCNTR.10034519 | valor_facturado | 2175333 | 4685333 |
+| contratos | CO1.PCCNTR.10034519 | valor_pendiente_de_pago | 7195333 | 2510000 |
+| contratos | CO1.PCCNTR.9839169 | valor_pagado | 4820000 | 9640000 |
+| contratos | CO1.PCCNTR.9839169 | valor_pendiente_de_pago | 4820000 | 0 |
+| contratos | CO1.PCCNTR.9845817 | valor_pagado | 6300000 | 8400000 |
+| contratos | CO1.PCCNTR.9845817 | valor_pendiente_de_pago | 2100000 | 0 |
+| contratos | CO1.PCCNTR.9845281 | valor_pagado | 7158058 | 10737087 |
+| contratos | CO1.PCCNTR.9845281 | valor_pendiente_de_pago | 8947573 | 5368544 |
+| contratos | CO1.PCCNTR.9929914 | valor_pagado | 3579029 | 10737087 |
+| contratos | CO1.PCCNTR.9929914 | valor_pendiente_de_pago | 7158058 | 0 |
+| contratos | CO1.PCCNTR.9824091 | valor_pagado | 11850000 | 15800000 |
+| contratos | CO1.PCCNTR.9824091 | valor_pendiente_de_pago | 3950000 | 0 |
+| contratos | CO1.PCCNTR.9836101 | valor_pagado | 3212000 | 9636000 |
+| contratos | CO1.PCCNTR.9836101 | valor_pendiente_de_pago | 11242000 | 4818000 |
+| contratos | CO1.PCCNTR.9835482 | valor_pagado | 4820000 | 7230000 |
+| contratos | CO1.PCCNTR.9835482 | valor_pendiente_de_pago | 6025000 | 3615000 |
+| contratos | CO1.PCCNTR.9929731 | valor_pagado | 3212000 | 9636000 |
+| contratos | CO1.PCCNTR.9929731 | valor_pendiente_de_pago | 6424000 | 0 |
+| contratos | CO1.PCCNTR.10155066 | valor_pagado | 0 | 3700000 |
+| contratos | CO1.PCCNTR.10155066 | valor_pendiente_de_pago | 7400000 | 3700000 |
+| contratos | CO1.PCCNTR.9835479 | valor_pagado | 6424000 | 12848000 |
+| contratos | CO1.PCCNTR.9835479 | valor_pendiente_de_pago | 6424000 | 0 |
+| contratos | CO1.PCCNTR.9972442 | valor_pagado | 0 | 8947573 |
+| contratos | CO1.PCCNTR.9972442 | valor_pendiente_de_pago | 12526602 | 3579029 |
+| contratos | CO1.PCCNTR.9845523 | valor_pagado | 9700000 | 14550000 |
+| contratos | CO1.PCCNTR.9845523 | valor_pendiente_de_pago | 9700000 | 4850000 |
 
 ## Alertas
 
