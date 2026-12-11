@@ -1,6 +1,6 @@
 # Reporte de contratacion - urgencia manifiesta sismo 10 ago 2026
 
-**Corte:** 2026-12-11 02:06  |  **Ventana:** 2026-08-10 en adelante
+**Corte:** 2026-12-11 05:52  |  **Ventana:** 2026-08-10 en adelante
 
 ## Resumen · Cali, Valle del Cauca y UNGRD
 
@@ -11,7 +11,7 @@
 | Procesos relacionados (alta + media) | 2160 |
 | Contratos nuevos en esta ejecucion | 0 |
 | Procesos nuevos en esta ejecucion | 0 |
-| Modificaciones detectadas | 32 |
+| Modificaciones detectadas | 6 |
 | Registros revisados en total | 96840 |
 
 ### Desglose por nivel de gobierno
@@ -44,7 +44,7 @@ Nada de lo anterior cuenta en los indicadores de Cali y el Valle.
 
 ## SECOP I
 
-- **Relacionados con el sismo: 329** (186 que suman en los indicadores, por $ 24.975.909.729).
+- **Relacionados con el sismo: 334** (190 que suman en los indicadores, por $ 25.688.522.294).
 
 | Fecha | Entidad | Objeto | Valor | Modalidad / causal | Relacion |
 |---|---|---|---:|---|---|
@@ -63,12 +63,13 @@ Nada de lo anterior cuenta en los indicadores de Cali y el Valle.
 | 2026-10-23 | CAUCA - ALCALDÍA MUNICIPIO DE TORIBÍO | COMPRAVENTA DE MATERIALES DE CONSTRUCCION PARA LA ATENCION PRIORITARIA PARA LAS FAMILIAS AFECTADAS POR LOS EVE | $ 439.339.694 | Subasta · No Definido | Alta |
 | 2026-11-18 | CHOCÓ - ALCALDÍA MUNICIPIO DE EL CARMEN DE ATRATO | SUMINISTRO DE MATERIALES PARA LA RECONSTRUCCIoN DE VIVIENDAS DE LAS FAMILIAS DAMNIFICADAS POR EL TERREMOTO DEL | $ 421.733.800 | Subasta · No Definido | Alta |
 | 2026-09-05 | TOLIMA - ALCALDÍA MUNICIPIO DE ROVIRA | CONTRATAR LA EJECUCIoN DE LAS OBRAS DE RECONSTRUCCIoN; REHABILITACIoN; REPARACIoN; ADECUACIoN Y MEJORAMIENTO D | $ 418.528.491 | Contratación Directa (Ley 1150 de 2007) · Urgencia Manifiesta (Literal A) | Alta |
+| 2026-11-03 | VALLE DEL CAUCA - EMPRESA DE SERVICIOS PUBLICOS DE ROLDANILLO S.A E.S.P. - ROLDANILLO | EJECUTAR LAS OBRAS NECESARIAS PARA LA OPTIMIZACIoN; REHABILITACIoN Y MEJORAMIENTO DE LAS REDES DE ALCANTARILLA | $ 406.000.000 | Contratación Directa (Ley 1150 de 2007) · Prestación de Servicios Profesionales y de Apoyo a la Gestión (Literal H) | Media |
 | 2026-08-18 | RISARALDA - ALCALDÍA MUNICIPIO DE PUEBLO RICO | SUMINISTRO DE ELEMENTOS DE FERRETERiA DESTINADOS A LA ATENCIoN DE LA EMERGENCIA; REHABILITACIoN Y RECONSTRUCCI | $ 400.000.000 | Contratación Directa (Ley 1150 de 2007) · Urgencia Manifiesta (Literal A) | Alta |
 | 2026-09-09 | VALLE DEL CAUCA - ALCALDÍA MUNICIPIO DE EL CAIRO | SUMINISTRO DE MATERIALES DE CONSTRUCCIoN DESTINADOS A LA EJECUCIoN DE LOS MEJORAMIENTOS Y ADECUACIONES DE LAS  | $ 380.000.000 | Contratación Directa (Ley 1150 de 2007) · Urgencia Manifiesta (Literal A) | Alta |
 | 2026-11-25 | TOLIMA - ALCALDÍA MUNICIPIO DE VILLAHERMOSA | AUNAR ESFUERZOS TECNICOS Y ECONOMICOS ENTRE EL MUNICIPIO DE VILLAHERMOSA TOLIMA Y LA EMPRESA AGUAS DE VILLAHER | $ 368.348.307 | Contratación Directa (Ley 1150 de 2007) · Contratos Interadministrativos (Literal C) | Alta |
 | 2026-11-26 | VALLE DEL CAUCA - ALCALDÍA MUNICIPIO DE TRUJILLO | CONSTRUCCIoN DE ESTRUCTURA HIDRaULICA DE DRENAJE SUPERFICIAL TIPO BATEA SOBRE LA ViA TERCIARIA QUE CONDUCE DEL | $ 348.471.818 | Selección Abreviada de Menor Cuantía (Ley 1150 de 2007) · La contratación de menor cuantía (Literal B) | Media |
 | 2026-08-28 | RISARALDA - ALCALDÍA MUNICIPIO DE MISTRATÓ | SUMINISTRO DE MATERIALES DE CONSTRUCCIoN PARA LA ATENCIoN DE LA EMERGENCIA Y APOYO A LAS FAMILIAS DAMNIFICADAS | $ 345.274.867 | Contratación Directa (Ley 1150 de 2007) · Urgencia Manifiesta (Literal A) | Alta |
-| 2026-11-04 | CALDAS - ALCALDÍA MUNICIPIO DE ARANZAZU | ADQUISICIoN Y SUMINISTRO DE MATERIALES DE CONSTRUCCIoN PARA LA EJECUCIoN DE ACTIVIDADES DE REPARACIoN; REHABIL | $ 302.068.200 | Subasta · No Definido | Alta |
+| 2026-11-28 | CALDAS - ALCALDÍA MUNICIPIO DE ARANZAZU | ADQUISICIoN Y SUMINISTRO DE MATERIALES DE CONSTRUCCIoN PARA LA EJECUCIoN DE ACTIVIDADES DE REPARACIoN; REHABIL | $ 302.068.200 | Subasta · No Definido | Alta |
 | 2026-10-15 | RISARALDA - ALCALDÍA MUNICIPIO DE QUINCHIA | SUMINISTRAR AL MUNICIPIO DE QUINCHiA; MATERIALES DE CONSTRUCCIoN EN EL MARCO DE LA ATENCIoN A LOS DAMNIFICADOS | $ 290.000.000 | Contratación Directa (Ley 1150 de 2007) · Urgencia Manifiesta (Literal A) | Alta |
 | 2026-10-09 | ANTIOQUIA - ALCALDÍA MUNICIPIO DE VIGÍA DEL FUERTE | SUMINISTRO DE MATERIALES DE CONSTRUCCIoN DESTINADOS AL APOYO Y ATENCIoN DE LAS VIVIENDAS QUE PRESENTARON PeRDI | $ 289.095.625 | Contratación Directa (Ley 1150 de 2007) · Urgencia Manifiesta (Literal A) | Alta |
 | 2026-10-09 | VALLE DEL CAUCA - ALCALDÍA MUNICIPIO DE ARGELIA | SUMINISTRO DE MATERIALES DE CONSTRUCCIoN PARA APOYAR EL MEJORAMIENTO DE LAS VIVIENDAS URBANAS Y RURALES DEL MU | $ 270.600.000 | Contratación Directa (Ley 1150 de 2007) · Urgencia Manifiesta (Literal A) | Alta |
@@ -77,9 +78,8 @@ Nada de lo anterior cuenta en los indicadores de Cali y el Valle.
 | 2026-08-11 | CHOCÓ - ALCALDÍA MUNICIPIO DE UNION PANAMERICANA | SUMINISTRO DE MERCADOS; KITS DE ASEO; COLCHONES; COLCHONETAS; ZINC Y OTROS MATERIALES Y ELEMENTOS; NECESARIOS  | $ 261.697.250 | Contratación Directa (Ley 1150 de 2007) · Urgencia Manifiesta (Literal A) | Alta |
 | 2026-08-20 | TOLIMA - ALCALDÍA MUNICIPIO DE ROVIRA | CONTRATAR EL SUMINISTRO A MONTO AGOTABLE DE MATERIALES DE CONSTRUCCIoN PARA LA REHABILITACIoN; REPARACIoN Y RE | $ 250.000.000 | Contratación Directa (Ley 1150 de 2007) · Urgencia Manifiesta (Literal A) | Alta |
 | 2026-11-19 | RISARALDA - CÁMARA DE COMERCIO DE PEREIRA | AUNAR ESFUERZOS TeCNICOS; ADMINISTRATIVOS; LOGiSTICOS Y FINANCIEROS ENTRE LA CaMARA DE COMERCIO DE PEREIRA Y L | $ 240.000.000 | Régimen Especial · No Definido | Alta |
-| 2026-11-05 | VALLE DEL CAUCA - ALCALDÍA MUNICIPIO DE ARGELIA | ADQUISICIoN; A TiTULO DE COMPRAVENTA; DEL BIEN INMUEBLE UBICADO EN LA CALLE 2 # 8  58; aREA URBANA DEL MUNICIP | $ 227.000.000 | Contratación Directa (Ley 1150 de 2007) · Urgencia Manifiesta (Literal A) | Alta |
 
-_No se listan 255 registros de SECOP I con urgencia manifiesta por otras causas o por calamidades anteriores al sismo. Quedan en `datos/secop1.csv`._
+_No se listan 268 registros de SECOP I con urgencia manifiesta por otras causas o por calamidades anteriores al sismo. Quedan en `datos/secop1.csv`._
 
 ## UNGRD y FNGRD · NIT 900.478.966-6 y 900.978.341
 
@@ -111,38 +111,12 @@ _Se revisaron 369 registros de contratacion de estas dos entidades en la ventana
 
 | Fuente | Identificador | Campo | Antes | Ahora |
 |---|---|---|---|---|
-| contratos | CO1.PCCNTR.10251951 | valor_pendiente_de_pago | 0 | 3947000 |
-| contratos | CO1.PCCNTR.9834586 | valor_pagado | 10737087 | 14316116 |
-| contratos | CO1.PCCNTR.9834586 | valor_pendiente_de_pago | 3579029 | 0 |
-| contratos | CO1.PCCNTR.9839175 | valor_pagado | 9636000 | 12848000 |
-| contratos | CO1.PCCNTR.9839175 | valor_pendiente_de_pago | 3212000 | 0 |
-| contratos | CO1.PCCNTR.10034519 | valor_pagado | 0 | 4685333 |
-| contratos | CO1.PCCNTR.10034519 | valor_facturado | 2175333 | 4685333 |
-| contratos | CO1.PCCNTR.10034519 | valor_pendiente_de_pago | 7195333 | 2510000 |
-| contratos | CO1.PCCNTR.9839169 | valor_pagado | 4820000 | 9640000 |
-| contratos | CO1.PCCNTR.9839169 | valor_pendiente_de_pago | 4820000 | 0 |
-| contratos | CO1.PCCNTR.9845817 | valor_pagado | 6300000 | 8400000 |
-| contratos | CO1.PCCNTR.9845817 | valor_pendiente_de_pago | 2100000 | 0 |
-| contratos | CO1.PCCNTR.9845281 | valor_pagado | 7158058 | 10737087 |
-| contratos | CO1.PCCNTR.9845281 | valor_pendiente_de_pago | 8947573 | 5368544 |
-| contratos | CO1.PCCNTR.9929914 | valor_pagado | 3579029 | 10737087 |
-| contratos | CO1.PCCNTR.9929914 | valor_pendiente_de_pago | 7158058 | 0 |
-| contratos | CO1.PCCNTR.9824091 | valor_pagado | 11850000 | 15800000 |
-| contratos | CO1.PCCNTR.9824091 | valor_pendiente_de_pago | 3950000 | 0 |
-| contratos | CO1.PCCNTR.9836101 | valor_pagado | 3212000 | 9636000 |
-| contratos | CO1.PCCNTR.9836101 | valor_pendiente_de_pago | 11242000 | 4818000 |
-| contratos | CO1.PCCNTR.9835482 | valor_pagado | 4820000 | 7230000 |
-| contratos | CO1.PCCNTR.9835482 | valor_pendiente_de_pago | 6025000 | 3615000 |
-| contratos | CO1.PCCNTR.9929731 | valor_pagado | 3212000 | 9636000 |
-| contratos | CO1.PCCNTR.9929731 | valor_pendiente_de_pago | 6424000 | 0 |
-| contratos | CO1.PCCNTR.10155066 | valor_pagado | 0 | 3700000 |
-| contratos | CO1.PCCNTR.10155066 | valor_pendiente_de_pago | 7400000 | 3700000 |
-| contratos | CO1.PCCNTR.9835479 | valor_pagado | 6424000 | 12848000 |
-| contratos | CO1.PCCNTR.9835479 | valor_pendiente_de_pago | 6424000 | 0 |
-| contratos | CO1.PCCNTR.9972442 | valor_pagado | 0 | 8947573 |
-| contratos | CO1.PCCNTR.9972442 | valor_pendiente_de_pago | 12526602 | 3579029 |
-| contratos | CO1.PCCNTR.9845523 | valor_pagado | 9700000 | 14550000 |
-| contratos | CO1.PCCNTR.9845523 | valor_pendiente_de_pago | 9700000 | 4850000 |
+| secop1 | 26-13-14832888-13771391 | valor_total_de_adiciones | 0 | 1581120 |
+| secop1 | 26-13-14832888-13771391 | valor_contrato_con_adiciones | 30076851 | 31657971 |
+| secop1 | 26-13-14830388-13767085 | valor_total_de_adiciones | 0 | 24500000 |
+| secop1 | 26-13-14830388-13767085 | valor_contrato_con_adiciones | 49000000 | 73500000 |
+| secop1 | 26-13-14830388-13767085 | fecha_fin_ejec_contrato | 2026-12-12T00:00:00.000 | 2027-01-01T00:00:00.000 |
+| secop1 | 26-13-14830388-13767085 | tiempo_adiciones_en_dias | 0 | 20 |
 
 ## Alertas
 

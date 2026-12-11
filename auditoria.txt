@@ -152,7 +152,7 @@ secop1     Otras     Hospital Local Jose Rufi890305496            0           0 
 secop1     Otras     Empresa de Servicio Publ900401903            0           0      0   OK
 secop1     Otras     Empresas Publicas Munici891900474            0           0      0   OK
 secop1     Otras     Instituto Municipal del 891900528            0           0      0   OK
-secop1     Otras     Instituto Distrital del 890399992           72          72     72   OK
+secop1     Otras     Instituto Distrital del 890399992           73          73     73   OK
 secop1     Otras     Personeria Municipal de 891900493            0          91     91   OK
 secop1     Otras     Personeria Municipal de 901159063            0           0      0   OK
 secop1     Otras     Personeria Municipal de 900085817            0           0      0   OK
