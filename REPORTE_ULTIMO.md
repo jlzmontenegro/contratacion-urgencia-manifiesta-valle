@@ -1,6 +1,6 @@
 # Reporte de contratacion - urgencia manifiesta sismo 10 ago 2026
 
-**Corte:** 2026-12-12 02:02  |  **Ventana:** 2026-08-10 en adelante
+**Corte:** 2026-12-12 05:58  |  **Ventana:** 2026-08-10 en adelante
 
 ## Resumen · Cali, Valle del Cauca y UNGRD
 
@@ -10,8 +10,8 @@
 | Valor de esos contratos | $ 238.107.620.145 |
 | Procesos relacionados (alta + media) | 2169 |
 | Contratos nuevos en esta ejecucion | 0 |
-| Procesos nuevos en esta ejecucion | 147 |
-| Modificaciones detectadas | 345 |
+| Procesos nuevos en esta ejecucion | 0 |
+| Modificaciones detectadas | 0 |
 | Registros revisados en total | 96987 |
 
 ### Desglose por nivel de gobierno
@@ -106,86 +106,6 @@ _Se revisaron 369 registros de contratacion de estas dos entidades en la ventana
 | FONDO ROTATORIO** | 1 | $ 3.228.571.429 |
 | MUNICIPIO DE CALIMA EL DARIEN VALLE | 12 | $ 3.068.941.547 |
 | INSTITUTO TECNICO NACIONAL DE COMERCIO SIMON RODRIGUEZ | 3 | $ 2.988.923.153 |
-
-## Procesos nuevos (10 relacionados de 147 publicados)
-
-| Fecha de publicacion | Entidad | Objeto | Precio base | Modalidad | Relacion |
-|---|---|---|---:|---|---|
-| 2026-12-08 | MUNICIPIO DE PRADERA | ADQUISION DE PREDIO EN EL MUNICIPIO DE PRADERA PARA REUBICACION EN CUMPLIMIENTO DE LA SENTENCIA No 76-001-33-3 | $ 3.150.000.000 | Contratación directa | Media |
-| 2026-12-07 | ALCALDIA MUNICIPAL DE YOTOCO | Aunar esfuerzos técnicos, administrativos y financieros para ejecutar la estrategia de atención psicosocial y  | $ 143.689.600 | Contratación régimen especial (con ofertas) | Alta |
-| 2026-12-07 | ALCALDIA MUNICIPAL DE YOTOCO | AUNAR ESFUERZOS TÉCNICOS, ADMINISTRATIVOS, OPERATIVOS Y FINANCIEROS CON UNA ENTIDAD SIN ÁNIMO DE LUCRO DE RECO | $ 126.289.000 | Contratación régimen especial (con ofertas) | Alta |
-| 2026-12-09 | MUNICIPIO DE DAGUA | PRESTACIÓN DE SERVICIOS DE CONSULTORÍA PARA LA ELABORACIÓN DE ESTUDIOS GEOTÉCNICOS Y LEVANTAMIENTO TOPOGRÁFICO | $ 47.400.000 | Mínima cuantía | Media |
-| 2026-12-09 | INSTITUCION EDUCATIVA MANUEL ANTONIO BONILLA | Intervención, reparación y adecuación parcial de la infraestructura educativa afectada por el evento sísmico d | $ 25.989.000 | Contratación régimen especial | Alta |
-| 2026-12-09 | SANTIAGO DE CALI DISTRITO ESPECIAL - SECRETARIA DE PAZ Y CULTURA CIUDADANA | Prestar los servicios profesionales a la Secretaría de Paz y Cultura Ciudadana, en cumplimiento del Plan de Ac | $ 8.494.500 | Contratación directa | Alta |
-| 2026-12-09 | ALCALDIA DISTRITAL DE BUENAVENTURA-VALLE | PRESTAR SUS SERVICIOS COMO PROFESIONAL ESPECIALIZADOS COMO ASESOR NIVEL 1 A LA OFICINA PARA LA PREVENCION Y AT | $ 6.312.355 | Contratación directa | Media |
-| 2026-12-09 | INSTITUTO DE FINANCIAMIENTO PROMOCIÓN Y DESARROLLO DE MANIZALES - INFI-MANIZALES | PRESTAR SERVICIOS DE APOYO A LA GESTIÓN A INFIMANIZALES COMO ASESOR TÉCNICO DEL EQUIPO DE APOYO DEL PLAN DE RE | $ 3.780.000 | Contratación directa | Alta |
-| 2026-12-09 | institucion educativa antonio  jose  de  sucre . | mantenimiento  de  sede  la pedrera ,  ejecucion  de proyecto de  primera  infacia ,  adecuacion  de cielo  ra | $ 2.281.087 | Contratación régimen especial | Alta |
-| 2026-12-09 | MUNICIPIO DE SEVILLA | PRESTACIÓN DE SERVICIOS DE APOYO A LA GESTIÓN DEL RIESGO DE DESASTRES EN EL MUNICIPIO DE SEVILLA, MEDIANTE EL  | $ 2.000.000 | Contratación directa | Media |
-
-## Modificaciones sobre registros ya conocidos
-
-| Fuente | Identificador | Campo | Antes | Ahora |
-|---|---|---|---|---|
-| contratos | CO1.PCCNTR.10249403 | valor_pendiente_de_pago | 0 | 3500000 |
-| contratos | CO1.PCCNTR.10249257 | valor_pendiente_de_pago | 0 | 2500000 |
-| contratos | CO1.PCCNTR.10234202 | valor_facturado | 0 | 3500000 |
-| contratos | CO1.PCCNTR.10017779 | valor_pendiente_de_pago | 59238000 | 88233510 |
-| contratos | CO1.PCCNTR.10240946 | valor_pendiente_de_pago | 0 | 7102000 |
-| contratos | CO1.PCCNTR.10248734 | valor_pendiente_de_pago | 0 | 7207500 |
-| contratos | CO1.PCCNTR.10246047 | valor_pendiente_de_pago | 0 | 4000000 |
-| contratos | CO1.PCCNTR.10249250 | valor_pendiente_de_pago | 0 | 7000000 |
-| contratos | CO1.PCCNTR.10236744 | valor_facturado | 0 | 3000000 |
-| contratos | CO1.PCCNTR.10077618 | valor_pagado | 0 | 3000000 |
-| contratos | CO1.PCCNTR.10077618 | valor_facturado | 0 | 3000000 |
-| contratos | CO1.PCCNTR.10077618 | valor_pendiente_de_pago | 3000000 | 0 |
-| contratos | CO1.PCCNTR.10013341 | valor_facturado | 2000000 | 4000000 |
-| contratos | CO1.PCCNTR.9972889 | valor_facturado | 2000000 | 4000000 |
-| contratos | CO1.PCCNTR.9806692 | valor_pagado | 5600000 | 8400000 |
-| contratos | CO1.PCCNTR.9806692 | valor_facturado | 8400000 | 11200000 |
-| contratos | CO1.PCCNTR.9806692 | valor_pendiente_de_pago | 8400000 | 5600000 |
-| contratos | CO1.PCCNTR.10090918 | valor_facturado | 12469532 | 46172379 |
-| contratos | CO1.PCCNTR.10154890 | valor_pendiente_de_pago | 7426300 | 3713150 |
-| contratos | CO1.PCCNTR.10017987 | valor_facturado | 1500000 | 3000000 |
-| contratos | CO1.PCCNTR.10143409 | valor_facturado | 0 | 3000000 |
-| contratos | CO1.PCCNTR.9898265 | valor_pagado | 5680880 | 8521320 |
-| contratos | CO1.PCCNTR.9898265 | valor_pendiente_de_pago | 5712968 | 2872528 |
-| contratos | CO1.PCCNTR.10209939 | valor_pendiente_de_pago | 416250723 | 423715720 |
-| contratos | CO1.PCCNTR.9889013 | valor_facturado | 4000000 | 6000000 |
-| contratos | CO1.PCCNTR.9909550 | valor_pagado | 0 | 3300000 |
-| contratos | CO1.PCCNTR.9909550 | valor_pendiente_de_pago | 13200000 | 9900000 |
-| contratos | CO1.PCCNTR.9841902 | valor_pagado | 10580410 | 15317907 |
-| contratos | CO1.PCCNTR.9841902 | valor_pendiente_de_pago | 6474579 | 1737082 |
-| contratos | CO1.PCCNTR.10013746 | valor_facturado | 1500000 | 3000000 |
-| contratos | CO1.PCCNTR.10246233 | valor_pendiente_de_pago | 0 | 6400000 |
-| contratos | CO1.PCCNTR.10212308 | valor_facturado | 0 | 5700000 |
-| contratos | CO1.PCCNTR.10025552 | valor_facturado | 1700000 | 3400000 |
-| contratos | CO1.PCCNTR.10015507 | valor_facturado | 0 | 4760000 |
-| contratos | CO1.PCCNTR.10172574 | valor_pagado | 0 | 2925000 |
-| contratos | CO1.PCCNTR.10172574 | valor_pendiente_de_pago | 5850000 | 2925000 |
-| contratos | CO1.PCCNTR.10215376 | valor_facturado | 0 | 2000000 |
-| contratos | CO1.PCCNTR.9959894 | valor_facturado | 2000000 | 4000000 |
-| contratos | CO1.PCCNTR.9801510 | valor_pagado | 15408000 | 19688000 |
-| contratos | CO1.PCCNTR.9801510 | valor_pendiente_de_pago | 6848000 | 2568000 |
-| contratos | CO1.PCCNTR.10011060 | valor_facturado | 2000000 | 4000000 |
-| contratos | CO1.PCCNTR.9909726 | valor_pagado | 2750000 | 5500000 |
-| contratos | CO1.PCCNTR.9909726 | valor_pendiente_de_pago | 8250000 | 5500000 |
-| contratos | CO1.PCCNTR.10013562 | valor_facturado | 1700000 | 3400000 |
-| contratos | CO1.PCCNTR.10175745 | valor_pagado | 0 | 4500000 |
-| contratos | CO1.PCCNTR.10175745 | valor_pendiente_de_pago | 9000000 | 4500000 |
-| contratos | CO1.PCCNTR.9903614 | valor_facturado | 7155000 | 10017000 |
-| contratos | CO1.PCCNTR.10155083 | valor_facturado | 0 | 3840000 |
-| contratos | CO1.PCCNTR.10018340 | valor_facturado | 2000000 | 4000000 |
-| contratos | CO1.PCCNTR.9831287 | valor_facturado | 935372113 | 1146988095 |
-| contratos | CO1.PCCNTR.9843632 | valor_pagado | 2424964 | 7274892 |
-| contratos | CO1.PCCNTR.9843632 | valor_pendiente_de_pago | 9699856 | 4849928 |
-| contratos | CO1.PCCNTR.9814010 | valor_pagado | 11245000 | 14455000 |
-| contratos | CO1.PCCNTR.9814010 | valor_facturado | 14455000 | 17665000 |
-| contratos | CO1.PCCNTR.9814010 | valor_pendiente_de_pago | 6420000 | 3210000 |
-| contratos | CO1.PCCNTR.9987271 | valor_facturado | 1998000 | 3996000 |
-| contratos | CO1.PCCNTR.10007126 | valor_facturado | 1500000 | 3000000 |
-| contratos | CO1.PCCNTR.9938185 | valor_facturado | 1648000 | 3296000 |
-| contratos | CO1.PCCNTR.9800801 | valor_pagado | 15408000 | 19688000 |
-| contratos | CO1.PCCNTR.9800801 | valor_facturado | 15408000 | 19688000 |
 
 ## Alertas
 
