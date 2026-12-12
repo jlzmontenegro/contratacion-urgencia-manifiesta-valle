@@ -1,4 +1,4 @@
-Ventana verificada: 2026-08-10T00:00:00 <= fecha < 2026-12-13T00:00:00
+Ventana verificada: 2026-08-10T00:00:00 <= fecha < 2026-12-14T00:00:00
 Entidades auditadas: 53  (2 centrales + 2 UNGRD/FNGRD + 12 descentralizadas de Cali + 18 de la Gobernacion + 19 otras del Valle)
 Comprobaciones: 53 entidades x 3 fuentes = 159, cada una por tres caminos independientes
 
@@ -57,11 +57,11 @@ contratos  Otras     IE Paulo VI - Palmira815004730            0           0    
 contratos  Otras     IE Ginebra La Salle891380108            0           0      0   OK
 contratos  Otras     IE Zaragoza - Cartago800034326            0           0      0   OK
 contratos  Otras     IE Camilo Torres - Dagua805015675            0           0      0   OK
-procesos   Alcaldia de Cali       890399011        12032       12203  12203   OK
-procesos   Gobernacion del Valle  890399029         4514        8866   8866   OK
+procesos   Alcaldia de Cali       890399011        12040       12212  12212   OK
+procesos   Gobernacion del Valle  890399029         4515        8869   8869   OK
 procesos   UNGRD / FNGRD          900478966            6           6      6   OK
 procesos   UNGRD / FNGRD          900978341          355         355    355   OK
-procesos   Desc.Cali EMCALI - Empresas Munici890399003          991         991    991   OK
+procesos   Desc.Cali EMCALI - Empresas Munici890399003          995         995    995   OK
 procesos   Desc.Cali Metro Cali S.A.805013171          225         225    225   OK
 procesos   Desc.Cali Red de Salud de Ladera E805027289          849         849    849   OK
 procesos   Desc.Cali Red de Salud del Norte E805027287          127         127    127   OK
@@ -73,25 +73,25 @@ procesos   Desc.Cali Personeria Distrital de 805003895          138         138 
 procesos   Desc.Cali Contraloria de Santiago 800217831           55          55     55   OK
 procesos   Desc.Cali IE Normal Superior Santi800243065           23          23     23   OK
 procesos   Desc.Cali Camara de Comercio de Ca890399001            0           0      0   OK
-procesos   Desc.Gob  INDERVALLE - Instituto d805012896         3203        3203   3203   OK
+procesos   Desc.Gob  INDERVALLE - Instituto d805012896         3204        3204   3204   OK
 procesos   Desc.Gob  INFIVALLE - Instituto Fi890308051           77          77     77   OK
 procesos   Desc.Gob  INCIVA       800086201          189         189    189   OK
-procesos   Desc.Gob  Universidad del Valle890399010          843         843    843   OK
+procesos   Desc.Gob  Universidad del Valle890399010          844         844    844   OK
 procesos   Desc.Gob  Instituto Departamental 890325989           61          61     61   OK
 procesos   Desc.Gob  Biblioteca Departamental890399039           23          23     23   OK
 procesos   Desc.Gob  Vallecaucana de Aguas S.900333452           97          97     97   OK
-procesos   Desc.Gob  ACUAVALLE - Acueductos y890399032           85          85     85   OK
+procesos   Desc.Gob  ACUAVALLE - Acueductos y890399032           86          86     86   OK
 procesos   Desc.Gob  Beneficencia del Valle d890399027           36          36     36   OK
 procesos   Desc.Gob  Industria de Licores del890399012           85          85     85   OK
 procesos   Desc.Gob  HUV - Hospital Universit890303461          200         200    200   OK
 procesos   Desc.Gob  Hospital Departamental P890304155           43          43     43   OK
 procesos   Desc.Gob  Hospital Departamental M890399047          369         369    369   OK
-procesos   Desc.Gob  Hospital Departamental T891901158           38          38     38   OK
+procesos   Desc.Gob  Hospital Departamental T891901158           40          40     40   OK
 procesos   Desc.Gob  Hospital Departamental S891900343           17          17     17   OK
 procesos   Desc.Gob  Hospital Departamental S891900441          151         151    151   OK
 procesos   Desc.Gob  Hospital Departamental C821003143          124         124    124   OK
 procesos   Desc.Gob  Contraloria Departamenta800090735            7           7      7   OK
-procesos   Otras     Hospital del Rosario de 891380070           34          34     34   OK
+procesos   Otras     Hospital del Rosario de 891380070           42          42     42   OK
 procesos   Otras     ESE Hospital San Jorge d890312380          167         167    167   OK
 procesos   Otras     Hospital Santa Lucia ESE891901296            9           9      9   OK
 procesos   Otras     Hospital Local Yotoco890309115            9           9      9   OK
@@ -100,11 +100,11 @@ procesos   Otras     Empresa de Servicio Publ900401903           37          37 
 procesos   Otras     Empresas Publicas Munici891900474            3           3      3   OK
 procesos   Otras     Instituto Municipal del 891900528            0           0      0   OK
 procesos   Otras     Instituto Distrital del 890399992            1           1      1   OK
-procesos   Otras     Personeria Municipal de 891900493          266         270    270   OK
+procesos   Otras     Personeria Municipal de 891900493          267         271    271   OK
 procesos   Otras     Personeria Municipal de 901159063            1           1      1   OK
 procesos   Otras     Personeria Municipal de 900085817            3           3      3   OK
-procesos   Otras     Personeria Municipal de 800100524          112         113    113   OK
-procesos   Otras     Concejo Municipal de Jam890399046         1011        1013   1013   OK
+procesos   Otras     Personeria Municipal de 800100524          113         114    114   OK
+procesos   Otras     Concejo Municipal de Jam890399046         1012        1014   1014   OK
 procesos   Otras     IE Alfonso Lopez Pumarej805000057           14          14     14   OK
 procesos   Otras     IE Paulo VI - Palmira815004730            8           8      8   OK
 procesos   Otras     IE Ginebra La Salle891380108            7           7      7   OK
