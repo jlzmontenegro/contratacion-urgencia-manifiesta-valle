@@ -1,6 +1,6 @@
 # Reporte de contratacion - urgencia manifiesta sismo 10 ago 2026
 
-**Corte:** 2026-12-12 18:03  |  **Ventana:** 2026-08-10 en adelante
+**Corte:** 2026-12-13 00:36  |  **Ventana:** 2026-08-10 en adelante
 
 ## Resumen · Cali, Valle del Cauca y UNGRD
 
@@ -10,9 +10,9 @@
 | Valor de esos contratos | $ 238.107.620.145 |
 | Procesos relacionados (alta + media) | 2169 |
 | Contratos nuevos en esta ejecucion | 0 |
-| Procesos nuevos en esta ejecucion | 0 |
-| Modificaciones detectadas | 0 |
-| Registros revisados en total | 96987 |
+| Procesos nuevos en esta ejecucion | 21 |
+| Modificaciones detectadas | 11 |
+| Registros revisados en total | 97008 |
 
 ### Desglose por nivel de gobierno
 
@@ -27,10 +27,10 @@
 
 | Grupo | Contratos | Valor | Procesos |
 |---|---:|---:|---:|
-| Alcaldía de Cali | 12411 | $ 545.577.432.170 | 11358 |
-| Gobernación del Valle | 8884 | $ 212.342.201.195 | 8765 |
+| Alcaldía de Cali | 12411 | $ 545.577.432.170 | 11365 |
+| Gobernación del Valle | 8884 | $ 212.342.201.195 | 8774 |
 | Descentralizadas de Cali | 474 | $ 291.400.695.890 | 2584 |
-| Descentralizadas de la Gobernación | 3718 | $ 103.205.138.361 | 5581 |
+| Descentralizadas de la Gobernación | 3718 | $ 103.205.138.361 | 5582 |
 | UNGRD | 8 | $ 198.717.066 | 359 |
 
 No tiene relación con el sismo y no suma en los indicadores de arriba. Se incluye porque son las dos entidades que expidieron los decretos.
@@ -44,7 +44,7 @@ Nada de lo anterior cuenta en los indicadores de Cali y el Valle.
 
 ## SECOP I
 
-- **Relacionados con el sismo: 334** (190 que suman en los indicadores, por $ 25.688.522.294).
+- **Relacionados con el sismo: 339** (193 que suman en los indicadores, por $ 25.956.386.275).
 
 | Fecha | Entidad | Objeto | Valor | Modalidad / causal | Relacion |
 |---|---|---|---:|---|---|
@@ -76,10 +76,10 @@ Nada de lo anterior cuenta en los indicadores de Cali y el Valle.
 | 2026-10-27 | NARIÑO - ALCALDÍA MUNICIPIO DE OLAYA HERRERA | CONSTRUCCION DE TRES AULAS EN LA INSTITUCION EDUCATIVA CALABAZAL;  PARA SUSTITUIR LAS AULAS AFECTADAS POR EL T | $ 269.983.604 | Selección Abreviada de Menor Cuantía (Ley 1150 de 2007) · La contratación de menor cuantía (Literal B) | Alta |
 | 2026-11-24 | VALLE DEL CAUCA - ALCALDÍA MUNICIPIO DE TRUJILLO | GERENCIA DE RECURSOS; POR PARTE DE LA EMPRESA CARTAGÜEÑA DE DESARROLLO  EMCADE; PARA EL ANaLISIS INTEGRAL DE C | $ 263.388.526 | Contratación Directa (Ley 1150 de 2007) · Contratos Interadministrativos (Literal C) | Alta |
 | 2026-08-11 | CHOCÓ - ALCALDÍA MUNICIPIO DE UNION PANAMERICANA | SUMINISTRO DE MERCADOS; KITS DE ASEO; COLCHONES; COLCHONETAS; ZINC Y OTROS MATERIALES Y ELEMENTOS; NECESARIOS  | $ 261.697.250 | Contratación Directa (Ley 1150 de 2007) · Urgencia Manifiesta (Literal A) | Alta |
+| 2026-12-05 | VALLE DEL CAUCA - ALCALDÍA MUNICIPIO DE ARGELIA | GERENCIA DE RECURSOS PARA LA ADECUACIoN Y MEJORAMIENTO DEL COLISEO CUBIERTO DE MONSERRATE; TRAS AFECTACIoN SiS | $ 250.376.483 | Contratación Directa (Ley 1150 de 2007) · Contratos Interadministrativos (Literal C) | Alta |
 | 2026-08-20 | TOLIMA - ALCALDÍA MUNICIPIO DE ROVIRA | CONTRATAR EL SUMINISTRO A MONTO AGOTABLE DE MATERIALES DE CONSTRUCCIoN PARA LA REHABILITACIoN; REPARACIoN Y RE | $ 250.000.000 | Contratación Directa (Ley 1150 de 2007) · Urgencia Manifiesta (Literal A) | Alta |
-| 2026-11-19 | RISARALDA - CÁMARA DE COMERCIO DE PEREIRA | AUNAR ESFUERZOS TeCNICOS; ADMINISTRATIVOS; LOGiSTICOS Y FINANCIEROS ENTRE LA CaMARA DE COMERCIO DE PEREIRA Y L | $ 240.000.000 | Régimen Especial · No Definido | Alta |
 
-_No se listan 268 registros de SECOP I con urgencia manifiesta por otras causas o por calamidades anteriores al sismo. Quedan en `datos/secop1.csv`._
+_No se listan 287 registros de SECOP I con urgencia manifiesta por otras causas o por calamidades anteriores al sismo. Quedan en `datos/secop1.csv`._
 
 ## UNGRD y FNGRD · NIT 900.478.966-6 y 900.978.341
 
@@ -106,6 +106,24 @@ _Se revisaron 369 registros de contratacion de estas dos entidades en la ventana
 | FONDO ROTATORIO** | 1 | $ 3.228.571.429 |
 | MUNICIPIO DE CALIMA EL DARIEN VALLE | 12 | $ 3.068.941.547 |
 | INSTITUTO TECNICO NACIONAL DE COMERCIO SIMON RODRIGUEZ | 3 | $ 2.988.923.153 |
+
+## Procesos nuevos (0 relacionados de 21 publicados)
+
+## Modificaciones sobre registros ya conocidos
+
+| Fuente | Identificador | Campo | Antes | Ahora |
+|---|---|---|---|---|
+| secop1 | 26-12-14777050-13701992 | valor_total_de_adiciones | 0 | 10000000 |
+| secop1 | 26-12-14777050-13701992 | valor_contrato_con_adiciones | 75000000 | 85000000 |
+| secop1 | 26-12-14854217-13777681 | estado_del_proceso | Celebrado | Liquidado |
+| secop1 | 26-12-14854217-13777681 | fecha_liquidacion |  | 2026-12-10T00:00:00.000 |
+| secop1 | 26-12-14862902 | estado_del_proceso | Convocado | Terminado Anormalmente después de Convoc |
+| secop1 | 26-12-14777015-13701958 | valor_total_de_adiciones | 0 | 10000000 |
+| secop1 | 26-12-14777015-13701958 | valor_contrato_con_adiciones | 75000000 | 85000000 |
+| secop1 | 26-9-512573 | estado_del_proceso | Borrador | Convocado |
+| secop1 | 26-9-512392 | estado_del_proceso | Convocado | Adjudicado |
+| secop1 | 26-13-14840638-13773554 | fecha_fin_ejec_contrato | 2026-11-30T00:00:00.000 | 2026-12-20T00:00:00.000 |
+| secop1 | 26-13-14840638-13773554 | tiempo_adiciones_en_dias | 0 | 20 |
 
 ## Alertas
 
