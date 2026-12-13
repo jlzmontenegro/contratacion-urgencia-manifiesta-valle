@@ -1,6 +1,6 @@
 # Reporte de contratacion - urgencia manifiesta sismo 10 ago 2026
 
-**Corte:** 2026-12-13 00:36  |  **Ventana:** 2026-08-10 en adelante
+**Corte:** 2026-12-13 04:03  |  **Ventana:** 2026-08-10 en adelante
 
 ## Resumen · Cali, Valle del Cauca y UNGRD
 
@@ -10,8 +10,8 @@
 | Valor de esos contratos | $ 238.107.620.145 |
 | Procesos relacionados (alta + media) | 2169 |
 | Contratos nuevos en esta ejecucion | 0 |
-| Procesos nuevos en esta ejecucion | 21 |
-| Modificaciones detectadas | 11 |
+| Procesos nuevos en esta ejecucion | 0 |
+| Modificaciones detectadas | 0 |
 | Registros revisados en total | 97008 |
 
 ### Desglose por nivel de gobierno
@@ -106,24 +106,6 @@ _Se revisaron 369 registros de contratacion de estas dos entidades en la ventana
 | FONDO ROTATORIO** | 1 | $ 3.228.571.429 |
 | MUNICIPIO DE CALIMA EL DARIEN VALLE | 12 | $ 3.068.941.547 |
 | INSTITUTO TECNICO NACIONAL DE COMERCIO SIMON RODRIGUEZ | 3 | $ 2.988.923.153 |
-
-## Procesos nuevos (0 relacionados de 21 publicados)
-
-## Modificaciones sobre registros ya conocidos
-
-| Fuente | Identificador | Campo | Antes | Ahora |
-|---|---|---|---|---|
-| secop1 | 26-12-14777050-13701992 | valor_total_de_adiciones | 0 | 10000000 |
-| secop1 | 26-12-14777050-13701992 | valor_contrato_con_adiciones | 75000000 | 85000000 |
-| secop1 | 26-12-14854217-13777681 | estado_del_proceso | Celebrado | Liquidado |
-| secop1 | 26-12-14854217-13777681 | fecha_liquidacion |  | 2026-12-10T00:00:00.000 |
-| secop1 | 26-12-14862902 | estado_del_proceso | Convocado | Terminado Anormalmente después de Convoc |
-| secop1 | 26-12-14777015-13701958 | valor_total_de_adiciones | 0 | 10000000 |
-| secop1 | 26-12-14777015-13701958 | valor_contrato_con_adiciones | 75000000 | 85000000 |
-| secop1 | 26-9-512573 | estado_del_proceso | Borrador | Convocado |
-| secop1 | 26-9-512392 | estado_del_proceso | Convocado | Adjudicado |
-| secop1 | 26-13-14840638-13773554 | fecha_fin_ejec_contrato | 2026-11-30T00:00:00.000 | 2026-12-20T00:00:00.000 |
-| secop1 | 26-13-14840638-13773554 | tiempo_adiciones_en_dias | 0 | 20 |
 
 ## Alertas
 
