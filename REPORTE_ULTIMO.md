@@ -1,18 +1,18 @@
 # Reporte de contratacion - urgencia manifiesta sismo 10 ago 2026
 
-**Corte:** 2026-12-17 09:16  |  **Ventana:** 2026-08-10 en adelante
+**Corte:** 2026-12-17 13:58  |  **Ventana:** 2026-08-10 en adelante
 
 ## Resumen · Cali, Valle del Cauca y UNGRD
 
 | Indicador | Valor |
 |---|---|
-| Contratos relacionados (alta + media) | 1255 |
-| Valor de esos contratos | $ 271.843.429.687 |
+| Contratos relacionados (alta + media) | 1261 |
+| Valor de esos contratos | $ 272.225.231.385 |
 | Procesos relacionados (alta + media) | 2169 |
-| Contratos nuevos en esta ejecucion | 0 |
+| Contratos nuevos en esta ejecucion | 88 |
 | Procesos nuevos en esta ejecucion | 0 |
-| Modificaciones detectadas | 0 |
-| Registros revisados en total | 97939 |
+| Modificaciones detectadas | 4472 |
+| Registros revisados en total | 98027 |
 
 ### Desglose por nivel de gobierno
 
@@ -20,25 +20,25 @@
 |---|---:|---:|---:|
 | Alcaldía de Cali | 583 | $ 120.419.046.284 | 854 |
 | Gobernación del Valle | 12 | $ 14.705.360.322 | 104 |
-| Otras entidades del Valle | 596 | $ 110.272.745.903 | 1048 |
+| Otras entidades del Valle | 602 | $ 110.654.547.601 | 1048 |
 | UNGRD y FNGRD | 0 | $ 0 | 0 |
 
 ### Contratación ordinaria de la Alcaldía y la Gobernación
 
 | Grupo | Contratos | Valor | Procesos |
 |---|---:|---:|---:|
-| Alcaldía de Cali | 12601 | $ 551.803.551.133 | 11365 |
-| Gobernación del Valle | 9182 | $ 325.689.136.605 | 8774 |
-| Descentralizadas de Cali | 500 | $ 292.629.606.440 | 2584 |
-| Descentralizadas de la Gobernación | 3730 | $ 106.505.069.530 | 5582 |
+| Alcaldía de Cali | 12603 | $ 553.053.113.202 | 11365 |
+| Gobernación del Valle | 9188 | $ 326.390.903.687 | 8774 |
+| Descentralizadas de Cali | 502 | $ 295.202.510.846 | 2584 |
+| Descentralizadas de la Gobernación | 3731 | $ 106.589.013.720 | 5582 |
 | UNGRD | 8 | $ 198.717.066 | 359 |
 
 No tiene relación con el sismo y no suma en los indicadores de arriba. Se incluye porque son las dos entidades que expidieron los decretos.
 
 ### Referencia: fuera del Valle del Cauca
 
-- **Relacionados con el sismo:** 446 contratos ($ 162.641.550.387) y 601 procesos de otras regiones del país.
-- **Urgencia manifiesta por otras causas:** 440 contratos ($ 961.115.202.394) y 676 procesos. No tienen relación con el sismo; sirven para dimensionar cuánta urgencia manifiesta se declara en el país por motivos distintos.
+- **Relacionados con el sismo:** 448 contratos ($ 196.532.806.306) y 601 procesos de otras regiones del país.
+- **Urgencia manifiesta por otras causas:** 440 contratos ($ 967.414.471.393) y 676 procesos. No tienen relación con el sismo; sirven para dimensionar cuánta urgencia manifiesta se declara en el país por motivos distintos.
 
 Nada de lo anterior cuenta en los indicadores de Cali y el Valle.
 
@@ -91,14 +91,14 @@ _Se revisaron 369 registros de contratacion de estas dos entidades en la ventana
 
 | Entidad | Contratos | Valor |
 |---|---:|---:|
-| UNIAJC | 12 | $ 39.641.021.782 |
+| UNIAJC | 12 | $ 39.638.305.532 |
 | SANTIAGO DE CALI DISTRITO ESPECIAL - SECRETARÍA DE GESTIÓN DEL RIESGO DE EMERGENCIAS Y DESASTRE | 357 | $ 36.267.171.286 |
 | SANTIAGO DE CALI DISTRITO ESPECIAL - UNIDAD ADMINISTRATIVA ESPECIAL DE SERVICIOS PUBLICOS | 5 | $ 29.165.540.410 |
 | SANTIAGO DE CALI DISTRITO ESPECIAL - SECRETARIA DE BIENESTAR SOCIAL | 3 | $ 22.227.244.290 |
 | MINISTERIO DE EDUCACION NACIONAL (MEN) | 1 | $ 15.245.714.286 |
 | SANTIAGO DE CALI DISTRITO ESPECIAL - SECRETARIA DE DESARROLLO ECONOMICO | 2 | $ 12.986.853.502 |
 | GOBERNACION DEL VALLE DEL CAUCA - SECRETARIA DE VIVIENDA Y HABITAT | 1 | $ 8.592.000.000 |
-| ALCALDIA DISTRITAL DE BUENAVENTURA-VALLE | 21 | $ 7.689.221.629 |
+| ALCALDIA DISTRITAL DE BUENAVENTURA-VALLE | 22 | $ 7.775.721.629 |
 | Departamento Administrativo de Planeación - Alcaldía de Tuluá | 13 | $ 6.279.807.199 |
 | SANTIAGO DE CALI DISTRITO ESPECIAL - SECRETARIA DE GOBIERNO | 65 | $ 5.685.662.000 |
 | Secretaría de Hábitat e Infraestructura - Alcaldía de Tuluá | 2 | $ 5.349.818.848 |
@@ -106,6 +106,84 @@ _Se revisaron 369 registros de contratacion de estas dos entidades en la ventana
 | MUNICIPIO DE PRADERA | 6 | $ 4.718.957.382 |
 | SANTIAGO DE CALI DISTRITO ESPECIAL - SECRETARIA DE SEGURIDAD Y JUSTICIA | 2 | $ 3.500.000.000 |
 | FONDO ROTATORIO** | 1 | $ 3.228.571.429 |
+
+## Contratos nuevos (8 relacionados de 88 publicados)
+
+| Fecha de firma | Entidad | Objeto | Valor | Proveedor | Relacion |
+|---|---|---|---:|---|---|
+| 2026-12-14 | MINISTERIO DE EDUCACION NACIONAL (MEN) | AUNAR ESFUERZOS TÉCNICOS; ADMINISTRATIVOS Y FINANCIEROS PARA DESARROLLAR ACTIVIDADES ENCAMINADAS AL MEJORAMIEN | $ 28.571.428.571 | FUNDACION PIES DESCALZOS | Alta |
+| 2026-12-14 | ALCALDIA DISTRITAL DE BUENAVENTURA-VALLE | FORTALECIMIENTO DE LA GESTIÓN DEL RIESGO DE DESASTRES EN EL ÁMBITO EDUCATIVO; MEDIANTE EL DESARROLLO DE PROCES | $ 86.500.000 | Dagoberto Pretel Murillo | Media |
+| 2026-12-15 | DEPARTAMENTO DE ANTIOQUIA// | CONVENIO INTERADMINISTRATIVO PARA AUNAR ESFUERZOS ENTRE EL DEPARTAMENTO DE ANTIOQUIA Y EL MUNICIPIO DE AMAGÁ P | $ 76.988.098 | MUNICIPIO DE AMAGA | Alta |
+| 2026-12-16 | Departamento Administrativo de Arte y Cultura - Alcaldía de Tuluá | ADQUISICIÓN DE MOBILIARIO; EQUIPOS AUDIOVISUALES; DE SONIDO Y ENSERES PARA EL FORTALECIMIENTO Y DESARROLLO DE  | $ 56.616.035 | CLEAN & WHITE WINGS S.A.S | Media |
+| 2026-12-14 | ALCALDÍA MUNICIPAL DE CANDELARIA VALLE | PRESTACION DE SERVICIOS DE APOYO LOGISTICO; PARA REALIZAR LA  CONMEMORACION DE LA MEMORIA HISTORICA Y LA FERIA | $ 48.820.000 | FUNDACION PARA EL DESARROLLO INTEGRAL DE LA COMUNIDADES ETNICAS DE PALMIRA  AFROPAZ | Media |
+| 2026-12-15 | ALCALDIA MUNICIPAL DE GINEBRA | SUMINISTRO DE DOTACIÓN DE MOBILIARIO Y ENSERES PARA LA HABITACIÓN CONSTRUIDA EN LA CASA DEL ADULTO MAYOR DEL M | $ 8.965.460 | COMERCIAL EDIVALLE | Media |
+| 2026-12-15 | ALCALDIA MUNICIPAL DE RESTREPO VALLE DEL CAUCA | Contratar el servicio de poda inicial de un árbol Ficus Benjamina ubicado en la vereda Río Grande; del municip | $ 5.652.500 | FUNDACION EXPRESION LIBRE ESP | Media |
+| 2026-12-16 | Departamento Administrativo de Movilidad y Seguridad Vial - Alcaldía de Tuluá | PRESTACIÓN DE SERVICIOS DE APOYO TÉCNICO; LOGÍSTICO Y OPERATIVO EN EL PROCESO DE DECLARATORIA DE ABANDONO Y PO | $ 206 | Empresa Colombiana de Aseo S.A. ESP | Media |
+
+## Modificaciones sobre registros ya conocidos
+
+| Fuente | Identificador | Campo | Antes | Ahora |
+|---|---|---|---|---|
+| contratos | CO1.PCCNTR.10077705 | estado_contrato | En ejecución | Cerrado |
+| contratos | CO1.PCCNTR.10250986 | nombre_supervisor | EDDY HARDANY CEDEÑO VELASCO | Margarita maria preciado carabali |
+| contratos | CO1.PCCNTR.9846196 | valor_pagado | 0 | 5000000 |
+| contratos | CO1.PCCNTR.9846196 | valor_facturado | 0 | 5000000 |
+| contratos | CO1.PCCNTR.9846196 | valor_pendiente_de_pago | 5000000 | 0 |
+| contratos | CO1.PCCNTR.10203747 | valor_pagado | 0 | 3500000 |
+| contratos | CO1.PCCNTR.10203747 | valor_facturado | 0 | 3500000 |
+| contratos | CO1.PCCNTR.10203747 | valor_pendiente_de_pago | 3500000 | 0 |
+| contratos | CO1.PCCNTR.9976335 | estado_contrato | En ejecución | Cerrado |
+| contratos | CO1.PCCNTR.9888604 | estado_contrato | En ejecución | Modificado |
+| contratos | CO1.PCCNTR.9888604 | fecha_de_fin_del_contrato | 2026-12-30T23:59:00.000 | 2026-12-31T23:59:00.000 |
+| contratos | CO1.PCCNTR.9888604 | dias_adicionados | 0 | 1 |
+| contratos | CO1.PCCNTR.9995424 | valor_pagado | 0 | 10000000 |
+| contratos | CO1.PCCNTR.9995424 | valor_facturado | 0 | 10000000 |
+| contratos | CO1.PCCNTR.9995424 | valor_pendiente_de_pago | 10000000 | 0 |
+| contratos | CO1.PCCNTR.9847122 | valor_pagado | 0 | 4000000 |
+| contratos | CO1.PCCNTR.9847122 | valor_facturado | 0 | 4000000 |
+| contratos | CO1.PCCNTR.9847122 | valor_pendiente_de_pago | 4000000 | 0 |
+| contratos | CO1.PCCNTR.10003703 | estado_contrato | En ejecución | Cerrado |
+| contratos | CO1.PCCNTR.10156719 | valor_facturado | 2500000 | 5000000 |
+| contratos | CO1.PCCNTR.10097636 | estado_contrato | En ejecución | terminado |
+| contratos | CO1.PCCNTR.10157182 | valor_facturado | 6000000 | 12000000 |
+| contratos | CO1.PCCNTR.10204476 | valor_pagado | 0 | 6000000 |
+| contratos | CO1.PCCNTR.10204476 | valor_facturado | 0 | 6000000 |
+| contratos | CO1.PCCNTR.10204476 | valor_pendiente_de_pago | 12000000 | 6000000 |
+| contratos | CO1.PCCNTR.10232381 | estado_contrato | En ejecución | Modificado |
+| contratos | CO1.PCCNTR.9846220 | estado_contrato | En ejecución | terminado |
+| contratos | CO1.PCCNTR.10010430 | valor_pagado | 0 | 7000000 |
+| contratos | CO1.PCCNTR.10010430 | valor_facturado | 0 | 7000000 |
+| contratos | CO1.PCCNTR.10010430 | valor_pendiente_de_pago | 7000000 | 0 |
+| contratos | CO1.PCCNTR.10195464 | valor_pagado | 0 | 5000000 |
+| contratos | CO1.PCCNTR.10195464 | valor_facturado | 0 | 5000000 |
+| contratos | CO1.PCCNTR.10195464 | valor_pendiente_de_pago | 10000000 | 5000000 |
+| contratos | CO1.PCCNTR.10253704 | valor_facturado | 0 | 3500000 |
+| contratos | CO1.PCCNTR.10080722 | estado_contrato | En ejecución | Cerrado |
+| contratos | CO1.PCCNTR.9845808 | valor_pagado | 0 | 7700000 |
+| contratos | CO1.PCCNTR.9845808 | valor_facturado | 0 | 7700000 |
+| contratos | CO1.PCCNTR.9845808 | valor_pendiente_de_pago | 7700000 | 0 |
+| contratos | CO1.PCCNTR.10156983 | valor_facturado | 2500000 | 5000000 |
+| contratos | CO1.PCCNTR.10196706 | valor_pagado | 0 | 7000000 |
+| contratos | CO1.PCCNTR.10196706 | valor_facturado | 0 | 7000000 |
+| contratos | CO1.PCCNTR.10196706 | valor_pendiente_de_pago | 14000000 | 7000000 |
+| contratos | CO1.PCCNTR.10115937 | estado_contrato | En ejecución | Modificado |
+| contratos | CO1.PCCNTR.10195132 | valor_pagado | 0 | 3000000 |
+| contratos | CO1.PCCNTR.10195132 | valor_facturado | 0 | 3000000 |
+| contratos | CO1.PCCNTR.10195132 | valor_pendiente_de_pago | 6000000 | 3000000 |
+| contratos | CO1.PCCNTR.10082628 | estado_contrato | En ejecución | Cerrado |
+| contratos | CO1.PCCNTR.10223420 | valor_pagado | 0 | 5000000 |
+| contratos | CO1.PCCNTR.10223420 | valor_facturado | 0 | 10000000 |
+| contratos | CO1.PCCNTR.10223420 | valor_pendiente_de_pago | 10000000 | 5000000 |
+| contratos | CO1.PCCNTR.10082472 | estado_contrato | En ejecución | Cerrado |
+| contratos | CO1.PCCNTR.9847216 | valor_pagado | 0 | 3000000 |
+| contratos | CO1.PCCNTR.9847216 | valor_facturado | 0 | 3000000 |
+| contratos | CO1.PCCNTR.9847216 | valor_pendiente_de_pago | 3000000 | 0 |
+| contratos | CO1.PCCNTR.9976506 | estado_contrato | En ejecución | Cerrado |
+| contratos | CO1.PCCNTR.10243721 | valor_facturado | 0 | 2500000 |
+| contratos | CO1.PCCNTR.10157015 | valor_facturado | 4000000 | 8000000 |
+| contratos | CO1.PCCNTR.9957073 | estado_contrato | En ejecución | Cerrado |
+| contratos | CO1.PCCNTR.9847127 | valor_pagado | 0 | 5000000 |
+| contratos | CO1.PCCNTR.9847127 | valor_facturado | 0 | 5000000 |
 
 ## Alertas
 
@@ -122,6 +200,7 @@ _Se revisaron 369 registros de contratacion de estas dos entidades en la ventana
 - **Contrato de alto valor**: SANTIAGO DE CALI DISTRITO ESPECIAL - SECRETARIA DE DESARROLLO ECONOMICO - $ 3.808.283.049 - Corporación para el Desarrollo Social y Cultural del Valle del Cauca - Corpovalle [SECOP II]
 - **Contrato de alto valor**: SANTIAGO DE CALI DISTRITO ESPECIAL - SECRETARÍA DE GESTIÓN DEL RIESGO DE EMERGENCIAS Y DESASTRE - $ 1.075.069.800 - REHIMAC S.A [SECOP II]
 - **Contrato de alto valor**: GOBERNACIÓN DEL VALLE DEL CAUCA - SECRETARÍA DE DESARROLLO RURAL; AGRICULTURA Y PESCA - $ 2.568.577.795 - FUNDACIÓN AVE FÉNIX [SECOP II]
+- **Contrato de alto valor**: SECRETARIA DE PAZ TERRITORIAL Y RECONCILIACIÓN - $ 550.100.727 - Fundación Tierra Posible [SECOP II]
 - **Contrato de alto valor**: SANTIAGO DE CALI DISTRITO ESPECIAL- UNIDAD ADMINISTRATIVA ESPECIAL DE GESTION DE BIENES Y SERVICIOS - CALI - $ 700.000.000 - 2 GROUP SAS [SECOP II]
 - **Contrato de alto valor**: SANTIAGO DE CALI DISTRITO ESPECIAL - SECRETARIA DE INFRAESTRUCTURA - $ 1.488.426.655 - CONCRETAR 2026 [SECOP II]
 - **Contrato de alto valor**: SANTIAGO DE CALI DISTRITO ESPECIAL - SECRETARIA DE SEGURIDAD Y JUSTICIA - $ 1.800.000.000 - UNION TEMPORAL LOGISTICA ALIMENTARIA INTEGRAL [SECOP II]
@@ -131,19 +210,18 @@ _Se revisaron 369 registros de contratacion de estas dos entidades en la ventana
 - **Contrato de alto valor**: SANTIAGO DE CALI DISTRITO ESPECIAL - UNIDAD ADMINISTRATIVA ESPECIAL DE SERVICIOS PUBLICOS - $ 2.995.480.410 - GESTION Y SERVICIOS CORPORATIVOS E.S.T. SAS [SECOP II]
 - **Contrato de alto valor**: SANTIAGO DE CALI DISTRITO ESPECIAL - SECRETARIA DE BIENESTAR SOCIAL - $ 2.081.023.690 - Fundación Cumpliendo [SECOP II]
 - **Contrato de alto valor**: SANTIAGO DE CALI DISTRITO ESPECIAL - SECRETARÍA DE GESTIÓN DEL RIESGO DE EMERGENCIAS Y DESASTRE - $ 2.400.000.000 - TODO FACIL SAS [SECOP II]
+- **Contrato de alto valor**: SANTIAGO DE CALI DISTRITO ESPECIAL - SECRETARIA DE DESARROLLO ECONOMICO - $ 9.178.570.453 - FUNDACION WWB COLOMBIA [SECOP II]
 - **Contrato de alto valor**: SANTIAGO DE CALI DISTRITO ESPECIAL - SECRETARIA DISTRITAL DE SALUD DE CALI - $ 525.000.000 - RED DE SALUD DEL ORIENTE ESE [SECOP II]
 - **Contrato de alto valor**: SANTIAGO DE CALI DISTRITO ESPECIAL - SECRETARÍA DE GESTIÓN DEL RIESGO DE EMERGENCIAS Y DESASTRE - $ 1.653.630.851 - INCODI [SECOP II]
 - **Contrato de alto valor**: GOBERNACION DEL VALLE DEL CAUCA - DADI - $ 1.300.000.000 - Prensa y Entretenimiento Agencia de Comunicaciones S.A.S [SECOP II]
 - **Contrato de alto valor**: SANTIAGO DE CALI DISTRITO ESPECIAL - SECRETARIA DE MOVILIDAD - $ 1.579.746.154 - GV INGENIERIA INTEGRAL SAS [SECOP II]
 - **Contrato de alto valor**: SANTIAGO DE CALI DISTRITO ESPECIAL - SECRETARÍA DE GESTIÓN DEL RIESGO DE EMERGENCIAS Y DESASTRE - $ 2.680.233.000 - REHIMAC S.A [SECOP II]
 - **Contrato de alto valor**: SANTIAGO DE CALI DISTRITO ESPECIAL - SECRETARIA DE DESARROLLO TERRITORIAL Y PARTICIPACION CIUDADANA - $ 2.200.000.000 - INNPACTA SOLUCIONES SAS [SECOP II]
-- **Contrato de alto valor**: SECRETARIA DE PAZ TERRITORIAL Y RECONCILIACIÓN - $ 550.100.727 - Fundación Tierra Posible [SECOP II]
 - **Contrato de alto valor**: SANTIAGO DE CALI DISTRITO ESPECIAL - SECRETARIA DE BIENESTAR SOCIAL - $ 19.670.038.736 - (UT) 8 COMISIÓN ARQUIDIOCESANA VIDA, JUSTICIA Y PAZ 2026-1 [SECOP II]
 - **Contrato de alto valor**: SANTIAGO DE CALI DISTRITO ESPECIAL - UNIDAD ADMINISTRATIVA ESPECIAL DE SERVICIOS PUBLICOS - $ 5.169.150.000 - EMPRESA REGIONAL DE SERVICIO PUBLICO DE ASEO DE CANDELARIA [SECOP II]
 - **Contrato de alto valor**: SANTIAGO DE CALI DISTRITO ESPECIAL - SECRETARÍA DE GESTIÓN DEL RIESGO DE EMERGENCIAS Y DESASTRE - $ 1.101.000.000 - CORPOSINERGIA [SECOP II]
 - **Contrato de alto valor**: SANTIAGO DE CALI DISTRITO ESPECIAL - SECRETARIA DE GOBIERNO - $ 5.000.000.000 - ADD MEDIA S.A.S [SECOP II]
 - **Contrato de alto valor**: SANTIAGO DE CALI DISTRITO ESPECIAL - SECRETARÍA DE GESTIÓN DEL RIESGO DE EMERGENCIAS Y DESASTRE - $ 715.682.818 - O2 ingenieros sas [SECOP II]
-- **Contrato de alto valor**: SANTIAGO DE CALI DISTRITO ESPECIAL - SECRETARIA DE DESARROLLO ECONOMICO - $ 9.178.570.453 - FUNDACION WWB COLOMBIA [SECOP II]
 - **Contrato de alto valor**: MUNICIPIO DE PRADERA - $ 3.150.000.000 - Julio cesar mejia santofimio [SECOP II]
 - **Contrato de alto valor**: CVC - $ 996.015.936 - FUNDACION BALU [SECOP II]
 - **Contrato de alto valor**: CVC - $ 1.422.879.908 - CORPORACION AMANO NATIVA [SECOP II]
