@@ -355908,3 +355908,24 @@
 2026-12-16 04:29:40,contratos,CO1.PCCNTR.10149904,UNGRD,estado_contrato,Aprobado,En ejecución,Contexto
 2026-12-16 04:29:40,contratos,CO1.PCCNTR.10149573,UNGRD,estado_contrato,Aprobado,En ejecución,Contexto
 2026-12-16 04:29:40,contratos,CO1.PCCNTR.10155752,UNGRD,estado_contrato,Aprobado,En ejecución,Contexto
+2026-12-16 20:45:49,secop1,26-11-14828342,VALLE DEL CAUCA - ALCALDÍA MUNICIPIO DE TRUJILLO,estado_del_proceso,Convocado,Adjudicado,Contexto
+2026-12-16 20:45:49,secop1,26-12-14793804-13718589,ESCUELA NACIONAL DEL DEPORTE,valor_total_de_adiciones,0,525454707,Alta
+2026-12-16 20:45:49,secop1,26-12-14793804-13718589,ESCUELA NACIONAL DEL DEPORTE,valor_contrato_con_adiciones,1061129603,1586584310,Alta
+2026-12-16 20:45:49,secop1,26-4-14849315-13773181,RISARALDA - CÁMARA DE COMERCIO DE PEREIRA,estado_del_proceso,Celebrado,Terminado sin Liquidar,Otra urgencia
+2026-12-16 20:45:49,secop1,26-4-14851719-13775106,RISARALDA - CÁMARA DE COMERCIO DE PEREIRA,estado_del_proceso,Celebrado,Terminado sin Liquidar,Alta
+2026-12-16 20:45:49,secop1,26-13-14784167-13723755,TOLIMA - ALCALDÍA MUNICIPIO DE LÉRIDA,valor_total_de_adiciones,0,3834000,Contexto
+2026-12-16 20:45:49,secop1,26-13-14784167-13723755,TOLIMA - ALCALDÍA MUNICIPIO DE LÉRIDA,valor_contrato_con_adiciones,15000000,18834000,Contexto
+2026-12-16 20:45:49,secop1,26-13-14784167-13723755,TOLIMA - ALCALDÍA MUNICIPIO DE LÉRIDA,tiempo_adiciones_en_dias,0,23,Contexto
+2026-12-16 20:45:49,secop1,26-4-14851595-13774980,RISARALDA - CÁMARA DE COMERCIO DE PEREIRA,estado_del_proceso,Celebrado,Terminado sin Liquidar,Otra urgencia
+2026-12-16 20:45:49,secop1,26-4-14849269-13773151,RISARALDA - CÁMARA DE COMERCIO DE PEREIRA,estado_del_proceso,Celebrado,Terminado sin Liquidar,Otra urgencia
+2026-12-16 20:45:49,secop1,26-4-14849293-13773165,RISARALDA - CÁMARA DE COMERCIO DE PEREIRA,estado_del_proceso,Celebrado,Terminado sin Liquidar,Otra urgencia
+2026-12-16 20:45:49,secop1,26-4-14851604-13774992,RISARALDA - CÁMARA DE COMERCIO DE PEREIRA,estado_del_proceso,Celebrado,Terminado sin Liquidar,Otra urgencia
+2026-12-16 20:45:49,secop1,26-4-14849329-13773189,RISARALDA - CÁMARA DE COMERCIO DE PEREIRA,estado_del_proceso,Celebrado,Terminado sin Liquidar,Otra urgencia
+2026-12-16 20:45:49,secop1,26-4-14851654-13775041,RISARALDA - CÁMARA DE COMERCIO DE PEREIRA,estado_del_proceso,Celebrado,Terminado sin Liquidar,Otra urgencia
+2026-12-16 20:45:49,secop1,26-4-14846801-13770806,RISARALDA - CÁMARA DE COMERCIO DE PEREIRA,estado_del_proceso,Celebrado,Terminado sin Liquidar,Otra urgencia
+2026-12-16 20:45:49,secop1,26-4-14851662-13775045,RISARALDA - CÁMARA DE COMERCIO DE PEREIRA,estado_del_proceso,Celebrado,Terminado sin Liquidar,Alta
+2026-12-16 20:45:49,secop1,26-4-14844527-13769006,RISARALDA - CÁMARA DE COMERCIO DE PEREIRA,estado_del_proceso,Celebrado,Terminado sin Liquidar,Otra urgencia
+2026-12-16 20:45:49,secop1,26-12-14853943-13778851,VAUPÉS - ALCALDÍA MUNICIPIO DE CARURU,estado_del_proceso,Celebrado,Liquidado,Contexto
+2026-12-16 20:45:49,secop1,26-12-14853943-13778851,VAUPÉS - ALCALDÍA MUNICIPIO DE CARURU,fecha_liquidacion,,2026-12-14T00:00:00.000,Contexto
+2026-12-16 20:45:49,secop1,26-13-14856835-13787137,VAUPÉS - ALCALDÍA MUNICIPIO DE CARURU,estado_del_proceso,Celebrado,Liquidado,Contexto
+2026-12-16 20:45:49,secop1,26-13-14856835-13787137,VAUPÉS - ALCALDÍA MUNICIPIO DE CARURU,fecha_liquidacion,,2026-12-14T00:00:00.000,Contexto
