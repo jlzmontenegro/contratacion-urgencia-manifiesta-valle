@@ -1,6 +1,6 @@
 # Reporte de contratacion - urgencia manifiesta sismo 10 ago 2026
 
-**Corte:** 2026-12-16 20:45  |  **Ventana:** 2026-08-10 en adelante
+**Corte:** 2026-12-17 09:16  |  **Ventana:** 2026-08-10 en adelante
 
 ## Resumen · Cali, Valle del Cauca y UNGRD
 
@@ -11,7 +11,7 @@
 | Procesos relacionados (alta + media) | 2169 |
 | Contratos nuevos en esta ejecucion | 0 |
 | Procesos nuevos en esta ejecucion | 0 |
-| Modificaciones detectadas | 21 |
+| Modificaciones detectadas | 0 |
 | Registros revisados en total | 97939 |
 
 ### Desglose por nivel de gobierno
@@ -106,32 +106,6 @@ _Se revisaron 369 registros de contratacion de estas dos entidades en la ventana
 | MUNICIPIO DE PRADERA | 6 | $ 4.718.957.382 |
 | SANTIAGO DE CALI DISTRITO ESPECIAL - SECRETARIA DE SEGURIDAD Y JUSTICIA | 2 | $ 3.500.000.000 |
 | FONDO ROTATORIO** | 1 | $ 3.228.571.429 |
-
-## Modificaciones sobre registros ya conocidos
-
-| Fuente | Identificador | Campo | Antes | Ahora |
-|---|---|---|---|---|
-| secop1 | 26-11-14828342 | estado_del_proceso | Convocado | Adjudicado |
-| secop1 | 26-12-14793804-13718589 | valor_total_de_adiciones | 0 | 525454707 |
-| secop1 | 26-12-14793804-13718589 | valor_contrato_con_adiciones | 1061129603 | 1586584310 |
-| secop1 | 26-4-14849315-13773181 | estado_del_proceso | Celebrado | Terminado sin Liquidar |
-| secop1 | 26-4-14851719-13775106 | estado_del_proceso | Celebrado | Terminado sin Liquidar |
-| secop1 | 26-13-14784167-13723755 | valor_total_de_adiciones | 0 | 3834000 |
-| secop1 | 26-13-14784167-13723755 | valor_contrato_con_adiciones | 15000000 | 18834000 |
-| secop1 | 26-13-14784167-13723755 | tiempo_adiciones_en_dias | 0 | 23 |
-| secop1 | 26-4-14851595-13774980 | estado_del_proceso | Celebrado | Terminado sin Liquidar |
-| secop1 | 26-4-14849269-13773151 | estado_del_proceso | Celebrado | Terminado sin Liquidar |
-| secop1 | 26-4-14849293-13773165 | estado_del_proceso | Celebrado | Terminado sin Liquidar |
-| secop1 | 26-4-14851604-13774992 | estado_del_proceso | Celebrado | Terminado sin Liquidar |
-| secop1 | 26-4-14849329-13773189 | estado_del_proceso | Celebrado | Terminado sin Liquidar |
-| secop1 | 26-4-14851654-13775041 | estado_del_proceso | Celebrado | Terminado sin Liquidar |
-| secop1 | 26-4-14846801-13770806 | estado_del_proceso | Celebrado | Terminado sin Liquidar |
-| secop1 | 26-4-14851662-13775045 | estado_del_proceso | Celebrado | Terminado sin Liquidar |
-| secop1 | 26-4-14844527-13769006 | estado_del_proceso | Celebrado | Terminado sin Liquidar |
-| secop1 | 26-12-14853943-13778851 | estado_del_proceso | Celebrado | Liquidado |
-| secop1 | 26-12-14853943-13778851 | fecha_liquidacion |  | 2026-12-14T00:00:00.000 |
-| secop1 | 26-13-14856835-13787137 | estado_del_proceso | Celebrado | Liquidado |
-| secop1 | 26-13-14856835-13787137 | fecha_liquidacion |  | 2026-12-14T00:00:00.000 |
 
 ## Alertas
 
