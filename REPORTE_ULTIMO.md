@@ -1,6 +1,6 @@
 # Reporte de contratacion - urgencia manifiesta sismo 10 ago 2026
 
-**Corte:** 2026-12-17 13:58  |  **Ventana:** 2026-08-10 en adelante
+**Corte:** 2026-12-17 19:23  |  **Ventana:** 2026-08-10 en adelante
 
 ## Resumen · Cali, Valle del Cauca y UNGRD
 
@@ -9,9 +9,9 @@
 | Contratos relacionados (alta + media) | 1261 |
 | Valor de esos contratos | $ 272.225.231.385 |
 | Procesos relacionados (alta + media) | 2169 |
-| Contratos nuevos en esta ejecucion | 88 |
+| Contratos nuevos en esta ejecucion | 0 |
 | Procesos nuevos en esta ejecucion | 0 |
-| Modificaciones detectadas | 4472 |
+| Modificaciones detectadas | 4 |
 | Registros revisados en total | 98027 |
 
 ### Desglose por nivel de gobierno
@@ -44,7 +44,7 @@ Nada de lo anterior cuenta en los indicadores de Cali y el Valle.
 
 ## SECOP I
 
-- **Relacionados con el sismo: 345** (197 que suman en los indicadores, por $ 25.979.161.275).
+- **Relacionados con el sismo: 352** (201 que suman en los indicadores, por $ 26.110.078.157).
 
 | Fecha | Entidad | Objeto | Valor | Modalidad / causal | Relacion |
 |---|---|---|---:|---|---|
@@ -79,7 +79,7 @@ Nada de lo anterior cuenta en los indicadores de Cali y el Valle.
 | 2026-12-05 | VALLE DEL CAUCA - ALCALDÍA MUNICIPIO DE ARGELIA | GERENCIA DE RECURSOS PARA LA ADECUACIoN Y MEJORAMIENTO DEL COLISEO CUBIERTO DE MONSERRATE; TRAS AFECTACIoN SiS | $ 250.376.483 | Contratación Directa (Ley 1150 de 2007) · Contratos Interadministrativos (Literal C) | Alta |
 | 2026-08-20 | TOLIMA - ALCALDÍA MUNICIPIO DE ROVIRA | CONTRATAR EL SUMINISTRO A MONTO AGOTABLE DE MATERIALES DE CONSTRUCCIoN PARA LA REHABILITACIoN; REPARACIoN Y RE | $ 250.000.000 | Contratación Directa (Ley 1150 de 2007) · Urgencia Manifiesta (Literal A) | Alta |
 
-_No se listan 313 registros de SECOP I con urgencia manifiesta por otras causas o por calamidades anteriores al sismo. Quedan en `datos/secop1.csv`._
+_No se listan 348 registros de SECOP I con urgencia manifiesta por otras causas o por calamidades anteriores al sismo. Quedan en `datos/secop1.csv`._
 
 ## UNGRD y FNGRD · NIT 900.478.966-6 y 900.978.341
 
@@ -107,83 +107,14 @@ _Se revisaron 369 registros de contratacion de estas dos entidades en la ventana
 | SANTIAGO DE CALI DISTRITO ESPECIAL - SECRETARIA DE SEGURIDAD Y JUSTICIA | 2 | $ 3.500.000.000 |
 | FONDO ROTATORIO** | 1 | $ 3.228.571.429 |
 
-## Contratos nuevos (8 relacionados de 88 publicados)
-
-| Fecha de firma | Entidad | Objeto | Valor | Proveedor | Relacion |
-|---|---|---|---:|---|---|
-| 2026-12-14 | MINISTERIO DE EDUCACION NACIONAL (MEN) | AUNAR ESFUERZOS TÉCNICOS; ADMINISTRATIVOS Y FINANCIEROS PARA DESARROLLAR ACTIVIDADES ENCAMINADAS AL MEJORAMIEN | $ 28.571.428.571 | FUNDACION PIES DESCALZOS | Alta |
-| 2026-12-14 | ALCALDIA DISTRITAL DE BUENAVENTURA-VALLE | FORTALECIMIENTO DE LA GESTIÓN DEL RIESGO DE DESASTRES EN EL ÁMBITO EDUCATIVO; MEDIANTE EL DESARROLLO DE PROCES | $ 86.500.000 | Dagoberto Pretel Murillo | Media |
-| 2026-12-15 | DEPARTAMENTO DE ANTIOQUIA// | CONVENIO INTERADMINISTRATIVO PARA AUNAR ESFUERZOS ENTRE EL DEPARTAMENTO DE ANTIOQUIA Y EL MUNICIPIO DE AMAGÁ P | $ 76.988.098 | MUNICIPIO DE AMAGA | Alta |
-| 2026-12-16 | Departamento Administrativo de Arte y Cultura - Alcaldía de Tuluá | ADQUISICIÓN DE MOBILIARIO; EQUIPOS AUDIOVISUALES; DE SONIDO Y ENSERES PARA EL FORTALECIMIENTO Y DESARROLLO DE  | $ 56.616.035 | CLEAN & WHITE WINGS S.A.S | Media |
-| 2026-12-14 | ALCALDÍA MUNICIPAL DE CANDELARIA VALLE | PRESTACION DE SERVICIOS DE APOYO LOGISTICO; PARA REALIZAR LA  CONMEMORACION DE LA MEMORIA HISTORICA Y LA FERIA | $ 48.820.000 | FUNDACION PARA EL DESARROLLO INTEGRAL DE LA COMUNIDADES ETNICAS DE PALMIRA  AFROPAZ | Media |
-| 2026-12-15 | ALCALDIA MUNICIPAL DE GINEBRA | SUMINISTRO DE DOTACIÓN DE MOBILIARIO Y ENSERES PARA LA HABITACIÓN CONSTRUIDA EN LA CASA DEL ADULTO MAYOR DEL M | $ 8.965.460 | COMERCIAL EDIVALLE | Media |
-| 2026-12-15 | ALCALDIA MUNICIPAL DE RESTREPO VALLE DEL CAUCA | Contratar el servicio de poda inicial de un árbol Ficus Benjamina ubicado en la vereda Río Grande; del municip | $ 5.652.500 | FUNDACION EXPRESION LIBRE ESP | Media |
-| 2026-12-16 | Departamento Administrativo de Movilidad y Seguridad Vial - Alcaldía de Tuluá | PRESTACIÓN DE SERVICIOS DE APOYO TÉCNICO; LOGÍSTICO Y OPERATIVO EN EL PROCESO DE DECLARATORIA DE ABANDONO Y PO | $ 206 | Empresa Colombiana de Aseo S.A. ESP | Media |
-
 ## Modificaciones sobre registros ya conocidos
 
 | Fuente | Identificador | Campo | Antes | Ahora |
 |---|---|---|---|---|
-| contratos | CO1.PCCNTR.10077705 | estado_contrato | En ejecución | Cerrado |
-| contratos | CO1.PCCNTR.10250986 | nombre_supervisor | EDDY HARDANY CEDEÑO VELASCO | Margarita maria preciado carabali |
-| contratos | CO1.PCCNTR.9846196 | valor_pagado | 0 | 5000000 |
-| contratos | CO1.PCCNTR.9846196 | valor_facturado | 0 | 5000000 |
-| contratos | CO1.PCCNTR.9846196 | valor_pendiente_de_pago | 5000000 | 0 |
-| contratos | CO1.PCCNTR.10203747 | valor_pagado | 0 | 3500000 |
-| contratos | CO1.PCCNTR.10203747 | valor_facturado | 0 | 3500000 |
-| contratos | CO1.PCCNTR.10203747 | valor_pendiente_de_pago | 3500000 | 0 |
-| contratos | CO1.PCCNTR.9976335 | estado_contrato | En ejecución | Cerrado |
-| contratos | CO1.PCCNTR.9888604 | estado_contrato | En ejecución | Modificado |
-| contratos | CO1.PCCNTR.9888604 | fecha_de_fin_del_contrato | 2026-12-30T23:59:00.000 | 2026-12-31T23:59:00.000 |
-| contratos | CO1.PCCNTR.9888604 | dias_adicionados | 0 | 1 |
-| contratos | CO1.PCCNTR.9995424 | valor_pagado | 0 | 10000000 |
-| contratos | CO1.PCCNTR.9995424 | valor_facturado | 0 | 10000000 |
-| contratos | CO1.PCCNTR.9995424 | valor_pendiente_de_pago | 10000000 | 0 |
-| contratos | CO1.PCCNTR.9847122 | valor_pagado | 0 | 4000000 |
-| contratos | CO1.PCCNTR.9847122 | valor_facturado | 0 | 4000000 |
-| contratos | CO1.PCCNTR.9847122 | valor_pendiente_de_pago | 4000000 | 0 |
-| contratos | CO1.PCCNTR.10003703 | estado_contrato | En ejecución | Cerrado |
-| contratos | CO1.PCCNTR.10156719 | valor_facturado | 2500000 | 5000000 |
-| contratos | CO1.PCCNTR.10097636 | estado_contrato | En ejecución | terminado |
-| contratos | CO1.PCCNTR.10157182 | valor_facturado | 6000000 | 12000000 |
-| contratos | CO1.PCCNTR.10204476 | valor_pagado | 0 | 6000000 |
-| contratos | CO1.PCCNTR.10204476 | valor_facturado | 0 | 6000000 |
-| contratos | CO1.PCCNTR.10204476 | valor_pendiente_de_pago | 12000000 | 6000000 |
-| contratos | CO1.PCCNTR.10232381 | estado_contrato | En ejecución | Modificado |
-| contratos | CO1.PCCNTR.9846220 | estado_contrato | En ejecución | terminado |
-| contratos | CO1.PCCNTR.10010430 | valor_pagado | 0 | 7000000 |
-| contratos | CO1.PCCNTR.10010430 | valor_facturado | 0 | 7000000 |
-| contratos | CO1.PCCNTR.10010430 | valor_pendiente_de_pago | 7000000 | 0 |
-| contratos | CO1.PCCNTR.10195464 | valor_pagado | 0 | 5000000 |
-| contratos | CO1.PCCNTR.10195464 | valor_facturado | 0 | 5000000 |
-| contratos | CO1.PCCNTR.10195464 | valor_pendiente_de_pago | 10000000 | 5000000 |
-| contratos | CO1.PCCNTR.10253704 | valor_facturado | 0 | 3500000 |
-| contratos | CO1.PCCNTR.10080722 | estado_contrato | En ejecución | Cerrado |
-| contratos | CO1.PCCNTR.9845808 | valor_pagado | 0 | 7700000 |
-| contratos | CO1.PCCNTR.9845808 | valor_facturado | 0 | 7700000 |
-| contratos | CO1.PCCNTR.9845808 | valor_pendiente_de_pago | 7700000 | 0 |
-| contratos | CO1.PCCNTR.10156983 | valor_facturado | 2500000 | 5000000 |
-| contratos | CO1.PCCNTR.10196706 | valor_pagado | 0 | 7000000 |
-| contratos | CO1.PCCNTR.10196706 | valor_facturado | 0 | 7000000 |
-| contratos | CO1.PCCNTR.10196706 | valor_pendiente_de_pago | 14000000 | 7000000 |
-| contratos | CO1.PCCNTR.10115937 | estado_contrato | En ejecución | Modificado |
-| contratos | CO1.PCCNTR.10195132 | valor_pagado | 0 | 3000000 |
-| contratos | CO1.PCCNTR.10195132 | valor_facturado | 0 | 3000000 |
-| contratos | CO1.PCCNTR.10195132 | valor_pendiente_de_pago | 6000000 | 3000000 |
-| contratos | CO1.PCCNTR.10082628 | estado_contrato | En ejecución | Cerrado |
-| contratos | CO1.PCCNTR.10223420 | valor_pagado | 0 | 5000000 |
-| contratos | CO1.PCCNTR.10223420 | valor_facturado | 0 | 10000000 |
-| contratos | CO1.PCCNTR.10223420 | valor_pendiente_de_pago | 10000000 | 5000000 |
-| contratos | CO1.PCCNTR.10082472 | estado_contrato | En ejecución | Cerrado |
-| contratos | CO1.PCCNTR.9847216 | valor_pagado | 0 | 3000000 |
-| contratos | CO1.PCCNTR.9847216 | valor_facturado | 0 | 3000000 |
-| contratos | CO1.PCCNTR.9847216 | valor_pendiente_de_pago | 3000000 | 0 |
-| contratos | CO1.PCCNTR.9976506 | estado_contrato | En ejecución | Cerrado |
-| contratos | CO1.PCCNTR.10243721 | valor_facturado | 0 | 2500000 |
-| contratos | CO1.PCCNTR.10157015 | valor_facturado | 4000000 | 8000000 |
-| contratos | CO1.PCCNTR.9957073 | estado_contrato | En ejecución | Cerrado |
-| contratos | CO1.PCCNTR.9847127 | valor_pagado | 0 | 5000000 |
-| contratos | CO1.PCCNTR.9847127 | valor_facturado | 0 | 5000000 |
+| secop1 | 26-4-14849593-13773389 | estado_del_proceso | Celebrado | Terminado sin Liquidar |
+| secop1 | 26-11-14862072 | estado_del_proceso | Borrador | Convocado |
+| secop1 | 26-13-14846717-13777597 | fecha_fin_ejec_contrato | 2026-12-10T00:00:00.000 | 2026-12-20T00:00:00.000 |
+| secop1 | 26-13-14846717-13777597 | tiempo_adiciones_en_dias | 0 | 10 |
 
 ## Alertas
 

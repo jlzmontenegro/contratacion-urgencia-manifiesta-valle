@@ -360401,3 +360401,7 @@
 2026-12-17 13:58:52,contratos,CO1.PCCNTR.9924611,UNGRD,estado_contrato,En ejecución,Modificado,Contexto
 2026-12-17 13:58:52,contratos,CO1.PCCNTR.9924611,UNGRD,fecha_de_fin_del_contrato,2026-12-15T23:59:00.000,2026-12-31T23:59:00.000,Contexto
 2026-12-17 13:58:52,contratos,CO1.PCCNTR.9924611,UNGRD,dias_adicionados,0,16,Contexto
+2026-12-17 19:23:48,secop1,26-4-14849593-13773389,RISARALDA - CÁMARA DE COMERCIO DE PEREIRA,estado_del_proceso,Celebrado,Terminado sin Liquidar,Otra urgencia
+2026-12-17 19:23:48,secop1,26-11-14862072,TOLIMA - ALCALDÍA MUNICIPIO DE SAN ANTONIO,estado_del_proceso,Borrador,Convocado,Alta
+2026-12-17 19:23:48,secop1,26-13-14846717-13777597,VAUPÉS - ALCALDÍA MUNICIPIO DE CARURU,fecha_fin_ejec_contrato,2026-12-10T00:00:00.000,2026-12-20T00:00:00.000,Contexto
+2026-12-17 19:23:48,secop1,26-13-14846717-13777597,VAUPÉS - ALCALDÍA MUNICIPIO DE CARURU,tiempo_adiciones_en_dias,0,10,Contexto
